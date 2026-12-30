@@ -1,0 +1,24 @@
+package org.polyfrost.polydium.mixin.client.perf.sodium;
+
+//? if >= 1.21.11 {
+import com.llamalad7.mixinextras.injector.ModifyReturnValue;
+import net.minecraft.resources.Identifier;
+import org.polyfrost.polydium.client.perf.IrisShaders;
+import org.polyfrost.polydium.client.perf.TerrainRgss;
+import org.spongepowered.asm.mixin.Mixin;
+import org.spongepowered.asm.mixin.Pseudo;
+import org.spongepowered.asm.mixin.injection.At;
+
+@Pseudo
+@Mixin(targets = "net.caffeinemc.mods.sodium.client.gl.shader.ShaderLoader", remap = false)
+public abstract class MixinTerrainRgssSkip {
+    @ModifyReturnValue(method = "getShaderSource", at = @At("RETURN"))
+    private static String polydium$rgssSkip(String source, Identifier name) {
+        if (!name.getNamespace().equals("sodium") || !name.getPath().equals("blocks/block_layer_opaque.fsh")
+                || IrisShaders.packInUse()) {
+            return source;
+        }
+        return TerrainRgss.patch(source);
+    }
+}
+//?}

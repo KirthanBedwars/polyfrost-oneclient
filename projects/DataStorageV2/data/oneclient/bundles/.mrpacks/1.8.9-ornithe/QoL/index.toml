@@ -1,0 +1,300 @@
+hash-format = "sha256"
+
+[[files]]
+file = "config/fabric_loader_dependencies.json"
+hash = "d56521aa8208ba78118f5123038c64803d69f421518d23936d1ddb1d31a5ea9b"
+
+[[files]]
+file = "mods/autotext.pw.toml"
+hash = "7a13c93ec165507a664aa05d3196229da46822da7d75598ee1ccb9b464edd943"
+metafile = true
+
+[[files]]
+file = "mods/better-screens.pw.toml"
+hash = "97b7de802f8fd21b20ad7a29e601243a6154137c2dd0bd12afdf5c3d0db6577b"
+metafile = true
+
+[[files]]
+file = "mods/bettercloaks.pw.toml"
+hash = "d6b6f14a52506c58219ce93a60dba320ce4040e2e2c39f89350f5292c2d8647a"
+metafile = true
+
+[[files]]
+file = "mods/betterhurtcam.pw.toml"
+hash = "32ed885d7ac4154d789c5908481f8660595dcae9b09413f35b38e288070ee1ea"
+metafile = true
+
+[[files]]
+file = "mods/blur.pw.toml"
+hash = "e3899c2ddcbfc0a840fc308b184fcf06cab9e177eb0b324ff5fa97cbca73503a"
+metafile = true
+
+[[files]]
+file = "mods/chatblock.pw.toml"
+hash = "1efdffcbe7fdc1823405f91ece6f1af733ba5fb679e4e6efcfab7ef4abdf40bf"
+metafile = true
+
+[[files]]
+file = "mods/chatting.pw.toml"
+hash = "3e426d8c1719988b2174f6b7d1b64d24201f292a688d403f1932310d7b2e8831"
+metafile = true
+
+[[files]]
+file = "mods/chattweaks.pw.toml"
+hash = "8e5dfe2a4a32419eafac64932d12da36c2419947733aabb2a7cdd1df199dfaff"
+metafile = true
+
+[[files]]
+file = "mods/colorsaturation.pw.toml"
+hash = "dccccbd6bf8e1a2062125a594f44cefe6c11888315ba0c378c83e1f0bb231d69"
+metafile = true
+
+[[files]]
+file = "mods/confirm-disconnect.pw.toml"
+hash = "29c1397f26efc78d458b50f959376ee017e3962fb29ea2a1fdbae6fe43450257"
+metafile = true
+
+[[files]]
+file = "mods/confirmresetkeys.pw.toml"
+hash = "b36e8a172c56200a12b6592eacbe16621e70c288da5be54346a1ba3526f125fe"
+metafile = true
+
+[[files]]
+file = "mods/crosshair.pw.toml"
+hash = "153228707ee2b8974ee4e0157460291d03e4c97963cb8bbe5d01c0dd4875165c"
+metafile = true
+
+[[files]]
+file = "mods/damagetint.pw.toml"
+hash = "9e3cd736de429195516255f225be49b5bcb1bb24707ddf0fb93ea87a5ef87c90"
+metafile = true
+
+[[files]]
+file = "mods/droppeditemtweaks.pw.toml"
+hash = "30a9af57017ed2d386595a695f19fd493c11e5c2cfe6b85deb3bc2d0df495cb6"
+metafile = true
+
+[[files]]
+file = "mods/fabric-language-kotlin.pw.toml"
+hash = "54f7c8060d0a79b235623c558c8bc07c480ab8e2995cc866768e117705da8192"
+metafile = true
+
+[[files]]
+file = "mods/favorita.pw.toml"
+hash = "206ebf90e1b884a3f6217aeddc69b15b8193798b39038be5965bf8821f4cdb1c"
+metafile = true
+
+[[files]]
+file = "mods/forgecompat.pw.toml"
+hash = "cc60313483a78ccc6cd5f74bfd4a5fe006822f95a77666cf23914f8895fc99a2"
+metafile = true
+
+[[files]]
+file = "mods/fovchanger.pw.toml"
+hash = "4df74a217572aa927acad7cf694511430e6bfb6413e7c210a98f9eb00640a8f2"
+metafile = true
+
+[[files]]
+file = "mods/freelook-oneconfig.pw.toml"
+hash = "ad8268798542e01a280429b89f3fd4d54146bcc82d63f69b3abfe1810fa985ae"
+metafile = true
+
+[[files]]
+file = "mods/glintcolorizer.pw.toml"
+hash = "e7e3790c05d15e3214fe0f1fe3d19435288355c53b448dcfb857a3e4b809c258"
+metafile = true
+
+[[files]]
+file = "mods/held-item-tweaks.pw.toml"
+hash = "880eb2dd765cce53671dc3d2d264c6db0ea66df1a3f0da2aa7944f08c5d1e017"
+metafile = true
+
+[[files]]
+file = "mods/hybedwars.pw.toml"
+hash = "2dd600338f32b26bde6d01ae89a3809a290744c58bc5cda9457bd816908da2c7"
+metafile = true
+
+[[files]]
+file = "mods/hybridge.pw.toml"
+hash = "28a7227fe2f17a99ac0f2b75cff9a337be11a3339b95271598eee1ea7449c191"
+metafile = true
+
+[[files]]
+file = "mods/hychatter.pw.toml"
+hash = "725b2e32caf22719ff373aed0c97a159a36c0253d9d842277d53480e4bbe48b9"
+metafile = true
+
+[[files]]
+file = "mods/hyinfo.pw.toml"
+hash = "bbd6b99712209e6d1a350856f40b1074d29ef0dce86805b6031b2d8231c95c33"
+metafile = true
+
+[[files]]
+file = "mods/hylobby.pw.toml"
+hash = "fb9088073bd04d142580a81f761cf3a2fa2bdec7d55d767a55edb69c35f976fa"
+metafile = true
+
+[[files]]
+file = "mods/keyyyyyyyy.pw.toml"
+hash = "d0fe3b85e33edd67889b04e6f0aac340adf7e302fb708e369829179acb16b9ca"
+metafile = true
+
+[[files]]
+file = "mods/legacyskinlayers.pw.toml"
+hash = "8d0f1cec7ba37c30f0e5488755156acb56c277f2252a440cacc8c7c40f6140bc"
+metafile = true
+
+[[files]]
+file = "mods/mountopacity.pw.toml"
+hash = "0bfb503fa8daf0267fb3dab5cd78014579640e550303785ac182226450fd961e"
+metafile = true
+
+[[files]]
+file = "mods/noteable.pw.toml"
+hash = "289f14e5d1fb015a3e36311e9dd6f3852d0792a6c53f12ded0b325d98f311c60"
+metafile = true
+
+[[files]]
+file = "mods/numerical-enchantments.pw.toml"
+hash = "3349026b0abe9490daf991310a3390e0c7cc274068d8ac21f48e4b88c9f8afbf"
+metafile = true
+
+[[files]]
+file = "mods/o-itemphysiclite.pw.toml"
+hash = "3c52585e4f764c1fc14883baa2274ebec29ebeb4e8403c9093d8c693a9be55e9"
+metafile = true
+
+[[files]]
+file = "mods/oneconfig.pw.toml"
+hash = "3c94ba20c60121875f59a508bcf174eefa771a854e46e33a366c30a8180084e4"
+metafile = true
+
+[[files]]
+file = "mods/oofmod.pw.toml"
+hash = "0255057f15420770b376830ccc860279f4692462de367667319699e7d1e2e775"
+metafile = true
+
+[[files]]
+file = "mods/osl.pw.toml"
+hash = "b3b73ee0c977fbd6ab3c25af0ad2f24001e28fca0769a715c066e32beeb4b77d"
+metafile = true
+
+[[files]]
+file = "mods/overflowparticles.pw.toml"
+hash = "bfa619220289c8b54644bf26637f522a3104e05b74033b5fbcdd9562375336e9"
+metafile = true
+
+[[files]]
+file = "mods/overlaytweaks.pw.toml"
+hash = "fb967a42dbfb69ea2f6bbca5e8916afc5540c290388a1421ca10e65a0d5532c3"
+metafile = true
+
+[[files]]
+file = "mods/packed-packs.pw.toml"
+hash = "69b5df2b5119ba234aaabf6980336060ad7da4b9b0202050e0a49562468e7ae4"
+metafile = true
+
+[[files]]
+file = "mods/polyblur.pw.toml"
+hash = "7b6ddda5ce9a0026ea00724ee1d32696b9390080586b34381f24e59bef871b59"
+metafile = true
+
+[[files]]
+file = "mods/polycompose.pw.toml"
+hash = "eeaf0f3e9ec9880671c4ffb736d106d19d3cdc911ab23cd266906cdcbc2ed0d3"
+metafile = true
+
+[[files]]
+file = "mods/polynametag.pw.toml"
+hash = "c80c90f73d8c54b599c57832d953be99d8d3c0f1283970e47385b8fa178c7134"
+metafile = true
+
+[[files]]
+file = "mods/polyplus.pw.toml"
+hash = "558665e7cdd3115c334c2220631baa43a63dd3d8b9b94967b163d8a98758f409"
+metafile = true
+
+[[files]]
+file = "mods/polytime.pw.toml"
+hash = "e253e62a9ea13e0fa5aca1d01ac8cce8769e54f3577b09097879d6b5a6e56a28"
+metafile = true
+
+[[files]]
+file = "mods/polyweather.pw.toml"
+hash = "f3829117a47c8ea9fe88d4dafbe832be0e1069e392ab12050f1aa8e0822cf463"
+metafile = true
+
+[[files]]
+file = "mods/polyzoom.pw.toml"
+hash = "f720fca9d8917ba1d9c20550e1a83252e8c68c3d457970f3ca31b707dcdcfd0d"
+metafile = true
+
+[[files]]
+file = "mods/pylon.pw.toml"
+hash = "d9663faeba424a226dbadfac6a412a6c356e7774ff3de1e8082d73d61c3877b9"
+metafile = true
+
+[[files]]
+file = "mods/redaction.pw.toml"
+hash = "91e46a06b850decc6709a07e4d72fa8fb0e633050e187b514b8798b9ba4f5c11"
+metafile = true
+
+[[files]]
+file = "mods/rendertweaks.pw.toml"
+hash = "3ac8eeb544f9ef175d654a7f7706139c8ab70c1ed551a35793e83caa8a625afc"
+metafile = true
+
+[[files]]
+file = "mods/screencapper.pw.toml"
+hash = "e8e3216868153d28c512f4501cbad2a344bdaf42716a4e6036a9f6fbe63db473"
+metafile = true
+
+[[files]]
+file = "mods/scrolltweaks.pw.toml"
+hash = "dedf0513171fa42cf7d10fff1f696527e6aa266090e12959abfcc731697e1b45"
+metafile = true
+
+[[files]]
+file = "mods/shaketweaks.pw.toml"
+hash = "4b8c28bd3f464dc7a4b7907bf1a64c34dcf1800a5dd54f5ba5509c63e3c952d2"
+metafile = true
+
+[[files]]
+file = "mods/smooth-scrolling-refurbished.pw.toml"
+hash = "6356e7dcfe73d291fa0b92fb796664be1b61fb5a7d590fe296434030dfff6f9e"
+metafile = true
+
+[[files]]
+file = "mods/smooth-skies.pw.toml"
+hash = "de7067b8616b3f690e4332eef311692a9091369a83463b7d7b1fa59deac20164"
+metafile = true
+
+[[files]]
+file = "mods/stream-hider.pw.toml"
+hash = "8419f21718c39f085a628ba234cbdfeabfff5b76348888f924e15a96ffa0abeb"
+metafile = true
+
+[[files]]
+file = "mods/tipper.pw.toml"
+hash = "65bf5c41502d104aa145a4be42f24e2fe1c80ab5854c635cc12d5f3ee4aba877"
+metafile = true
+
+[[files]]
+file = "mods/tntcountdown.pw.toml"
+hash = "a09cfcc47d5152243ad1107c72f64075d2d2a33345c77e955354e26f035b9842"
+metafile = true
+
+[[files]]
+file = "mods/tooltip-scroll.pw.toml"
+hash = "a56f5b0abba3de40f0571c527092debf135bb95c441a9e61edd1aecddaaf5156"
+metafile = true
+
+[[files]]
+file = "mods/vignette-tweaks.pw.toml"
+hash = "34c90dd516a50301e1a22ca702106cd743a9b0165537abdfdf0cec53e3f7074a"
+metafile = true
+
+[[files]]
+file = "resourcepacks/newdefault.pw.toml"
+hash = "68c6171a0131b0a52d39b08480e8bf8aca0a44f28cd2c27262f04f7e387866f3"
+metafile = true

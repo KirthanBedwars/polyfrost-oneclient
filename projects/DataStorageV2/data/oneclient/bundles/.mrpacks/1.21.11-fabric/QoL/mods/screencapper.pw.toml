@@ -1,0 +1,17 @@
+id = "yzNFLSqx"
+enabled = true
+hidden = false
+name = "Screencapper"
+filename = "screencapper-2.8.1+1.21.11.jar"
+side = "client"
+type = "advanced"
+
+[download]
+url = "https://cdn.modrinth.com/data/yzNFLSqx/versions/4amfBAzD/screencapper-2.8.1%2B1.21.11.jar"
+hash-format = "sha512"
+hash = "9d109b57736fbd86d702eac89ae77e026115abe9604b3d765f72aaccc8738c61be717859db42ee6663083fb6275aa70f8a3084646103d640792cb61240c66414"
+
+[update]
+[update.modrinth]
+mod-id = "yzNFLSqx"
+version = "4amfBAzD"

@@ -1,0 +1,17 @@
+id = "XLpX6IPW"
+enabled = true
+hidden = false
+name = "Favorita"
+filename = "favorita-1.4.1+1.8.9.jar"
+side = "client"
+type = "advanced"
+
+[download]
+url = "https://cdn.modrinth.com/data/XLpX6IPW/versions/NPfx4H8x/favorita-1.4.1%2B1.8.9.jar"
+hash-format = "sha512"
+hash = "822150af4dd310db9b26af97bafba0e9dd574296b148ead529f33fcc24b500b4683f7ad5b2db90edccfce4b20aba0ee224c177f642c891106bc8cec53dc85035"
+
+[update]
+[update.modrinth]
+mod-id = "XLpX6IPW"
+version = "NPfx4H8x"

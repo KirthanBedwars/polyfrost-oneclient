@@ -1,0 +1,18 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "io.github.fishstiz.packed_packs.transform.mixin",
+  "compatibilityLevel": "JAVA_8",
+  "client": [
+    "folders.additional.MinecraftMixin",
+    "gui.ResourcePackEntryMixin",
+    "overrides.ResourcePacksMixin",
+    "ResourcePacksScreenAccessor",
+    "gui.ResourcePacksScreenMixin",
+    "folders.PackMcmetaMixin",
+    "folders.UnopenedPackMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

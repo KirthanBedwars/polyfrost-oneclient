@@ -1,0 +1,17 @@
+id = "XLpX6IPW"
+enabled = true
+hidden = false
+name = "Favorita"
+filename = "favorita-1.4.1+26.4.jar"
+side = "client"
+type = "advanced"
+
+[download]
+url = "https://cdn.modrinth.com/data/XLpX6IPW/versions/KSOgAbtP/favorita-1.4.1%2B26.4.jar"
+hash-format = "sha512"
+hash = "ebcfdba86b17efb1d27e093106e283f48a3ef0071da2b756ecff4de42feefacda00fdfcde581a76fc607109f621f8cd40f5457e07a3019c6f9c872bf47a80a3e"
+
+[update]
+[update.modrinth]
+mod-id = "XLpX6IPW"
+version = "KSOgAbtP"

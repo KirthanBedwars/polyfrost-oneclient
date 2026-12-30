@@ -1,0 +1,9 @@
+{
+	"reply_separator": " [reply to] ",
+	"chain_marker": " [chain: to-author]",
+	"earlier_separator": " [earlier] ",
+	"earlier_joiner": " | ",
+	"earlier_count": 2,
+	"earlier_window_secs": 600,
+	"max_length": 192
+}

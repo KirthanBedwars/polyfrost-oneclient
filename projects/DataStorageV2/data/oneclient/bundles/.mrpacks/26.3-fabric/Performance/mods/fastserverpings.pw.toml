@@ -1,0 +1,17 @@
+id = "5eVpQJSP"
+enabled = true
+hidden = false
+name = "Fast Server Pings"
+filename = "FastServerPings-1.1.6+26.4.jar"
+side = "client"
+type = "advanced"
+
+[download]
+url = "https://cdn.modrinth.com/data/5eVpQJSP/versions/2rMo4j05/FastServerPings-1.1.6%2B26.4.jar"
+hash-format = "sha512"
+hash = "cf87a2a7ac8562e7744d2e77529b997d16093a785693af08d7072d3a06972537208a4e0ebe389137b5543cf9ff18339b0b8c0a47f8be0a2902418d5ff79bda83"
+
+[update]
+[update.modrinth]
+mod-id = "5eVpQJSP"
+version = "2rMo4j05"

@@ -1,0 +1,275 @@
+name: Polyfrost mod CI
+
+on:
+  workflow_call:
+    inputs:
+      smoke-test:
+        description: Run prodSmokeTest on every Fabric, Ornithe and Forge node under xvfb.
+        type: boolean
+        required: false
+        default: false
+      beta:
+        description: Build beta jars for testers. They get a -beta version and can never be released.
+        type: boolean
+        required: false
+        default: false
+      namespace:
+        description: The mod's polyfrost.namespace from gradle.properties. Must match it, so the beta input reaches the build.
+        type: string
+        required: false
+        default: ''
+      all-branches:
+        description: Build pushes to every branch, not only the default branch. Pull requests are always built.
+        type: boolean
+        required: false
+        default: false
+      timeout-minutes:
+        description: Time limit for each node build, in minutes.
+        type: number
+        required: false
+        default: 60
+
+jobs:
+  versions:
+    name: Versions
+    if: >-
+      github.event_name != 'push' || inputs.all-branches ||
+      github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    outputs:
+      nodes: ${{ steps.versions.outputs.nodes }}
+      beta-variable: ${{ steps.beta.outputs.variable }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: |
+            21
+            25
+          mvn-mirrors: |
+            central-mirror:https://maven-central.storage-download.googleapis.com/maven2/:central
+
+      - uses: gradle/actions/setup-gradle@v6
+
+      - run: |
+          chmod +x ./gradlew
+          echo 'org.gradle.mirror.maven.settings=true' >> gradle.properties
+          # without this, a restored cache hides new polyfrost-gradle releases from 0.1.+ for up to a day
+          mkdir -p ~/.gradle/init.d
+          echo 'beforeSettings { it.buildscript.configurations.configureEach { resolutionStrategy.cacheDynamicVersionsFor(0, "seconds") } }' > ~/.gradle/init.d/dynamic-versions.gradle
+
+      - name: List nodes
+        id: versions
+        run: |
+          # not piped, so a failed build stops the step with its own error
+          output="$(./gradlew printVersions -q --console=plain)"
+          nodes="$(tail -n 1 <<< "$output")"
+          if ! echo "$nodes" | jq -e 'type == "array" and length > 0' > /dev/null; then
+            echo "::error::printVersions did not print a JSON array of nodes. It printed: $nodes"
+            exit 1
+          fi
+          echo "nodes=$nodes" >> "$GITHUB_OUTPUT"
+
+      - name: Resolve beta variable
+        id: beta
+        env:
+          NAMESPACE: ${{ inputs.namespace }}
+        run: |
+          declared="$(sed -n -E 's/^[[:space:]]*polyfrost\.namespace[[:space:]]*[=:[:space:]][[:space:]]*//p' gradle.properties | tail -n 1 | tr -d '\r' | sed -E 's/[[:space:]]+$//')"
+          if [ "$declared" = polyfrost ]; then declared=''; fi
+          wanted="$NAMESPACE"
+          if [ "$wanted" = polyfrost ]; then wanted=''; fi
+          if [ "$declared" != "$wanted" ]; then
+            echo "::error file=gradle.properties::polyfrost.namespace is '${declared:-unset}' in gradle.properties, but the workflow's namespace input is '${wanted:-unset}'. Pass namespace: '${declared}' to mod-ci.yml so the beta input reaches the build."
+            exit 1
+          fi
+          prefix="$(printf '%s' "${wanted:-polyfrost}" | tr '[:lower:]' '[:upper:]' | sed 's/[^A-Z0-9]/_/g')"
+          echo "variable=${prefix}_BETA" >> "$GITHUB_OUTPUT"
+
+  node:
+    name: Node ${{ matrix.node }}
+    needs: versions
+    runs-on: ubuntu-latest
+    timeout-minutes: ${{ inputs.timeout-minutes }}
+    strategy:
+      fail-fast: false
+      matrix:
+        node: ${{ fromJSON(needs.versions.outputs.nodes) }}
+    env:
+      NODE: ${{ matrix.node }}
+      SMOKE: ${{ inputs.smoke-test && (endsWith(matrix.node, '-fabric') || endsWith(matrix.node, '-ornithe') || endsWith(matrix.node, '-forge')) }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Set beta flag
+        env:
+          VARIABLE: ${{ needs.versions.outputs.beta-variable }}
+          BETA: ${{ inputs.beta }}
+        run: echo "$VARIABLE=$BETA" >> "$GITHUB_ENV"
+
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: |
+            21
+            25
+          mvn-mirrors: |
+            central-mirror:https://maven-central.storage-download.googleapis.com/maven2/:central
+
+      - uses: gradle/actions/setup-gradle@v6
+
+      - run: |
+          chmod +x ./gradlew
+          echo 'org.gradle.mirror.maven.settings=true' >> gradle.properties
+          # without this, a restored cache hides new polyfrost-gradle releases from 0.1.+ for up to a day
+          mkdir -p ~/.gradle/init.d
+          echo 'beforeSettings { it.buildscript.configurations.configureEach { resolutionStrategy.cacheDynamicVersionsFor(0, "seconds") } }' > ~/.gradle/init.d/dynamic-versions.gradle
+
+      - name: Register problem matcher
+        run: ./gradlew writeProblemMatcher --console=plain
+
+      - name: Check and build
+        run: ./gradlew --continue ":$NODE:polyCheckNode" ":$NODE:build"
+
+      - name: Upload jars
+        uses: actions/upload-artifact@v7
+        with:
+          name: ${{ inputs.beta && 'beta-jars' || 'jars' }}-${{ matrix.node }}
+          path: |
+            versions/${{ matrix.node }}/build/libs/*.jar
+            !versions/${{ matrix.node }}/build/libs/*-sources.jar
+            !versions/${{ matrix.node }}/build/libs/*-dev.jar
+          if-no-files-found: error
+
+      - name: Install xvfb and EGL
+        if: env.SMOKE == 'true'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y xvfb libegl1 libegl-mesa0
+
+      - name: Download game assets
+        if: env.SMOKE == 'true' && !endsWith(matrix.node, '-forge')
+        run: |
+          # Mojang's servers sometimes send a truncated file, and Loom retries only within a few seconds
+          for pause in 30 90 0; do
+            ./gradlew ":$NODE:downloadAssets" && exit 0
+            sleep "$pause"
+          done
+          exit 1
+
+      - name: Production smoke test
+        if: env.SMOKE == 'true'
+        run: ./gradlew ":$NODE:prodSmokeTest"
+        env:
+          # Pylon (1.8.9) fails to set vsync under xvfb unless SDL uses EGL
+          SDL_VIDEO_FORCE_EGL: "1"
+
+      - name: Upload smoke test logs
+        if: failure() && env.SMOKE == 'true'
+        uses: actions/upload-artifact@v7
+        with:
+          name: smoke-logs-${{ matrix.node }}
+          path: |
+            versions/${{ matrix.node }}/build/polyfrost/prodSmokeTest/run/logs/
+            versions/${{ matrix.node }}/build/polyfrost/prodSmokeTest/run/crash-reports/
+          if-no-files-found: ignore
+
+      - name: Upload report
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: polyfrost-report-${{ matrix.node }}
+          path: build/polyfrost/summary.txt
+          if-no-files-found: ignore
+
+  bundle:
+    name: Bundle jars
+    needs: node
+    if: ${{ !cancelled() && needs.node.result != 'skipped' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          pattern: ${{ inputs.beta && 'beta-jars' || 'jars' }}-*
+          path: jars
+          merge-multiple: true
+
+      - name: Upload every jar together
+        uses: actions/upload-artifact@v7
+        with:
+          name: ${{ github.event.repository.name }}${{ inputs.beta && '-beta' || '' }}
+          path: jars/*.jar
+          if-no-files-found: error
+
+  source:
+    name: Source checks
+    needs: versions
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Set beta flag
+        env:
+          VARIABLE: ${{ needs.versions.outputs.beta-variable }}
+          BETA: ${{ inputs.beta }}
+        run: echo "$VARIABLE=$BETA" >> "$GITHUB_ENV"
+
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: |
+            21
+            25
+          mvn-mirrors: |
+            central-mirror:https://maven-central.storage-download.googleapis.com/maven2/:central
+
+      - uses: gradle/actions/setup-gradle@v6
+
+      - run: |
+          chmod +x ./gradlew
+          echo 'org.gradle.mirror.maven.settings=true' >> gradle.properties
+          # without this, a restored cache hides new polyfrost-gradle releases from 0.1.+ for up to a day
+          mkdir -p ~/.gradle/init.d
+          echo 'beforeSettings { it.buildscript.configurations.configureEach { resolutionStrategy.cacheDynamicVersionsFor(0, "seconds") } }' > ~/.gradle/init.d/dynamic-versions.gradle
+
+      - name: Register problem matcher
+        run: ./gradlew writeProblemMatcher --console=plain
+
+      - name: Read the pull request description
+        if: github.event.pull_request
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NUMBER: ${{ github.event.pull_request.number }}
+        # a rerun would still get the description from before an edit from the event
+        run: gh api "repos/$GITHUB_REPOSITORY/pulls/$NUMBER" --jq .body > "$RUNNER_TEMP/description.md"
+
+      - name: Source checks
+        run: |
+          # Linux refuses to start programs with a variable over 128 KiB
+          PULL_REQUEST_DESCRIPTION="$(head -c 100000 "$RUNNER_TEMP/description.md" 2>/dev/null || true)"
+          export PULL_REQUEST_DESCRIPTION
+          ./gradlew --continue polyCheckSource
+
+      - name: Upload report
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: polyfrost-report-source
+          path: |
+            build/polyfrost/summary.txt
+            build/polyfrost/wildcard-imports.txt
+            build/polyfrost/unused-imports.txt
+          if-no-files-found: ignore

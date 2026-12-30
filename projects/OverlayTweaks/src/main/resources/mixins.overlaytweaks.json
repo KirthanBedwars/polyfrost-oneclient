@@ -1,0 +1,15 @@
+{
+    "compatibilityLevel": "${java_version}",
+    "minVersion": "0.8",
+    "package": "org.polyfrost.overlaytweaks.mixins",
+    "refmap": "mixins.${mod_id}.refmap.json",
+    "injectors": {
+        "maxShiftBy": 5
+    },
+    "client": [
+        "EntityRendererMixin",
+        "GuiIngameMixin",
+        "ItemRendererMixin"
+    ],
+    "verbose": true
+}

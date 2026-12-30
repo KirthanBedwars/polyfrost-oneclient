@@ -1,0 +1,74 @@
+name: Hotpath relay
+
+on:
+  workflow_run:
+    workflows: [Hotpath]
+    types: [completed]
+
+permissions: {}
+
+jobs:
+  relay:
+    # Only successful pull request runs have a report to relay
+    if: >-
+      github.event.workflow_run.event == 'pull_request' &&
+      github.event.workflow_run.conclusion == 'success'
+    runs-on: blacksmith-4vcpu-ubuntu-2604
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        benchmark:
+          - build_rows_1000
+          - mount_flat_rows_1000
+          - mount_nested_rows_1000
+          - mount_grid_100x100
+          - rebuild_unchanged_1000
+          - rotate_keys_1000
+          - swap_tail_keys_1000
+          - swap_tail_keys_10000
+          - hit_test_grid
+          - dispatch_global_listeners
+          - a11y_full_build
+          - a11y_toggle_rows
+          - paint_small_ui
+          - paint_medium_ui
+          - paint_large_switch_grid
+          - paint_images
+          - paint_medium_text
+          - paint_large_text
+          - editor_type
+          - scroll_regular
+          - scroll_virtual
+          - animation_tick
+          - clear_rows_3000
+          - restore_rows_3000
+          - restore_rows_new_parent_3000
+          - dashboard_search_toggle
+          - torin-criterion-flat-1000
+          - torin-criterion-flat-10000
+          - torin-criterion-flat-100000
+          - torin-criterion-binary-12
+          - torin-criterion-binary-14
+          - torin-criterion-binary-17
+          - torin-criterion-wide-5
+          - torin-criterion-wide-5-cached
+          - torin-criterion-wide-7
+          - torin-criterion-wide-7-cached
+          - torin-criterion-aligned-8
+          - torin-criterion-distant-branches-1
+          - torin-criterion-distant-branches-2
+          - torin-criterion-distant-branches-8
+    permissions:
+      actions: read
+      id-token: write
+      pull-requests: read
+    concurrency:
+      group: hotpath-relay-${{ matrix.benchmark }}-${{ github.event.workflow_run.head_repository.full_name }}-${{ github.event.workflow_run.head_branch }}
+      cancel-in-progress: true
+    steps:
+      - uses: hotpath-rs/hotpath-relay@v1.0.0
+        with:
+          benchmark: ${{ matrix.benchmark }}
+          artifact_name: hotpath-${{ matrix.benchmark }}
+          report_file: ${{ matrix.benchmark }}.json

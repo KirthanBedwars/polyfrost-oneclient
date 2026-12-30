@@ -1,0 +1,151 @@
+/*
+ * OverflowAnimations
+ * The all-you-could-want legacy animations mod for modern minecraft versions.
+ * Brings back animations from the 1.7/1.8 era and more.
+ * <p>
+ * Copyright (C) 2024-2027 lowercasebtw
+ * Copyright (C) 2024-2027 mixces
+ * Copyright (C) 2024-2027 Contributors to the project retain their copyright
+ * <p>
+ * This program is free software: you can redistribute it and/or modify
+ * it under the terms of the GNU General Public License as published by
+ * the Free Software Foundation, either version 3 of the License, or
+ * (at your option) any later version.
+ * <p>
+ * This program is distributed in the hope that it will be useful,
+ * but WITHOUT ANY WARRANTY; without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ * GNU General Public License for more details.
+ * <p>
+ * You should have received a copy of the GNU General Public License
+ * along with this program. If not, see <http://www.gnu.org/licenses/>.
+ * <p>
+ * "MINECRAFT" LINKING EXCEPTION TO THE GPL
+ */
+
+package org.polyfrost.overflowanimations.mixins.v1.entity.fishing;
+
+import com.llamalad7.mixinextras.injector.ModifyExpressionValue;
+import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
+import com.llamalad7.mixinextras.injector.wrapoperation.WrapOperation;
+import com.llamalad7.mixinextras.sugar.Local;
+import net.minecraft.client.Camera;
+import net.minecraft.client.renderer.entity.EntityRenderer;
+import net.minecraft.client.renderer.entity.EntityRendererProvider;
+import net.minecraft.client.renderer.entity.FishingHookRenderer;
+import net.minecraft.client.renderer.entity.state.FishingHookRenderState;
+import net.minecraft.util.Mth;
+import net.minecraft.world.entity.HumanoidArm;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.entity.projectile.FishingHook;
+import net.minecraft.world.item.FishingRodItem;
+import net.minecraft.world.phys.Vec3;
+import org.spongepowered.asm.mixin.Mixin;
+import org.spongepowered.asm.mixin.injection.At;
+import org.spongepowered.asm.mixin.injection.ModifyArg;
+import org.polyfrost.overflowanimations.OverflowAnimations;
+import org.polyfrost.overflowanimations.config.OverflowAnimationsConfig;
+import org.polyfrost.overflowanimations.config.category.ItemsConfigCategory;
+import org.polyfrost.overflowanimations.util.EntityUtilKt;
+import org.polyfrost.overflowanimations.util.enums.FishingRodVersionSetting;
+
+@Mixin(FishingHookRenderer.class)
+public abstract class MixinFishingHookRenderer extends EntityRenderer<FishingHook, FishingHookRenderState> {
+    protected MixinFishingHookRenderer(final EntityRendererProvider.Context context) {
+        super(context);
+    }
+
+    @ModifyArg(method = "getPlayerHandPos", at = @At(value = "INVOKE", target = "Lnet/minecraft/client/Camera$NearPlane;getPointOnPlane(FF)Lnet/minecraft/world/phys/Vec3;"), index = 0)
+    private float overflowanimations$moveCastLineX(final float x) {
+        return OverflowAnimations.isEnabled() && OverflowAnimationsConfig.instance().items.fishingRodVersion == FishingRodVersionSetting.V1_8 ? x + 0.15F : x;
+    }
+
+    @ModifyArg(method = "getPlayerHandPos", at = @At(value = "INVOKE", target = "Lnet/minecraft/client/Camera$NearPlane;getPointOnPlane(FF)Lnet/minecraft/world/phys/Vec3;"), index = 1)
+    private float overflowanimations$moveCastLineY(final float y) {
+        return OverflowAnimations.isEnabled() && OverflowAnimationsConfig.instance().items.fishingRodVersion.compareTo(FishingRodVersionSetting.V1_8) <= 0 ? y + 0.15F : y;
+    }
+
+    //? if >=1.21.11 <26.1 {
+    /*@ModifyArg(method = "method_72983", at = @At(value = "INVOKE", target = "Lnet/minecraft/client/renderer/entity/FishingHookRenderer;stringVertex(FFFLcom/mojang/blaze3d/vertex/VertexConsumer;Lcom/mojang/blaze3d/vertex/PoseStack$Pose;FFF)V"), index = 7)
+    *///?} else {
+    @ModifyArg(method = "lambda$submit$1", at = @At(value = "INVOKE", target = "Lnet/minecraft/client/renderer/entity/FishingHookRenderer;stringVertex(FFFLcom/mojang/blaze3d/vertex/VertexConsumer;Lcom/mojang/blaze3d/vertex/PoseStack$Pose;FFF)V"), index = 7)
+    //?}
+    private static float overflowanimations$fishingRodLineThickness(final float lineWidth) {
+        if (OverflowAnimationsConfig.instance().items.thinFishingRodLineThickness) {
+            return 1.0F;
+        } else if (OverflowAnimationsConfig.instance().items.fishingRodVersion.compareTo(FishingRodVersionSetting.V1_13) <= 0) {
+            return 2.0F;
+        } else {
+            return lineWidth;
+        }
+    }
+
+    @ModifyExpressionValue(method = "getPlayerHandPos", at = @At(value = "INVOKE", target = "Lnet/minecraft/world/phys/Vec3;scale(D)Lnet/minecraft/world/phys/Vec3;"))
+    private Vec3 overflowanimations$customRodLine(final Vec3 original, final Player player, final float swing, final float partialTicks, @Local final int invert) {
+        final ItemsConfigCategory items = OverflowAnimationsConfig.instance().items;
+        if (OverflowAnimations.isEnabled() && items.customRodLine) {
+            return original.add(new Vec3(items.rodLinePositionX * invert, items.rodLinePositionY, items.rodLinePositionZ).xRot(-player.getViewXRot(partialTicks) * Mth.DEG_TO_RAD).yRot(-player.getViewYRot(partialTicks) * Mth.DEG_TO_RAD));
+        } else {
+            return original;
+        }
+    }
+
+    @WrapOperation(method = "getPlayerHandPos", at = @At(value = "INVOKE", target = "Lnet/minecraft/world/entity/player/Player;getEyePosition(F)Lnet/minecraft/world/phys/Vec3;"))
+    private Vec3 overflowanimations$fishingRodLineInterpolation(final Player instance, final float tickDelta, final Operation<Vec3> original) {
+        final Vec3 originalPos = original.call(instance, tickDelta);
+        final Camera camera = entityRenderDispatcher.camera;
+        if (OverflowAnimations.isEnabled() && camera != null) {
+            float eyeHeight;
+            if (OverflowAnimationsConfig.instance().items.fishingRodVersion.compareTo(FishingRodVersionSetting.V1_13) <= 0) {
+                eyeHeight = Mth.lerp(tickDelta, camera.eyeHeightOld, camera.eyeHeight);
+            } else if (OverflowAnimationsConfig.instance().movement.sneakEyeHeight.isLegacy()) {
+                // Non-lerped eyeheight trick
+                eyeHeight = camera.eyeHeight;
+            } else {
+                return originalPos;
+            }
+
+            return EntityUtilKt.getPosWithEyeHeight(instance, tickDelta, eyeHeight);
+        } else {
+            return originalPos;
+        }
+    }
+
+    @ModifyExpressionValue(method = "getPlayerHandPos", at = @At(value = "INVOKE", target = "Lnet/minecraft/world/entity/player/Player;isCrouching()Z"))
+    private boolean overflowanimations$noMoveFishingRodLine(final boolean original) {
+        if (OverflowAnimations.isEnabled() && OverflowAnimationsConfig.instance().items.fishingRodVersion == FishingRodVersionSetting.V1_7) {
+            return false;
+        } else {
+            return original;
+        }
+    }
+
+    @ModifyExpressionValue(method = "getPlayerHandPos", at = @At(value = "CONSTANT", args = "doubleValue=0.8"))
+    private double overflowanimations$fishingRodLinePositionThirdPerson(final double original) {
+        if (OverflowAnimations.isEnabled() && OverflowAnimationsConfig.instance().items.fishingRodVersion == FishingRodVersionSetting.V1_7) {
+            return original + 0.05;
+        } else {
+            return original;
+        }
+    }
+
+    @WrapOperation(method = "getPlayerHandPos", at = @At(value = "INVOKE", target = "Lnet/minecraft/client/renderer/entity/FishingHookRenderer;getHoldingArm(Lnet/minecraft/world/entity/player/Player;)Lnet/minecraft/world/entity/HumanoidArm;"))
+    private HumanoidArm overflowanimations$fixCastLineCheck(final Player owner, final Operation<HumanoidArm> original) {
+        final HumanoidArm value = original.call(owner);
+        if (OverflowAnimations.isEnabled() && OverflowAnimationsConfig.instance().fixes.fixCastLineCheck && value != owner.getMainArm() && !(owner.getOffhandItem().getItem() instanceof FishingRodItem)) {
+            return value.getOpposite();
+        } else {
+            return value;
+        }
+    }
+
+    @ModifyArg(method = "extractRenderState(Lnet/minecraft/world/entity/projectile/FishingHook;Lnet/minecraft/client/renderer/entity/state/FishingHookRenderState;F)V", at = @At(value = "INVOKE", target = "Lnet/minecraft/client/renderer/entity/FishingHookRenderer;getPlayerHandPos(Lnet/minecraft/world/entity/player/Player;FF)Lnet/minecraft/world/phys/Vec3;"), index = 1)
+    private float overflowanimations$fixCastLineSwing(final float original, @Local(argsOnly = true, ordinal = 0) final FishingHook entity) {
+        final Player player = entity.getPlayerOwner();
+        if (OverflowAnimations.isEnabled() && OverflowAnimationsConfig.instance().fixes.fixCastLineSwing && player != null) {
+            return original * EntityUtilKt.getHandMultiplier(player);
+        } else {
+            return original;
+        }
+    }
+}

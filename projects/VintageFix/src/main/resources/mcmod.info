@@ -1,0 +1,13 @@
+[
+  {
+    "modid": "${id}",
+    "name": "${name}",
+    "version": "${version}",
+    "mcversion": "${mcVersionStr}",
+    "description": "",
+    "url": "https://github.com/GTNewHorizons/RetroFuturaGradle/",
+    "credits": "",
+    "logoFile": "vintagefix.png",
+    "authorList": ["Polyfrost"]
+  }
+]

@@ -1,0 +1,23 @@
+[package]
+name = "freya-android"
+version.workspace = true
+description = "Android integration for Freya"
+edition = "2024"
+license = "MIT"
+authors = ["Marc Espín <mespinsanz@gmail.com>"]
+homepage = "https://freyaui.dev/"
+repository = "https://github.com/freya-rs/freya"
+keywords = ["gui", "android"]
+categories = ["gui"]
+
+[lints]
+workspace = true
+
+[dependencies]
+freya-core = { workspace = true }
+freya-components = { workspace = true }
+freya-winit = { workspace = true }
+torin = { workspace = true }
+jni = "0.22"
+winit = { workspace = true }
+tracing = { workspace = true }

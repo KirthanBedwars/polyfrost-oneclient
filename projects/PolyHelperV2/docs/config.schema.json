@@ -1,0 +1,323 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "$schema": { "type": "string", "description": "!IMPORTANT DO NOT TOUCH\nConfig schema format path" },
+    "configVersion": {
+      "type": "integer",
+      "exclusiveMinimum": 0,
+      "maximum": 9007199254740991,
+      "description": "!IMPORTANT DO NOT TOUCH\nConfig format version number"
+    },
+    "discord": {
+      "type": "object",
+      "properties": {
+        "token": { "type": "string", "description": "The Discord bot token used to authenticate" },
+        "serverId": { "type": "string", "description": "The Discord server (guild) ID" },
+        "roles": {
+          "type": "object",
+          "properties": {
+            "polyfrostTeam": { "type": "string", "description": "Discord role id" },
+            "moderator": { "type": "string", "description": "Discord role id" },
+            "support": { "type": "string", "description": "Discord role id" },
+            "superContributor": { "type": "string", "description": "Discord role id" },
+            "betaTesterPing": { "type": "string", "description": "Discord role id" }
+          },
+          "required": ["polyfrostTeam", "moderator", "support", "superContributor", "betaTesterPing"],
+          "additionalProperties": false,
+          "description": "Configuration options the discord roles"
+        },
+        "channels": {
+          "type": "object",
+          "properties": {
+            "errorLog": {
+              "description": "Discord channel id. If null, an auto-generated channel will be used",
+              "type": ["string", "null"]
+            },
+            "ticketLogs": {
+              "description": "Discord channel id. If null, an auto-generated channel will be used",
+              "type": ["string", "null"]
+            },
+            "botLogs": {
+              "description": "Discord channel id. If null, an auto-generated channel will be used",
+              "type": ["string", "null"]
+            },
+            "sparkAnalysis": {
+              "description": "Discord channel id. If null, an auto-generated channel will be used",
+              "type": ["string", "null"]
+            },
+            "unansweredTickets": {
+              "anyOf": [{ "type": "string", "description": "Discord channel id" }, { "type": "null" }],
+              "description": "Discord channel id. If null, the unanswered tickets list is disabled"
+            }
+          },
+          "required": ["errorLog", "ticketLogs", "botLogs", "sparkAnalysis", "unansweredTickets"],
+          "additionalProperties": false,
+          "description": "Configuration options the discord channels"
+        },
+        "categories": {
+          "type": "object",
+          "properties": { "betaTesters": { "type": "string", "description": "Beta Tester's category id" } },
+          "required": ["betaTesters"],
+          "additionalProperties": false,
+          "description": "Configuration options the discord channels"
+        },
+        "embeds": {
+          "type": "object",
+          "properties": {
+            "colors": {
+              "type": "object",
+              "propertyNames": { "type": "string", "enum": ["Blue", "Gray", "Green", "Pink", "Red", "Yellow"] },
+              "additionalProperties": { "type": "string" },
+              "required": ["Blue", "Gray", "Green", "Pink", "Red", "Yellow"],
+              "description": "The default colors for embeds"
+            }
+          },
+          "required": ["colors"],
+          "additionalProperties": false,
+          "description": "Configuration options for embeds. Note that embeds aren't normally used in this project but the colors are used still"
+        }
+      },
+      "required": ["token", "serverId", "roles", "channels", "categories", "embeds"],
+      "additionalProperties": false,
+      "description": "Configuration options for discord related stuff"
+    },
+    "logger": {
+      "type": "object",
+      "properties": {
+        "saveToFiles": { "type": "boolean", "description": "Whether log output should be written to files" },
+        "location": { "type": "string", "description": "The location of where these files should be saved" }
+      },
+      "required": ["saveToFiles", "location"],
+      "additionalProperties": false,
+      "description": "Configuration options for the logger"
+    },
+    "sparkAnalysis": {
+      "type": "object",
+      "properties": {
+        "enabled": { "type": "boolean", "description": "Should /spark analyze spark profiles with Claude" },
+        "anthropicApiKey": { "type": "string", "description": "The Anthropic API key used to run the Claude agents" },
+        "githubToken": {
+          "description": "GitHub token used to read mod source code. If null, code search is unavailable",
+          "type": ["string", "null"]
+        },
+        "python": {
+          "type": "string",
+          "description": "The Python 3 command used to run the spark-analyzer skill script"
+        },
+        "model": { "type": "string", "description": "The Claude model that investigates the profile" },
+        "helperModel": {
+          "type": "string",
+          "description": "The cheaper Claude model that reads source files for the agent"
+        },
+        "effort": {
+          "type": "string",
+          "enum": ["low", "medium", "high", "xhigh", "max"],
+          "description": "Effort level of the agent"
+        },
+        "maxTurns": {
+          "type": "integer",
+          "exclusiveMinimum": 0,
+          "maximum": 9007199254740991,
+          "description": "Most agent turns per analysis"
+        },
+        "costTarget": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "description": "Spend in USD at which the agent is told to wrap up"
+        },
+        "costCap": { "type": "number", "exclusiveMinimum": 0, "description": "Hard spend limit in USD per analysis" },
+        "maxJars": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991,
+          "description": "Most mod jars scanned per analysis"
+        },
+        "jarCache": {
+          "type": "object",
+          "properties": {
+            "location": { "type": "string", "description": "Folder where downloaded mod jars are cached" },
+            "maxMB": {
+              "type": "number",
+              "exclusiveMinimum": 0,
+              "description": "Size limit of the jar cache in megabytes"
+            }
+          },
+          "required": ["location", "maxMB"],
+          "additionalProperties": false,
+          "description": "Cache for mod jars downloaded from Modrinth"
+        }
+      },
+      "required": [
+        "enabled",
+        "anthropicApiKey",
+        "githubToken",
+        "python",
+        "model",
+        "helperModel",
+        "effort",
+        "maxTurns",
+        "costTarget",
+        "costCap",
+        "maxJars",
+        "jarCache"
+      ],
+      "additionalProperties": false,
+      "description": "Configuration options for spark profile analysis"
+    },
+    "modmail": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "pingRoleId": {
+              "description": "Role pinged in the staff thread when a ticket opens. If null, nobody is pinged",
+              "type": ["string", "null"]
+            },
+            "maxUploadMB": {
+              "type": "number",
+              "exclusiveMinimum": 0,
+              "description": "Most bytes the bot re-uploads per message. Files past this total are sent as a link to the staff website"
+            },
+            "attachmentsLocation": { "type": "string", "description": "Folder where modmail attachments are saved" },
+            "attachmentsMaxMB": {
+              "type": "number",
+              "exclusiveMinimum": 0,
+              "description": "Total size of saved attachments. Past it, new Discord attachments stay as Discord links"
+            },
+            "polyplus": {
+              "type": "object",
+              "properties": {
+                "enabled": {
+                  "type": "boolean",
+                  "description": "Should players be able to open tickets from the in-game Support chat"
+                },
+                "apiUrl": { "type": "string", "description": "PolyPlus backend base URL, without a trailing slash" },
+                "bridgeToken": { "type": "string", "description": "The backend's SUPPORT_BRIDGE_TOKEN" }
+              },
+              "required": ["enabled", "apiUrl", "bridgeToken"],
+              "additionalProperties": false,
+              "description": "Bridge to in-game PolyPlus support chats"
+            },
+            "enabled": { "type": "boolean", "const": true, "description": "Should modmail run" },
+            "guildId": { "type": "string", "description": "Server the staff channel is in" },
+            "channelId": {
+              "type": "string",
+              "description": "Forum channel for modmail staff threads. Must be staff-only, since its threads inherit its permissions, and must not require tags"
+            }
+          },
+          "required": [
+            "pingRoleId",
+            "maxUploadMB",
+            "attachmentsLocation",
+            "attachmentsMaxMB",
+            "polyplus",
+            "enabled",
+            "guildId",
+            "channelId"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "pingRoleId": {
+              "description": "Role pinged in the staff thread when a ticket opens. If null, nobody is pinged",
+              "type": ["string", "null"]
+            },
+            "maxUploadMB": {
+              "type": "number",
+              "exclusiveMinimum": 0,
+              "description": "Most bytes the bot re-uploads per message. Files past this total are sent as a link to the staff website"
+            },
+            "attachmentsLocation": { "type": "string", "description": "Folder where modmail attachments are saved" },
+            "attachmentsMaxMB": {
+              "type": "number",
+              "exclusiveMinimum": 0,
+              "description": "Total size of saved attachments. Past it, new Discord attachments stay as Discord links"
+            },
+            "polyplus": {
+              "type": "object",
+              "properties": {
+                "enabled": {
+                  "type": "boolean",
+                  "description": "Should players be able to open tickets from the in-game Support chat"
+                },
+                "apiUrl": { "type": "string", "description": "PolyPlus backend base URL, without a trailing slash" },
+                "bridgeToken": { "type": "string", "description": "The backend's SUPPORT_BRIDGE_TOKEN" }
+              },
+              "required": ["enabled", "apiUrl", "bridgeToken"],
+              "additionalProperties": false,
+              "description": "Bridge to in-game PolyPlus support chats"
+            },
+            "enabled": { "type": "boolean", "const": false, "description": "Should modmail run" },
+            "guildId": { "type": "null", "description": "Must be null when modmail is disabled" },
+            "channelId": { "type": "null", "description": "Must be null when modmail is disabled" }
+          },
+          "required": [
+            "pingRoleId",
+            "maxUploadMB",
+            "attachmentsLocation",
+            "attachmentsMaxMB",
+            "polyplus",
+            "enabled",
+            "guildId",
+            "channelId"
+          ],
+          "additionalProperties": false
+        }
+      ],
+      "description": "Configuration options for DM based support tickets"
+    },
+    "web": {
+      "type": "object",
+      "properties": {
+        "enabled": { "type": "boolean", "description": "Should the staff website be served" },
+        "port": {
+          "type": "integer",
+          "exclusiveMinimum": 0,
+          "maximum": 9007199254740991,
+          "description": "Port the staff website listens on"
+        },
+        "publicUrl": {
+          "type": "string",
+          "pattern": "^https?:\\/\\/[^/]+$",
+          "description": "Public URL of the staff website, without a trailing slash. Used for links and Discord login"
+        },
+        "maxUploadMB": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "description": "Largest upload for one website reply. Bigger Discord attachments stay as Discord links"
+        },
+        "clientSecret": {
+          "type": "string",
+          "description": "The Discord application's OAuth2 client secret, used for staff login"
+        }
+      },
+      "required": ["enabled", "port", "publicUrl", "maxUploadMB", "clientSecret"],
+      "additionalProperties": false,
+      "description": "Staff website for reading and answering modmail tickets"
+    },
+    "other": {
+      "type": "object",
+      "properties": {
+        "configBackups": {
+          "type": "object",
+          "properties": {
+            "enabled": { "type": "boolean", "description": "Should config backups be made" },
+            "location": { "type": "string", "description": "The location of where these files should be saved" }
+          },
+          "required": ["enabled", "location"],
+          "additionalProperties": false,
+          "description": "Configuration options for config backup system"
+        },
+        "sqlitedb": { "type": "string", "description": "Path to the sqlite database" }
+      },
+      "required": ["configBackups", "sqlitedb"],
+      "additionalProperties": false,
+      "description": "Configuration options for misc/other stuff or things that don't have a good location"
+    }
+  },
+  "required": ["$schema", "configVersion", "discord", "logger", "sparkAnalysis", "modmail", "web", "other"],
+  "additionalProperties": false
+}

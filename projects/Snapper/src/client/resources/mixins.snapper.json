@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "package": "dev.spiritstudios.snapper.mixin",
+  "compatibilityLevel": "${java_version}",
+  "client": [
+    "CameraMixin",
+    "EntryListWidgetMixin",
+    "GameMenuMixin",
+    "KeyboardMixin",
+    "MinecraftClientMixin",
+    "ScreenshotRecorderMixin",
+    "TitleScreenMixin",
+    "accessor.CameraAccessor",
+    "accessor.EntryListWidgetAccessor"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

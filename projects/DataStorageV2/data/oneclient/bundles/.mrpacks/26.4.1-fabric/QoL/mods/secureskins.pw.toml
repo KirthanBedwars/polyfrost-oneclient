@@ -1,0 +1,17 @@
+id = "4C4XkPCE"
+enabled = true
+hidden = false
+name = "Secure Skins"
+filename = "secureskins-1.0.2+26.4-fabric.jar"
+side = "client"
+type = "advanced"
+
+[download]
+url = "https://cdn.modrinth.com/data/4C4XkPCE/versions/wtE8qpWE/secureskins-1.0.2%2B26.4-fabric.jar"
+hash-format = "sha512"
+hash = "52edf52653c47caa768bb8f0b6544d200eb277d183e5d69aae6f00451fb61f36011119e3c851e2cb2a444c5bab56aca3d8dd60498205f9ca1ce3fc3839a20077"
+
+[update]
+[update.modrinth]
+mod-id = "4C4XkPCE"
+version = "wtE8qpWE"

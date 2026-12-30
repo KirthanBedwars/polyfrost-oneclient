@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+
+  "id": "legacy-waveycapes",
+  "version": "${mod_version}",
+  "name": "LegacyWaveyCapes",
+  "description": "Simulated, waving capes for Fabric 1.8.9.",
+
+  "authors": [
+    {
+      "name": "Lunasa (ohlunasa)",
+      "contact": {
+        "email": "me@lunasa.dev",
+        "homepage": "https://lunasa.dev"
+      }
+    }
+  ],
+
+  "license": "GPL-3.0-only",
+  "icon": "assets/legacy-waveycapes/icon.png",
+  "environment": "client",
+  "accessWidener": "legacy-waveycapes.ct",
+
+  "entrypoints": {
+    "client-init": [
+      "org.polyfrost.waveycapes.WaveyCapesEntrypoint"
+    ],
+    "oneconfig:toggle": [
+      "org.polyfrost.waveycapes.WaveyCapesToggle"
+    ]
+  },
+
+  "mixins": [
+    "legacy-waveycapes.mixins.json"
+  ],
+
+  "depends": {
+    "minecraft": "1.8.9",
+    "fabricloader": ">=${loader_version}",
+    "fabric-language-kotlin": "*",
+    "osl-config": ">=0.6.0",
+    "osl-entrypoints": ">=0.6.0"
+  }
+}

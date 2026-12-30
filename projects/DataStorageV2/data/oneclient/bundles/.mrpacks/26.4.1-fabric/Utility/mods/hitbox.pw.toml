@@ -1,0 +1,17 @@
+id = "Mptc0jo6"
+enabled = true
+hidden = false
+name = "PolyHitbox"
+filename = "polyhitbox-1.5.1+26.4.jar"
+side = "client"
+type = "advanced"
+
+[download]
+url = "https://cdn.modrinth.com/data/Mptc0jo6/versions/bHK9eG1r/polyhitbox-1.5.1%2B26.4.jar"
+hash-format = "sha512"
+hash = "6d5fd31a3fb6c1f53fd5a0b0100ebd0ec304ad7af310db14eb648efd9b4021a240ff0d3f437556aeeda3786a4bd561be0cdd5eaae5130481cfda16ba79ed8740"
+
+[update]
+[update.modrinth]
+mod-id = "Mptc0jo6"
+version = "bHK9eG1r"

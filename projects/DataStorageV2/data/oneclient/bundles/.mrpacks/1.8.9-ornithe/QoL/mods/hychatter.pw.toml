@@ -1,0 +1,16 @@
+id = "Kgbfmh7g"
+enabled = true
+hidden = false
+name = "HyChatter"
+filename = "HyChatter-1.2.0-1.8.9_ornithe.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/Kgbfmh7g/versions/Gyvmu51b/HyChatter-1.2.0-1.8.9_ornithe.jar"
+hash-format = "sha512"
+hash = "b58e188045a65b65de43329923a4fd801c0370556dea92158d8ea8b7d39ed3b34996d5d734801e72cd175336216d7ae828c8a94c49b74df72519c06c8aaa8710"
+
+[update]
+[update.modrinth]
+mod-id = "Kgbfmh7g"
+version = "Gyvmu51b"

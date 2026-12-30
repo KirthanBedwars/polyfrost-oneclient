@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "${mod_id}",
+  "version": "${mod_version}",
+  "name": "${mod_name}",
+  "description": "${mod_description}",
+  "authors": [
+    "Polyfrost"
+  ],
+  "contact": {
+    "sources": "https://github.com/Polyfrost/OneClient",
+    "issues": "https://github.com/Polyfrost/OneClient/issues"
+  },
+  "environment": "client",
+  "entrypoints": {
+    "preLaunch": [
+      "org.polyfrost.oneclient.BundleUpdater"
+    ],
+    "client": [
+      {
+        "adapter": "kotlin",
+        "value": "org.polyfrost.oneclient.ui.OneClientUi"
+      }
+    ]
+  },
+  "mixins": ["mixins.oneclient.json"],
+  "depends": {
+    "minecraft": "${minor_mc_version}",
+    "fabricloader": ">=0.16.0",
+    "fabric-api": "*",
+    "java": ">=21",
+    "fabric-language-kotlin": ">=1.14.1",
+    "oneconfigv1": ">=${oneconfig_version}",
+    "polycompose": ">=${polycompose_version}"
+  },
+  "custom": {
+    "modmenu": {
+      "links": {
+        "modmenu.discord": "https://discord.gg/polyfrost"
+      }
+    },
+    "polyplus:menu": [
+      {
+        "id": "oneclient:bundles",
+        "tooltip": "OneClient bundles",
+        "icon": "assets/oneclient/icon/package.svg",
+        "screen": "org.polyfrost.oneclient.ui.BundlesScreenFactory",
+        "badge": "org.polyfrost.oneclient.ui.BundlesBadge",
+        "prompt": "org.polyfrost.oneclient.ui.MenuPrompts"
+      }
+    ]
+  }
+}

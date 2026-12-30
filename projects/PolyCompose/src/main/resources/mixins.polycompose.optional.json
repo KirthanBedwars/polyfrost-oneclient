@@ -1,0 +1,13 @@
+{
+    "required": false,
+    "compatibilityLevel": "${java}",
+    "minVersion": "0.8",
+    "package": "org.polyfrost.compose.minecraft.mixin",
+    "plugin": "org.polyfrost.compose.minecraft.PolyComposeOptionalMixinPlugin",
+    "mixinextras": {
+        "minVersion": "0.5.0"
+    },
+    "injectors": {
+        "defaultRequire": 0
+    }
+}

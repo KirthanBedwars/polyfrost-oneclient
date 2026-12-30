@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "${mod_id}",
+  "version": "${mod_version}",
+  "name": "${mod_name}",
+  "icon": "icon.png",
+  "authors": [
+    "Polyfrost"
+  ],
+  "contact": {
+    "sources": "https://github.com/Polyfrost/ChatTweaks",
+    "issues": "https://github.com/Polyfrost/ChatTweaks/issues"
+  },
+  "contributors": [
+    "awruff"
+  ],
+  "license": "CC-BY-NC-SA-4.0",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      {
+        "adapter": "kotlin",
+        "value": "org.polyfrost.chattweaks.ChatTweaks"
+      }
+    ]
+  },
+  "mixins": [
+    "chattweaks.mixins.json"
+  ],
+  "accessWidener": "chattweaks.ct",
+  "depends": {
+    "minecraft": "${minecraft_version_range}",
+    "fabricloader": ">=${loader_version}",
+    "fabric-language-kotlin": "*",
+    "oneconfigv1": ">=${oneconfig_version}"
+  },
+  "breaks": {
+    "chatpatches": "*"
+  },
+  "custom": {
+    "modmenu": {
+      "links": {
+        "modmenu.discord": "https://discord.gg/polyfrost"
+      }
+    }
+  }
+}

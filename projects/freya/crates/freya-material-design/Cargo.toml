@@ -1,0 +1,26 @@
+[package]
+name = "freya-material-design"
+version.workspace = true
+edition = "2024"
+description = "Material Design Components for Freya apps"
+license = "MIT"
+authors = ["Marc Espín <mespinsanz@gmail.com>"]
+readme = "../../README.md"
+homepage = "https://freyaui.dev/"
+repository = "https://github.com/freya-rs/freya"
+keywords = ["gui", "ui", "desktop", "skia"]
+categories = ["gui", "asynchronous"]
+
+[lints]
+workspace = true
+
+[dependencies]
+freya-core = { workspace = true }
+freya-engine = { workspace = true }
+freya-animation = { workspace = true }
+torin = { workspace = true }
+freya-components = { workspace = true }
+
+[dev-dependencies]
+freya = { path = "../freya", features = ["engine", "material-design"] }
+freya-testing = { workspace = true }

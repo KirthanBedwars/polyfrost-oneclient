@@ -1,0 +1,16 @@
+id = "SIRG6coC"
+enabled = true
+hidden = false
+name = "Vignette Tweaks"
+filename = "vignettetweaks-2.0.0+26.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/SIRG6coC/versions/6mMJCit3/vignettetweaks-2.0.0%2B26.1.jar"
+hash-format = "sha512"
+hash = "ced221ba74fa3657f848ce7c4df97935cf36c45b93d405ef078b80b0c49c6040ad203ec3e44a9aa4b2720a6e3d76455d45265bf1f45d0257730e59c929dec41c"
+
+[update]
+[update.modrinth]
+mod-id = "SIRG6coC"
+version = "6mMJCit3"

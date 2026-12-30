@@ -1,0 +1,308 @@
+[package]
+name = "examples"
+edition = "2024"
+publish = false
+
+[lints]
+workspace = true
+
+[features]
+default = ["gpu"]
+gpu = ["freya/gpu"]
+hotpath = ["freya/hotpath"]
+hotreload = ["freya/hotreload"]
+hotpath-alloc = ["hotpath/hotpath-alloc"]
+devtools = ["freya/devtools"]
+metrics = ["freya/metrics"]
+plot = ["freya/plot"]
+
+
+[workspace]
+members = [
+  "./crates/freya",
+  "./crates/freya-core",
+  "./crates/tiny-diff",
+  "./crates/torin",
+  "./crates/ragnarok",
+  "./crates/freya-clipboard",
+  "./crates/freya-edit",
+  "./crates/freya-winit",
+  "./crates/freya-components",
+  "./crates/freya-video",
+  "./crates/freya-markdown",
+  "./crates/pathgraph",
+  "./crates/tiny-cache",
+  "./crates/tiny-notify",
+  "./crates/freya-animation",
+  "./crates/freya-router",
+  "./crates/freya-router-macro",
+  "./crates/freya-testing",
+  "./crates/freya-i18n",
+  "./crates/freya-metrics-plugin",
+  "./crates/freya-borderless-plugin",
+  "./crates/freya-radio",
+  "./crates/freya-engine",
+  "./crates/freya-devtools",
+  "./crates/freya-devtools-app",
+  "./crates/freya-icons",
+  "./crates/freya-sdk",
+  "./crates/freya-material-design",
+  "./crates/freya-plotters-backend",
+  "./crates/freya-query",
+  "./crates/freya-html",
+  "./crates/freya-terminal",
+  "./crates/freya-code-editor",
+  "./crates/freya-camera",
+  "./crates/freya-android",
+  "./crates/freya-web",
+  "./examples/ai-chat",
+  "./examples/state_query_sqlite",
+  "./examples/android",
+  "./examples/web",
+  "./examples/component_video",
+  "./examples/feature_camera",
+  "./examples/feature_html",
+  "./examples/feature_software_renderer",
+  "./examples/feature_tray",
+  "./examples/feature_tray_radio_state",
+]
+
+[workspace.package]
+version = "0.6.0-alpha.3"
+
+[workspace.metadata.release]
+rate-limit.existing-packages = 40
+
+[workspace.dependencies]
+tiny-diff = { path = "./crates/tiny-diff", version = "0.6.0-alpha.3" }
+freya = { path = "./crates/freya", version = "0.6.0-alpha.3" }
+freya-core = { path = "./crates/freya-core", version = "0.6.0-alpha.3" }
+torin = { path = "./crates/torin", version = "0.6.0-alpha.3" }
+ragnarok = { path = "./crates/ragnarok", version = "0.6.0-alpha.3" }
+freya-clipboard = { path = "./crates/freya-clipboard", version = "0.6.0-alpha.3" }
+freya-edit = { path = "./crates/freya-edit", version = "0.6.0-alpha.3" }
+freya-winit = { path = "./crates/freya-winit", version = "0.6.0-alpha.3", default-features = false }
+freya-components = { path = "./crates/freya-components", version = "0.6.0-alpha.3" }
+freya-video = { path = "./crates/freya-video", version = "0.6.0-alpha.3" }
+freya-markdown = { path = "./crates/freya-markdown", version = "0.6.0-alpha.3" }
+pathgraph = { path = "./crates/pathgraph/", version = "0.6.0-alpha.3" }
+tiny-cache = { path = "./crates/tiny-cache", version = "0.6.0-alpha.3" }
+tiny-notify = { path = "./crates/tiny-notify", version = "0.6.0-alpha.3" }
+freya-animation = { path = "./crates/freya-animation", version = "0.6.0-alpha.3" }
+freya-router = { path = "./crates/freya-router", version = "0.6.0-alpha.3" }
+freya-router-macro = { path = "./crates/freya-router-macro", version = "0.6.0-alpha.3" }
+freya-testing = { path = "./crates/freya-testing", version = "0.6.0-alpha.3" }
+freya-i18n = { path = "./crates/freya-i18n", version = "0.6.0-alpha.3" }
+freya-metrics-plugin = { path = "./crates/freya-metrics-plugin", version = "0.6.0-alpha.3" }
+freya-borderless-plugin = { path = "./crates/freya-borderless-plugin", version = "0.6.0-alpha.3" }
+freya-radio = { path = "./crates/freya-radio", version = "0.6.0-alpha.3" }
+freya-engine = { path = "./crates/freya-engine", version = "0.6.0-alpha.3" }
+freya-devtools = { path = "./crates/freya-devtools", version = "0.6.0-alpha.3" }
+freya-icons = { path = "./crates/freya-icons", version = "0.6.0-alpha.3" }
+freya-sdk = { path = "./crates/freya-sdk", version = "0.6.0-alpha.3" }
+freya-material-design = { path = "./crates/freya-material-design", version = "0.6.0-alpha.3" }
+freya-plotters-backend = { path = "./crates/freya-plotters-backend", version = "0.6.0-alpha.3" }
+freya-query = { path = "./crates/freya-query", version = "0.6.0-alpha.3" }
+freya-html = { path = "./crates/freya-html", version = "0.6.0-alpha.3" }
+freya-terminal = { path = "./crates/freya-terminal", version = "0.6.0-alpha.3", default-features = false }
+freya-code-editor = { path = "./crates/freya-code-editor", version = "0.6.0-alpha.3" }
+freya-camera = { path = "./crates/freya-camera", version = "0.6.0-alpha.3" }
+freya-android = { path = "./crates/freya-android", version = "0.6.0-alpha.3" }
+freya-web = { path = "./crates/freya-web", version = "0.6.0-alpha.3" }
+mundy = { version = "0.2.3", default-features = false, features = [
+  "async-io",
+  "callback",
+  "accent-color",
+] }
+
+# core
+generational-box = "0.7"
+tracing = "0.1.41"
+tracing-subscriber = { version = "0.3.19", features = ["env-filter"] }
+rustc-hash = "2.1.1"
+bitflags = "2.9.3"
+# Core/async
+futures-util = "0.3.31"
+futures-channel = "0.3.31"
+futures-lite = "2.6.1"
+async-io = "2.5.0"
+async-channel = "2.5.0"
+blocking = "1.6.2"
+ureq = "3.1.4"
+reqwest = { version = "0.12", default-features = false, features = [
+  "blocking",
+  "http2",
+  "rustls-tls",
+] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+url = "2.5"
+linkify = "0.11"
+open = "5.1"
+rusqlite = { version = "0.41.1", features = ["bundled"] }
+
+# Animations
+easer = "0.3.0"
+
+# Text editing
+ropey = "1.6.1"
+keyboard-types = "0.8.0"
+
+# Layout
+euclid = "0.22.9"
+
+# Layers, Ragnarok, etc
+itertools = "0.14.0"
+
+# Rendering
+freya-skia-safe = { version = "0.105.0-beta.5", features = [
+  "textlayout",
+  "svg",
+  "webp",
+] }
+bytes = "1.10.1"
+rfd = "0.17"
+
+# Desktop renderer
+raw-window-handle = "0.6.0"
+winit = "0.31.0-beta.4"
+
+# Tray
+tray-icon = { version = "0.26.1", default-features = false, features = [
+  "ksni",
+] }
+
+# OpenGL
+gl = "0.14.0"
+glutin = "0.32.0"
+
+# Vulkan
+ash = "^0.38"
+ash-window = "0.13.0"
+
+# Software rendering
+softbuffer = "0.4.8"
+
+# accessibility
+accesskit = "0.25.1"
+accesskit_xplat = "0.2.1"
+
+# Performance
+hotpath = "0.32.1"
+
+# Errors
+anyhow = "1.0.100"
+thiserror = "2.0.17"
+
+# Images
+image = "0.25.6"
+
+# Video
+ffmpeg-sidecar = "2.7"
+rodio = { version = "0.20", default-features = false }
+
+# SDK
+tokio = { version = "1.0", default-features = false }
+
+[dev-dependencies]
+freya = { path = "./crates/freya", default-features = false, features = [
+  "all-crossplatform-cpu",
+] }
+freya-core = { workspace = true, features = ["debug-integrity", "test"] }
+freya-engine = { workspace = true }
+torin = { workspace = true }
+freya-edit = { workspace = true }
+freya-winit = { workspace = true }
+freya-testing = { workspace = true }
+freya-i18n = { workspace = true }
+freya-metrics-plugin = { workspace = true }
+freya-radio = { workspace = true }
+tree-sitter-rust = "0.24"
+
+freya-skia-safe = { workspace = true }
+
+tracing-subscriber = { workspace = true }
+
+rand = "0.10"
+
+async-io = { workspace = true }
+futures-lite = { workspace = true }
+futures-channel = { workspace = true }
+
+ropey = { workspace = true }
+
+hotpath = { workspace = true }
+
+itertools = { workspace = true }
+
+# SDK examples and Tokio Integration
+tokio = { workspace = true, features = ["rt", "rt-multi-thread", "time"] }
+
+# File picker example
+rfd = { workspace = true }
+
+# Hacker News example
+serde = { workspace = true }
+serde_json = { workspace = true }
+open = { workspace = true }
+ureq = { workspace = true }
+blocking = { workspace = true }
+
+futures-util = { workspace = true }
+
+[workspace.lints.clippy]
+redundant_clone = "warn"
+
+[profile.release]
+lto = true
+opt-level = 3
+
+[profile.size-release]
+inherits = "release"
+opt-level = "z"
+panic = "abort"
+strip = "symbols"
+
+[profile.bench]
+lto = true
+opt-level = 3
+
+[profile.web-release]
+inherits = "release"
+codegen-units = 1
+opt-level = "z"
+panic = "abort"
+strip = "symbols"
+
+# Optimizes the freya devtools server
+[profile.dev.package.freya-devtools]
+opt-level = 3
+
+# Always optimize the Blitz HTML stack (parsing, styling, layout), even in dev
+# builds, otherwise resolving documents is too slow.
+[profile.dev.package.blitz-dom]
+opt-level = 3
+[profile.dev.package.blitz-html]
+opt-level = 3
+[profile.dev.package.blitz-paint]
+opt-level = 3
+[profile.dev.package.blitz-traits]
+opt-level = 3
+[profile.dev.package.anyrender]
+opt-level = 3
+[profile.dev.package.stylo]
+opt-level = 3
+[profile.dev.package.selectors]
+opt-level = 3
+[profile.dev.package.servo_arc]
+opt-level = 3
+[profile.dev.package.parley]
+opt-level = 3
+[profile.dev.package.skrifa]
+opt-level = 3
+[profile.dev.package.fontique]
+opt-level = 3
+[profile.dev.package.kurbo]
+opt-level = 3
+[profile.dev.package.peniko]
+opt-level = 3

@@ -1,0 +1,41 @@
+{
+	"schemaVersion": 1,
+	"id": "snapper",
+	"version": "${mod_version}",
+	"name": "Snapper",
+	"description": "Screenshots, made simple.",
+	"authors": [
+		"WorldWidePixel",
+		"CallMeEcho",
+		"hama"
+	],
+	"contact": {
+		"homepage": "https://spiritstudios.dev",
+		"sources": "https://github.com/SpiritGameStudios/Snapper",
+		"issues": "https://github.com/SpiritGameStudios/Snapper/issues"
+	},
+	"license": "MPL-2.0",
+	"icon": "assets/snapper/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"dev.spiritstudios.snapper.SnapperEntrypoint"
+		]
+	},
+	"mixins": [
+		"mixins.snapper.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.15.11",
+		"minecraft": "${mc_version}",
+		"fabric-api": "*",
+		"java": ">=${java_version}"
+	},
+	"custom": {
+		"modmenu": {
+			"links": {
+				"modmenu.discord": "https://discord.gg/TTmx7d2axf"
+			}
+		}
+	}
+}

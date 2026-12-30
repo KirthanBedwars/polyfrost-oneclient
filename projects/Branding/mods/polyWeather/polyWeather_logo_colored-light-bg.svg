@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="160" height="160" viewBox="0 0 160 160">
+  <defs>
+    <linearGradient id="linear-gradient" y1="0.02" x2="0.925" y2="0.952" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#0a5be8"/>
+      <stop offset="1" stop-color="#052e74"/>
+    </linearGradient>
+  </defs>
+  <g id="Group_1360" data-name="Group 1360" transform="translate(7866 15063)">
+    <g id="Rectangle_837" data-name="Rectangle 837" transform="translate(-7866 -15063)" fill="#ecf2ff" stroke="rgba(255,255,255,0.5)" stroke-width="1">
+      <rect width="160" height="160" rx="32" stroke="none"/>
+      <rect x="0.5" y="0.5" width="159" height="159" rx="31.5" fill="none"/>
+    </g>
+    <g id="Group_1307" data-name="Group 1307" transform="translate(-1100.224 -2154.043)">
+      <path id="cloud-showers-heavy" d="M19,94.416a4.744,4.744,0,0,1-1.593-.273A26.494,26.494,0,0,1,8.48,49.874a4.782,4.782,0,0,0,1.65-4.3,38.962,38.962,0,0,1-.158-13.816A38,38,0,0,1,40.521.654,38.5,38.5,0,0,1,82.29,21.878,4.969,4.969,0,0,0,85.844,24.6c31.21,5.83,39.311,48.67,12.267,65.389a4.782,4.782,0,1,1-5.155-8.053c19.818-12.028,13.792-43.9-8.981-47.962a14.39,14.39,0,0,1-10.32-8,28.694,28.694,0,0,0-54.241,7.331,29.344,29.344,0,0,0,.115,10.426,14.347,14.347,0,0,1-4.61,13.214A16.863,16.863,0,0,0,20.593,85.12,4.782,4.782,0,0,1,19,94.416Z" transform="translate(-6743.034 -12887.002)" fill="url(#linear-gradient)"/>
+      <rect id="Rectangle_832" data-name="Rectangle 832" width="10.108" height="46.75" rx="5.054" transform="translate(-6683.274 -12818.892) rotate(23)" fill="#2360c9"/>
+      <g id="Group_1306" data-name="Group 1306" transform="translate(-6683 -12818.892)">
+        <rect id="Rectangle_831" data-name="Rectangle 831" width="10.108" height="47.83" rx="5.054" transform="matrix(0.921, 0.391, -0.391, 0.921, 18.689, 0)" fill="#0a5be8"/>
+        <ellipse id="Ellipse_114" data-name="Ellipse 114" cx="5.054" cy="5.054" rx="5.054" ry="5.054" transform="translate(6.991 23.056)" fill="#0a5be8" opacity="0.75"/>
+        <ellipse id="Ellipse_116" data-name="Ellipse 116" cx="5.054" cy="5.054" rx="5.054" ry="5.054" transform="translate(1.477 35.921)" fill="#0a5be8" opacity="0.4"/>
+      </g>
+      <rect id="Rectangle_833" data-name="Rectangle 833" width="10.108" height="33.748" rx="5.054" transform="matrix(0.921, 0.391, -0.391, 0.921, -6705.168, -12818.892)" fill="#0a5be8"/>
+      <g id="Ellipse_117" data-name="Ellipse 117" transform="translate(-6692.202 -12810.104)" fill="#c7d4e9" stroke="#2360c9" stroke-width="3">
+        <circle cx="7.352" cy="7.352" r="7.352" stroke="none"/>
+        <circle cx="7.352" cy="7.352" r="5.852" fill="none"/>
+      </g>
+      <ellipse id="Ellipse_118" data-name="Ellipse 118" cx="5.054" cy="5.054" rx="5.054" ry="5.054" transform="translate(-6721.259 -12784.051)" fill="#2360c9" opacity="0.5"/>
+    </g>
+  </g>
+</svg>

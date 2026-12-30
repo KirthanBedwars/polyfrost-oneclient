@@ -1,0 +1,26 @@
+{
+	"schemaVersion": 1,
+	"id": "quick-pack",
+	"version": "${modVersion}",
+	"name": "quick-pack",
+	"description": "Improve datapack / resourcepack zip file loading times",
+	"authors": [
+		"Drex"
+	],
+	"license": "GPLv3",
+	"icon": "assets/quick-pack/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"me.drex.quickpack.fabric.QuickPackFabric"
+		]
+	},
+	"mixins": [
+		"quick-pack.mixins.json"
+	],
+	"accessWidener": "quick-pack.classtweaker",
+	"depends": {
+		"fabricloader": ">=0.17.3",
+		"java": ">=${javaVersion}"
+	}
+}

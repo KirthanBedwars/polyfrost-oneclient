@@ -1,0 +1,62 @@
+{
+    "schemaVersion": 1,
+    "id": "${mod_id}",
+    "version": "${mod_version}",
+    "name": "${mod_name}",
+    "description": "${mod_description}",
+    "authors": [
+        "Polyfrost"
+    ],
+    "license": "PolyForm-Shield-1.0.0",
+    "contact": {
+        "sources": "https://github.com/Polyfrost/Polydium",
+        "issues": "https://github.com/Polyfrost/Polydium/issues"
+    },
+    "environment": "client",
+    "entrypoints": {
+        "preLaunch": [
+            "org.polyfrost.polydium.early.EarlyVulkanPreLaunch"
+        ],
+        "client": [
+            "org.polyfrost.polydium.client.PolydiumClient"
+        ],
+        "mixinsquared": [
+            "org.polyfrost.polydium.early.LunarMixinCheck",
+            "org.polyfrost.polydium.compat.IrisMixinTweaks",
+            "org.polyfrost.polydium.compat.SodiumEntityCullSwap"
+        ],
+        "mixinsquared-adjuster": [
+            "org.polyfrost.polydium.compat.IrisMixinTweaks"
+        ]
+    },
+    "languageAdapters": {
+        "polydium-early": "org.polyfrost.polydium.early.EarlyVulkan"
+    },
+    "mixins": [
+        "mixins.${mod_id}.json"
+    ],
+    "accessWidener": "${mod_id}.ct",
+    "depends": {
+        "minecraft": "${minecraft_version_range}",
+        "fabric-api": "*",
+        "fabricloader": ">=${loader_version}",
+        "java": ">=21",
+        "fabric-language-kotlin": ">=1.13.13",
+        "oneconfigv1": ">=${oneconfig_version}"
+    },
+    "recommends": "${recommends}",
+    "breaks": "${breaks}",
+    "conflicts": {
+        "vulkanmod": "*"
+    },
+    "custom": {
+        "modmenu": {
+            "links": {
+                "modmenu.discord": "https://discord.gg/polyfrost"
+            }
+        },
+        "dynamic_fps": {
+            "optimized_overlay": false
+        }
+    }
+}

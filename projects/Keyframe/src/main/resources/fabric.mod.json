@@ -1,0 +1,32 @@
+{
+	"schemaVersion": 1,
+	"id": "${mod_id}",
+	"version": "${mod_version}",
+	"name": "${mod_name}",
+	"description": "Record Minecraft exactly as you saw it, then edit and export videos without leaving the game.",
+	"license": "AGPL-3.0-only WITH AdditionRef-Minecraft-Linking-Exception",
+	"icon": "assets/keyframe/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			{
+				"value": "org.polyfrost.keyframe.KeyframeMod",
+				"adapter": "kotlin"
+			}
+		],
+		"voicechat": [
+			"org.polyfrost.keyframe.recording.SimpleVoiceChat"
+		]
+	},
+	"accessWidener": "keyframe.accesswidener",
+	"mixins": [
+		"keyframe.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=${loader_version}",
+		"minecraft": "${minecraft_version_range}",
+		"java": ">=${java_version}",
+		"fabric-language-kotlin": "*",
+		"oneconfigv1": ">=${oneconfig_version}"
+	}
+}

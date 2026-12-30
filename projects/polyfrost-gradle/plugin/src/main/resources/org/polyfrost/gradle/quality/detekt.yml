@@ -1,0 +1,222 @@
+config:
+  excludes: ['Compose', 'Compose>.*', 'Compose>.*>.*']
+
+complexity:
+  active: true
+  ComplexCondition:
+    allowedConditions: 8
+  CyclomaticComplexMethod:
+    allowedComplexity: 40
+    ignoreSimpleWhenEntries: true
+    ignoreNestingFunctions: true
+    ignoreLocalFunctions: true
+    ignoreAnnotated: ['Composable']
+  LargeClass:
+    allowedLines: 1500
+    excludes: ['**/test/**', '**/testFixtures/**']
+  LongMethod:
+    allowedLines: 150
+    ignoreAnnotated: ['Composable']
+  LongParameterList:
+    allowedFunctionParameters: 12
+    allowedConstructorParameters: 14
+    ignoreDefaultParameters: true
+    ignoreAnnotated: ['Composable']
+  NestedBlockDepth:
+    allowedDepth: 8
+  TooManyFunctions:
+    active: false
+
+empty-blocks:
+  active: true
+  EmptyFunctionBlock:
+    ignoreOverridden: true
+
+coroutines:
+  active: true
+  GlobalCoroutineUsage:
+    active: true
+  InjectDispatcher:
+    excludes: ['**/test/**', '**/testFixtures/**']
+  SuspendFunInFinallySection:
+    active: true
+  SuspendFunSwallowedCancellation:
+    active: true
+
+naming:
+  active: true
+  FunctionNaming:
+    functionPattern: '[a-z][a-zA-Z0-9]*|`[a-z][a-zA-Z0-9_]*\$[a-zA-Z][a-zA-Z0-9]*`'
+    ignoreAnnotated: ['Composable', 'Test']
+  MatchingDeclarationName:
+    active: false
+  TopLevelPropertyNaming:
+    constantPattern: '[A-Z][_A-Za-z0-9]*'
+
+exceptions:
+  active: true
+  ErrorUsageWithThrowable:
+    active: false
+  NotImplementedDeclaration:
+    active: true
+    excludes: ['**/test/**', '**/testFixtures/**']
+  ObjectExtendsThrowable:
+    active: true
+  TooGenericExceptionCaught:
+    exceptionNames:
+      - 'ArrayIndexOutOfBoundsException'
+      - 'Error'
+      - 'IllegalMonitorStateException'
+      - 'IndexOutOfBoundsException'
+      - 'NullPointerException'
+
+performance:
+  active: true
+  SpreadOperator:
+    active: false
+  UnnecessaryPartOfBinaryExpression:
+    active: true
+  UnnecessaryTypeCasting:
+    active: true
+
+potential-bugs:
+  active: true
+  ExitOutsideMain:
+    active: true
+  MissingSuperCall:
+    active: false
+  HasPlatformType:
+    excludes: ['**/test/**', '**/testFixtures/**']
+  LateinitUsage:
+    active: true
+    # JUnit fills in fields such as @TempDir
+    excludes: ['**/test/**', '**/testFixtures/**']
+  UnconditionalJumpStatementInLoop:
+    active: true
+  UnnecessaryNotNullCheck:
+    active: true
+  UnreachableCode:
+    active: false
+
+standard-library:
+  active: true
+  CharArrayToStringCall:
+    active: true
+  DontDowncastCollectionTypes:
+    active: true
+  DoubleMutabilityForCollection:
+    active: false
+  UseEmptyCounterpart:
+    active: false
+  UseOrEmpty:
+    active: false
+
+style:
+  active: true
+  ExplicitCollectionElementAccessMethod:
+    active: false
+  ForbiddenMethodCall:
+    active: true
+    excludes: ['**/test/**', '**/testFixtures/**']
+    methods:
+      - reason: 'println writes to stdout, outside the game log. Log through a logger instead, e.g. LoggerFactory.getLogger("<modid>").info(...).'
+        value: 'kotlin.io.println'
+      - reason: 'print writes to stdout, outside the game log. Log through a logger instead, e.g. LoggerFactory.getLogger("<modid>").info(...).'
+        value: 'kotlin.io.print'
+      - reason: 'printStackTrace writes to stderr, outside the game log. Pass the exception to a logger instead, e.g. logger.error("...", e).'
+        value: 'kotlin.printStackTrace'
+      - reason: 'printStackTrace writes to stderr, outside the game log. Pass the exception to a logger instead, e.g. logger.error("...", e).'
+        value: 'java.lang.Throwable.printStackTrace'
+  ForbiddenVoid:
+    ignoreUsageInGenerics: true
+  FunctionOnlyReturningConstant:
+    ignoreAnnotated: ['Deprecated']
+  LoopWithTooManyJumpStatements:
+    active: false
+  MagicNumber:
+    active: false
+  MaxLineLength:
+    active: false
+  RedundantConstructorKeyword:
+    active: false
+  ReturnCount:
+    active: false
+  StringShouldBeRawString:
+    active: false
+  ThrowsCount:
+    max: 4
+  UnnecessaryBracesAroundTrailingLambda:
+    active: false
+  UnnecessaryFullyQualifiedName:
+    active: true
+    ignoredFullyQualifiedNames:
+      - 'java.lang.Boolean'
+      - 'java.lang.Byte'
+      - 'java.lang.CharSequence'
+      - 'java.lang.Cloneable'
+      - 'java.lang.Comparable'
+      - 'java.lang.Double'
+      - 'java.lang.Enum'
+      - 'java.lang.Float'
+      - 'java.lang.Iterable'
+      - 'java.lang.Long'
+      - 'java.lang.Number'
+      - 'java.lang.Short'
+      - 'java.lang.String'
+      - 'java.lang.Throwable'
+      - 'java.lang.annotation.Annotation'
+      - 'java.util.Collection'
+      - 'java.util.Iterator'
+      - 'java.util.List'
+      - 'java.util.ListIterator'
+      - 'java.util.Map'
+      - 'java.util.Map.Entry'
+      - 'java.util.Set'
+  UnusedImport:
+    active: false
+  UnusedParameter:
+    ignoreAnnotated: ['Deprecated']
+  UnusedPrivateFunction:
+    # OneConfig calls these through reflection
+    ignoreAnnotated: ['Button', 'Handler', 'Subscribe']
+  VarCouldBeVal:
+    # OneConfig writes option fields through reflection
+    ignoreAnnotated:
+      - 'Checkbox'
+      - 'Color'
+      - 'DraggableList'
+      - 'Dropdown'
+      - 'File'
+      - 'ItemList'
+      - 'Keybind'
+      - 'MultiSelectDropdown'
+      - 'Number'
+      - 'RadioButton'
+      - 'RangeNumberList'
+      - 'RangeSlider'
+      - 'Slider'
+      - 'Switch'
+      - 'Text'
+  WildcardImport:
+    active: false
+
+Compose:
+  ComposableParamOrder:
+    ignoreAnnotated: ['Deprecated']
+  CompositionLocalAllowlist:
+    active: false
+  LambdaParameterEventTrailing:
+    ignoreAnnotated: ['Deprecated']
+  MissingNonRestartableComposable:
+    active: false
+  ModifierMissing:
+    # PolyCompose composables take PolyModifier instead of Compose's Modifier
+    customModifiers: ['PolyModifier']
+  ModifierWithoutDefault:
+    ignoreAnnotated: ['Deprecated']
+  ParameterNaming:
+    ignoreAnnotated: ['Deprecated']
+  UnnecessaryComposable:
+    ignoreAnnotated: ['Deprecated']
+  UnnecessaryLaunchedEffect:
+    active: false

@@ -1,0 +1,32 @@
+mod.id = "chatting"
+mod.name = "Chatting"
+mod.version = "3.2.11"
+mod.description = "Bringing a fresh look to the Minecraft chat, with various improvements and features."
+
+publish.modrinth = "8pJYUDNi"
+publish.curseforge = "1147241"
+publish.github = "Polyfrost/Chatting"
+
+deps.oneconfig = "1.13.0"
+
+["1.8.9"]
+deps.osl = "0.21.0"
+deps.modmenu = "0.5.0+mc1.8.9"
+
+["1.21.1"]
+deps.modmenu = "11.0.4"
+
+["1.21.11"]
+deps.modmenu = "17.0.0"
+
+["26.1"]
+deps.modmenu = "18.0.0"
+
+["26.2"]
+deps.modmenu = "20.0.1"
+
+["26.3"]
+deps.modmenu = "21.0.0-beta.1"
+
+["26.4"]
+deps.modmenu = "22.0.0-beta.2"

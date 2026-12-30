@@ -1,0 +1,16 @@
+id = "eHe8QhtD"
+enabled = true
+hidden = true
+name = "PolyCompose"
+filename = "polycompose-1.8.9-ornithe-3.3.0.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/eHe8QhtD/versions/DiKGdmSF/polycompose-1.8.9-ornithe-3.3.0.jar"
+hash-format = "sha512"
+hash = "c09b9a028665e2a473a3bf5ef029df47275960327160305b33b86a8f9db1071fcf23bc790385362dc27ebd3b8a4c33e4c4170c2096ea028976fcd4ead4ba274c"
+
+[update]
+[update.modrinth]
+mod-id = "eHe8QhtD"
+version = "DiKGdmSF"

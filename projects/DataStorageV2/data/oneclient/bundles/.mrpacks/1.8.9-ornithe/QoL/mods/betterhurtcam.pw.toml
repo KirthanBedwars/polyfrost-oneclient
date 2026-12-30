@@ -1,0 +1,23 @@
+id = "betterhurtcam"
+enabled = true
+hidden = false
+name = "BetterHurtCam"
+filename = "BetterHurtCam-1.15.4+mc1.8.9-ornithe.jar"
+side = "client"
+type = "normal"
+
+[overrides]
+icon = "https://raw.githubusercontent.com/Polyfrost/betterhurtcam/ornithe-1.8.9/src/main/resources/assets/betterhurtcam/icon.png"
+name = "BetterHurtCam"
+authors = ["uku", "thecount"]
+description = "Removes or reduces the screen shake when you take damage."
+
+[download]
+url = "https://cdn.modrinth.com/data/DQKdq5re/versions/8BCdnKYx/BetterHurtCam-1.15.4%2Bmc1.8.9-ornithe.jar"
+hash-format = "sha512"
+hash = "75644a7c62d4f662c4a880ac95f81fb913d5a57ed423ded034754caa70a291a62a3c3da242cf6168b5cc8ab2345f619127738d37627c10e903923424aa33f6f4"
+
+[update]
+[update.modrinth]
+mod-id = "DQKdq5re"
+version = "8BCdnKYx"

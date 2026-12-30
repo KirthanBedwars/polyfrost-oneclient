@@ -1,0 +1,7 @@
+[wrap-git]
+directory=harfbuzz
+url=https://github.com/LWJGL-CI/harfbuzz.git
+revision=HEAD
+
+[provide]
+dependency_names = harfbuzz, harfbuzz-cairo, harfbuzz-gobject, harfbuzz-icu, harfbuzz-subset

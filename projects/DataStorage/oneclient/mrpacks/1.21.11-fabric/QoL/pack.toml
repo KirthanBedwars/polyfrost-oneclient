@@ -1,0 +1,21 @@
+name = "OneClient 1.21.11 Fabric [QoL]"
+author = "Polyfrost"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+poly-format = "1"
+enabled = true
+category = "QoL"
+id = "qol-1.21.11-fabric"
+update-url = "oneclient/generated/qol-1.21.11-fabric.mrpack"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "5f020ae0a663ba612424146c41b0f08aef629e1abdb9e3de327531bfd180495c"
+
+[versions]
+fabric = "0.19.3"
+minecraft = "1.21.11"
+
+[options]
+acceptable-game-versions = []

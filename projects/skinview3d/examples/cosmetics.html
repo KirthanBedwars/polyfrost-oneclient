@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>skinview3d — cosmetics test bench</title>
+		<link rel="stylesheet" href="./cosmetics.css" />
+	</head>
+	<body>
+		<main>
+			<section class="stage">
+				<canvas id="viewer"></canvas>
+				<div class="stage-controls">
+					<label>
+						Pose
+						<select id="animation">
+							<option value="idle">idle</option>
+							<option value="walk">walk</option>
+							<option value="run">run</option>
+							<option value="fly">fly</option>
+							<option value="wave">wave</option>
+							<option value="crouch">crouch</option>
+							<option value="swim">swim</option>
+							<option value="none">none (T-pose)</option>
+						</select>
+					</label>
+					<label><input type="checkbox" id="rotate" checked /> spin</label>
+					<label><input type="checkbox" id="outer-layer" checked /> 2nd skin layer</label>
+					<button type="button" id="front">front</button>
+					<button type="button" id="back">back</button>
+					<button type="button" id="side">side</button>
+				</div>
+			</section>
+
+			<aside class="panel">
+				<h1>Cosmetics test bench</h1>
+
+				<section>
+					<h2>Drop cosmetics here</h2>
+					<div id="drop" class="drop">
+						<strong>Drop files</strong>
+						<span>
+							a <code>.zip</code> bundle, a bare cape <code>.png</code>, or loose <code>.geo.json</code> +
+							<code>.png</code> + <code>.animation.json</code>
+						</span>
+						<input type="file" id="files" multiple />
+					</div>
+					<p class="hint">
+						Extension-less downloads are fine — the contents decide what an asset is, exactly as
+						<code>loadCosmeticAsset</code> does at runtime.
+					</p>
+					<div class="row">
+						<input type="text" id="asset-id" placeholder="or a plus.polyfrost.org asset id, e.g. 57" />
+						<button type="button" id="fetch-asset">fetch</button>
+					</div>
+				</section>
+
+				<section>
+					<h2>Equipped <button type="button" id="clear" class="link">remove all</button></h2>
+					<ul id="equipped" class="equipped">
+						<li class="empty">Nothing equipped yet.</li>
+					</ul>
+				</section>
+
+				<section>
+					<h2>Player</h2>
+					<div class="row">
+						<label class="file">
+							<input type="file" id="skin-file" accept="image/png" />
+							<span>Load skin…</span>
+						</label>
+						<select id="skin-preset">
+							<option value="img/hacksore.png">hacksore (wide)</option>
+							<option value="img/haka.png">haka (wide)</option>
+							<option value="img/hatsune_miku.png">miku (wide)</option>
+							<option value="img/1_8_texturemap_redux.png">texture map (wide)</option>
+						</select>
+					</div>
+					<div class="row">
+						<label><input type="radio" name="model" value="default" checked /> wide arms</label>
+						<label><input type="radio" name="model" value="slim" /> slim arms</label>
+						<button type="button" id="reset-cape" class="link">remove cape</button>
+					</div>
+				</section>
+
+				<section>
+					<h2>Log</h2>
+					<ul id="log" class="log"></ul>
+				</section>
+			</aside>
+		</main>
+		<script type="module" src="./cosmetics.ts"></script>
+	</body>
+</html>

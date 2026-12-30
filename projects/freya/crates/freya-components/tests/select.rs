@@ -1,0 +1,99 @@
+use std::time::Duration;
+
+use freya::prelude::*;
+use freya_testing::prelude::*;
+
+fn two_selects_app() -> impl IntoElement {
+    rect()
+        .horizontal()
+        .spacing(6.)
+        .child(
+            Select::new()
+                .selected_item("Select A")
+                .child(MenuItem::new().child("A Item 1"))
+                .child(MenuItem::new().child("A Item 2")),
+        )
+        .child(
+            Select::new()
+                .selected_item("Select B")
+                .child(MenuItem::new().child("B Item 1"))
+                .child(MenuItem::new().child("B Item 2")),
+        )
+}
+
+fn click_without_settling(test: &mut TestingRunner, point: CursorPoint) {
+    test.send_event(PlatformEvent::Mouse {
+        name: MouseEventName::MouseDown,
+        cursor: point,
+        button: Some(MouseButton::Left),
+    });
+    test.process_events_and_layout();
+    test.send_event(PlatformEvent::Mouse {
+        name: MouseEventName::MouseUp,
+        cursor: point,
+        button: Some(MouseButton::Left),
+    });
+    test.process_events_and_layout();
+}
+
+#[test]
+pub fn clicking_another_select_keeps_it_open() {
+    let mut test = launch_test(two_selects_app);
+    test.sync_and_update();
+
+    let item_a = find::text("A Item 1");
+    let item_b = find::text("B Item 1");
+    test.click(&find::text("Select A"));
+    test.wait_until(Duration::from_secs(1), |test| {
+        test.query(&item_a).find().is_some()
+    });
+
+    test.click(&find::text("Select B"));
+    test.wait_until(Duration::from_secs(1), |test| {
+        test.query(&item_a).find().is_none() && test.query(&item_b).find().is_some()
+    });
+}
+
+#[test]
+pub fn opening_second_select_does_not_close_itself_while_its_focus_is_still_landing() {
+    let mut test = launch_test(two_selects_app);
+    test.sync_and_update();
+
+    let a_point = test.query(&find::text("Select A")).get().center();
+    click_without_settling(&mut test, a_point);
+    test.process_focus_strategy();
+    test.commit_accessibility();
+    test.process_events_and_layout();
+    test.process_events_and_layout();
+    assert!(
+        test.query(&find::text("A Item 1")).find().is_some(),
+        "Select A should open"
+    );
+
+    let b_point = test.query(&find::text("Select B")).get().center();
+    click_without_settling(&mut test, b_point);
+
+    assert!(
+        test.query(&find::text("A Item 1")).find().is_some(),
+        "Select A stays open until it loses focus"
+    );
+    assert!(
+        test.query(&find::text("B Item 1")).find().is_none(),
+        "Select B waits for its own focus to land"
+    );
+
+    test.process_focus_strategy();
+    test.commit_accessibility();
+    test.process_events_and_layout();
+    test.poll_n(Duration::from_millis(5), 100);
+    test.sync_and_update();
+
+    assert!(
+        test.query(&find::text("A Item 1")).find().is_none(),
+        "Select A should close once focus moves to Select B"
+    );
+    assert!(
+        test.query(&find::text("B Item 1")).find().is_some(),
+        "Select B should open once its own focus request lands"
+    );
+}

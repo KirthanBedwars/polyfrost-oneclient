@@ -1,0 +1,256 @@
+use freya::prelude::*;
+use freya_core::elements::label::LabelElement;
+use freya_testing::prelude::*;
+
+#[test]
+pub fn menu_basic_render() {
+    fn menu_app() -> impl IntoElement {
+        let mut show_menu = use_state(|| true);
+
+        rect().maybe_child(show_menu().then(|| {
+            Menu::new()
+                .on_close(move |_| show_menu.set(false))
+                .child(MenuButton::new().child("Open"))
+                .child(MenuButton::new().child("Save"))
+                .child(MenuButton::new().child("Close"))
+        }))
+    }
+
+    let mut test = launch_test(menu_app);
+    test.sync_and_update();
+
+    // Find all menu button labels
+    let labels = test.query(&find::element_type::<LabelElement>()).all();
+
+    assert_eq!(labels.len(), 3);
+    assert_eq!(
+        Label::try_downcast(&*labels[0].element()).unwrap().text,
+        "Open"
+    );
+    assert_eq!(
+        Label::try_downcast(&*labels[1].element()).unwrap().text,
+        "Save"
+    );
+    assert_eq!(
+        Label::try_downcast(&*labels[2].element()).unwrap().text,
+        "Close"
+    );
+}
+
+#[test]
+pub fn menu_button_click() {
+    fn menu_app() -> impl IntoElement {
+        let mut show_menu = use_state(|| true);
+        let mut clicked = use_state(|| false);
+
+        rect()
+            .child(label().text(format!("Clicked: {}", clicked())))
+            .maybe_child(show_menu().then(|| {
+                Menu::new()
+                    .on_close(move |_| show_menu.set(false))
+                    .child(
+                        MenuButton::new()
+                            .child("Open")
+                            .on_press(move |_| clicked.set(true)),
+                    )
+                    .child(MenuButton::new().child("Save"))
+            }))
+    }
+
+    let mut test = launch_test(menu_app);
+    test.sync_and_update();
+
+    let status_label = test
+        .query(&find::text_matching(|text| text.starts_with("Clicked:")))
+        .get();
+
+    assert_eq!(
+        Label::try_downcast(&*status_label.element()).unwrap().text,
+        "Clicked: false"
+    );
+
+    // Click the "Open" button
+    test.click_at((50.0, 35.0));
+
+    let status_label = test
+        .query(&find::text_matching(|text| text.starts_with("Clicked:")))
+        .get();
+
+    assert_eq!(
+        Label::try_downcast(&*status_label.element()).unwrap().text,
+        "Clicked: true"
+    );
+}
+
+#[test]
+pub fn menu_close_on_global_click() {
+    fn menu_app() -> impl IntoElement {
+        let mut show_menu = use_state(|| true);
+
+        rect()
+            .child(label().text(format!("Menu Open: {}", show_menu())))
+            .maybe_child(show_menu().then(|| {
+                Menu::new()
+                    .on_close(move |_| show_menu.set(false))
+                    .child(MenuButton::new().child("Item"))
+            }))
+    }
+
+    let mut test = launch_test(menu_app);
+    test.sync_and_update();
+
+    let status_label = test
+        .query(&find::text_matching(|text| text.starts_with("Menu Open:")))
+        .get();
+
+    assert_eq!(
+        Label::try_downcast(&*status_label.element()).unwrap().text,
+        "Menu Open: true"
+    );
+
+    // Click outside the menu (global mouse up should close it)
+    test.move_cursor_to((400.0, 400.0));
+    test.sync_and_update();
+    test.press_at((400.0, 400.0));
+    test.sync_and_update();
+    test.release_at((400.0, 400.0));
+    test.sync_and_update();
+
+    let status_label = test
+        .query(&find::text_matching(|text| text.starts_with("Menu Open:")))
+        .get();
+
+    assert_eq!(
+        Label::try_downcast(&*status_label.element()).unwrap().text,
+        "Menu Open: false"
+    );
+}
+
+#[test]
+pub fn menu_with_submenu() {
+    fn menu_app() -> impl IntoElement {
+        let mut show_menu = use_state(|| true);
+
+        rect().maybe_child(show_menu().then(|| {
+            Menu::new()
+                .on_close(move |_| show_menu.set(false))
+                .child(MenuButton::new().child("Open"))
+                .child(
+                    SubMenu::new()
+                        .label("Export")
+                        .child(MenuButton::new().child("PDF"))
+                        .child(MenuButton::new().child("PNG")),
+                )
+                .child(MenuButton::new().child("Close"))
+        }))
+    }
+
+    let mut test = launch_test(menu_app);
+    test.sync_and_update();
+
+    let pdf = find::text("PDF");
+    let png = find::text("PNG");
+    for item in ["Open", "Export", "Close"] {
+        assert!(test.query(&find::text(item)).first().is_some(), "{item}");
+    }
+    assert!(test.query(&pdf).first().is_none());
+    assert!(test.query(&png).first().is_none());
+
+    test.move_cursor_to((50.0, 50.0));
+    test.sync_and_update();
+    assert!(test.query(&pdf).first().is_some());
+    assert!(test.query(&png).first().is_some());
+
+    test.move_cursor_to((50.0, 20.0));
+    test.sync_and_update();
+    assert!(test.query(&pdf).first().is_none());
+    assert!(test.query(&png).first().is_none());
+}
+
+#[test]
+pub fn menu_nested_submenus() {
+    fn menu_app() -> impl IntoElement {
+        let mut show_menu = use_state(|| true);
+
+        rect().maybe_child(show_menu().then(|| {
+            Menu::new()
+                .on_close(move |_| show_menu.set(false))
+                .child(
+                    SubMenu::new()
+                        .label("Options")
+                        .child(MenuButton::new().child("Option 1"))
+                        .child(
+                            SubMenu::new()
+                                .label("More Options")
+                                .child(MenuButton::new().child("Option 2"))
+                                .child(MenuButton::new().child("Option 3")),
+                        ),
+                )
+                .child(MenuButton::new().child("Close"))
+        }))
+    }
+
+    let mut test = launch_test(menu_app);
+    test.sync_and_update();
+
+    let option_one = find::text("Option 1");
+    let option_two = find::text("Option 2");
+    let option_three = find::text("Option 3");
+    let more_options = find::text("More Options");
+
+    assert!(test.query(&find::text("Options")).first().is_some());
+    assert!(test.query(&option_one).first().is_none());
+    assert!(test.query(&more_options).first().is_none());
+
+    test.move_cursor_to((15.0, 15.0));
+    test.sync_and_update();
+    assert!(test.query(&option_one).first().is_some());
+    assert!(test.query(&more_options).first().is_some());
+    assert!(test.query(&option_two).first().is_none());
+    assert!(test.query(&option_three).first().is_none());
+
+    test.move_cursor_to((150.0, 60.0));
+    test.sync_and_update();
+    assert!(test.query(&option_two).first().is_some());
+    assert!(test.query(&option_three).first().is_some());
+
+    test.move_cursor_to((150.0, 20.0));
+    test.sync_and_update();
+    assert!(test.query(&option_two).first().is_none());
+    assert!(test.query(&option_three).first().is_none());
+    assert!(test.query(&option_one).first().is_some());
+
+    test.move_cursor_to((20.0, 50.0));
+    test.sync_and_update();
+    assert!(test.query(&option_one).first().is_none());
+    assert!(test.query(&more_options).first().is_none());
+}
+
+#[test]
+pub fn menu_container_standalone() {
+    fn menu_app() -> impl IntoElement {
+        MenuContainer::new()
+            .child(MenuItem::new().child(label().text("Item 1")))
+            .child(MenuItem::new().child(label().text("Item 2")))
+            .child(MenuItem::new().child(label().text("Item 3")))
+    }
+
+    let mut test = launch_test(menu_app);
+    test.sync_and_update();
+
+    let labels = test.query(&find::element_type::<LabelElement>()).all();
+
+    assert_eq!(labels.len(), 3);
+    assert_eq!(
+        Label::try_downcast(&*labels[0].element()).unwrap().text,
+        "Item 1"
+    );
+    assert_eq!(
+        Label::try_downcast(&*labels[1].element()).unwrap().text,
+        "Item 2"
+    );
+    assert_eq!(
+        Label::try_downcast(&*labels[2].element()).unwrap().text,
+        "Item 3"
+    );
+}

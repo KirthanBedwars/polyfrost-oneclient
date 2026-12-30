@@ -1,0 +1,23 @@
+name: Build
+
+on:
+  push:
+    branches: ["1.8.9"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  security-events: write
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.head_ref || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  ci:
+    uses: Polyfrost/polyfrost-gradle/.github/workflows/mod-ci.yml@v1
+    with:
+      smoke-test: true
+      # GitHub's default branch is for another Minecraft version
+      all-branches: true

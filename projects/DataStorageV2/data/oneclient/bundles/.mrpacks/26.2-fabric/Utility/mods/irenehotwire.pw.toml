@@ -1,0 +1,16 @@
+id = "6CCeZxnF"
+enabled = true
+hidden = false
+name = "Hotwire"
+filename = "hotwire-0.9.8.3-beta.10+mc26.1-26.4.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/6CCeZxnF/versions/jYxIXZGs/hotwire-0.9.8.3-beta.10%2Bmc26.1-26.4.jar"
+hash-format = "sha512"
+hash = "3ddf654a9b4d8311d7b6085d63252a419b9dd57e19d05439b88b5b3fe175be3d99f44e8991cd99225cb70a3c16c779d3b9fcebe91893441f76cacf2017897f57"
+
+[update]
+[update.modrinth]
+mod-id = "6CCeZxnF"
+version = "jYxIXZGs"

@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "elementa",
+  "name": "Elementa",
+  "version": "${version}",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.examplemod.ExampleMod"]
+  },
+  "custom": {
+    "modmenu": {
+      "badges": [ "library" ]
+    }
+  }
+}

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="160" height="160" viewBox="0 0 160 160">
+  <defs>
+    <linearGradient id="linear-gradient" x1="1.021" y1="0.305" x2="0.211" y2="0.738" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#0a5be8"/>
+      <stop offset="1" stop-color="#00348e"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="0.825" y1="0" x2="0.081" y2="1" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-3" x1="0.273" y1="0.106" x2="0.86" y2="0.936" xlink:href="#linear-gradient"/>
+  </defs>
+  <g id="Group_1361" data-name="Group 1361" transform="translate(7573 15063)">
+    <g id="Rectangle_838" data-name="Rectangle 838" transform="translate(-7573 -15063)" fill="#ecf2ff" stroke="rgba(255,255,255,0.5)" stroke-width="1">
+      <rect width="160" height="160" rx="32" stroke="none"/>
+      <rect x="0.5" y="0.5" width="159" height="159" rx="31.5" fill="none"/>
+    </g>
+    <g id="Group_1308" data-name="Group 1308" transform="translate(-1201.346 -2152.794)">
+      <g id="time-fast" transform="translate(-6351.921 -12892.454)">
+        <path id="Path_994" data-name="Path 994" d="M65.165,120.53a5.035,5.035,0,0,1-.448-10.06A50.3,50.3,0,1,0,10.041,55.818a5.03,5.03,0,1,1-10.02-.905,60.362,60.362,0,1,1,65.6,65.6C65.467,120.525,65.311,120.53,65.165,120.53Z" transform="translate(0 120.497) rotate(-90)" fill="url(#linear-gradient)"/>
+      </g>
+      <path id="Path_990" data-name="Path 990" d="M31.333,6a4.992,4.992,0,0,0-4.992,4.992V32.585L9.511,43.129a5,5,0,1,0,5.3,8.487L33.984,39.634a4.992,4.992,0,0,0,2.341-4.284V10.992A4.992,4.992,0,0,0,31.333,6Z" transform="translate(-6322.629 -12867.822)" fill="url(#linear-gradient-2)"/>
+      <path id="calendar-lines-pen" d="M91.148,70.6,71.542,90.2a13.659,13.659,0,0,0-4.026,9.719v5.449a3.437,3.437,0,0,0,3.436,3.436H76.4a13.651,13.651,0,0,0,9.716-4.026l19.607-19.607a10.31,10.31,0,0,0,0-14.577,10.551,10.551,0,0,0-14.577,0Zm9.716,9.716L81.254,99.92a6.813,6.813,0,0,1-4.858,2.013H74.383V99.92A6.824,6.824,0,0,1,76.4,95.062l19.61-19.607a3.516,3.516,0,0,1,4.858,0,3.434,3.434,0,0,1,0,4.858Z" transform="translate(-6348.128 -12888.765)" fill="url(#linear-gradient-3)"/>
+    </g>
+  </g>
+</svg>

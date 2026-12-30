@@ -1,0 +1,22 @@
+name = "OneClient 1.8.9 Ornithe [Performance]"
+author = "Polyfrost"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+poly-format = "1"
+enabled = true
+category = "Performance"
+id = "performance-1.8.9-ornithe"
+update-url = "oneclient/generated/performance-1.8.9-ornithe.mrpack"
+java-version-override = 25
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "3de6e5f5f4f9c7f61be802984b9c5fd13099870036ed4414cea28a3e94ee521c"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "1.8.9"
+
+[options]
+acceptable-game-versions = ["1.17"]

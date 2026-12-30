@@ -1,0 +1,24 @@
+{
+  "required": true,
+  "package": "cc.woverflow.easeify.mixins",
+  "compatibilityLevel": "JAVA_17",
+  "plugin": "cc.woverflow.easeify.plugin.EaseifyMixinPlugin",
+  "verbose": true,
+  "injectors": {
+    "defaultRequire": 1,
+    "maxShiftBy": 5
+  },
+  "client": [
+    "EntityRendererMixin",
+    "EssentialIndicatorMixin",
+    "GameRendererMixin",
+    "InGameHudMixin",
+    "InGameOverlayRendererMixin",
+    "ItemEntityRendererMixin",
+    "LivingEntityRendererMixin",
+    "MouseMixin",
+    "ParticleManagerMixin",
+    "TextRendererDrawerMixin",
+    "TextRendererMixin"
+  ]
+}

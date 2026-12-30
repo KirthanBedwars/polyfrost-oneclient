@@ -1,0 +1,279 @@
+:root {
+	color-scheme: dark;
+	--bg: #16161d;
+	--panel: #1e1e27;
+	--line: #32323f;
+	--text: #e7e7ee;
+	--muted: #9a9aab;
+	--accent: #7c9cff;
+	--bad: #ff8080;
+}
+
+* {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	background: var(--bg);
+	color: var(--text);
+	font:
+		14px/1.5 "Helvetica Neue",
+		Helvetica,
+		Arial,
+		sans-serif;
+}
+
+main {
+	display: flex;
+	min-height: 100vh;
+	align-items: stretch;
+}
+
+.stage {
+	flex: 1;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	gap: 16px;
+	padding: 24px;
+	min-width: 0;
+}
+
+canvas {
+	max-width: 100%;
+	border-radius: 8px;
+}
+
+.stage-controls {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 14px;
+	align-items: center;
+	justify-content: center;
+}
+
+.panel {
+	width: 380px;
+	flex: none;
+	background: var(--panel);
+	border-left: 1px solid var(--line);
+	padding: 20px;
+	overflow-y: auto;
+	max-height: 100vh;
+}
+
+h1 {
+	font-size: 15px;
+	margin: 0 0 20px;
+}
+
+h2 {
+	font-size: 12px;
+	text-transform: uppercase;
+	letter-spacing: 0.08em;
+	color: var(--muted);
+	margin: 0 0 8px;
+	display: flex;
+	justify-content: space-between;
+	align-items: baseline;
+}
+
+section + section {
+	margin-top: 24px;
+}
+
+.row {
+	display: flex;
+	gap: 8px;
+	align-items: center;
+	flex-wrap: wrap;
+	margin-top: 8px;
+}
+
+code {
+	font-size: 0.92em;
+	color: var(--accent);
+}
+
+.hint {
+	color: var(--muted);
+	font-size: 12px;
+	margin: 8px 0 0;
+}
+
+.drop {
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+	align-items: center;
+	text-align: center;
+	padding: 24px 16px;
+	border: 1px dashed var(--line);
+	border-radius: 8px;
+	color: var(--muted);
+	font-size: 12px;
+	transition:
+		border-color 0.15s,
+		background 0.15s;
+}
+
+.drop strong {
+	color: var(--text);
+	font-size: 14px;
+}
+
+.drop.over {
+	border-color: var(--accent);
+	background: #7c9cff14;
+}
+
+.drop input[type="file"] {
+	position: absolute;
+	inset: 0;
+	opacity: 0;
+	cursor: pointer;
+}
+
+button,
+select,
+input[type="text"] {
+	background: #2a2a36;
+	color: var(--text);
+	border: 1px solid var(--line);
+	border-radius: 5px;
+	padding: 5px 9px;
+	font: inherit;
+	font-size: 13px;
+}
+
+button {
+	cursor: pointer;
+}
+
+button:hover {
+	border-color: var(--accent);
+}
+
+input[type="text"] {
+	flex: 1;
+	min-width: 0;
+}
+
+button.link {
+	background: none;
+	border: none;
+	color: var(--muted);
+	text-transform: none;
+	letter-spacing: 0;
+	padding: 0;
+	font-size: 12px;
+}
+
+button.link:hover {
+	color: var(--accent);
+}
+
+label {
+	white-space: nowrap;
+}
+
+label.file input[type="file"] {
+	display: none;
+}
+
+label.file span {
+	display: inline-block;
+	background: #2a2a36;
+	border: 1px solid var(--line);
+	border-radius: 5px;
+	padding: 5px 9px;
+	font-size: 13px;
+	cursor: pointer;
+}
+
+label.file span:hover {
+	border-color: var(--accent);
+}
+
+.equipped,
+.log {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+.equipped li {
+	border: 1px solid var(--line);
+	border-radius: 6px;
+	padding: 10px 12px;
+	margin-bottom: 8px;
+}
+
+.equipped li.empty {
+	border-style: dashed;
+	color: var(--muted);
+	text-align: center;
+	font-size: 12px;
+}
+
+.equipped .name {
+	display: flex;
+	justify-content: space-between;
+	gap: 8px;
+	align-items: baseline;
+	word-break: break-all;
+}
+
+.equipped .name button {
+	flex: none;
+	white-space: nowrap;
+}
+
+.equipped .targets {
+	color: var(--accent);
+	font-size: 12px;
+	margin-top: 2px;
+}
+
+.equipped .controls {
+	display: flex;
+	gap: 12px;
+	align-items: center;
+	flex-wrap: wrap;
+	margin-top: 8px;
+	font-size: 12px;
+	color: var(--muted);
+}
+
+.equipped input[type="range"] {
+	width: 90px;
+	vertical-align: middle;
+}
+
+.log li {
+	font-size: 12px;
+	color: var(--muted);
+	border-bottom: 1px solid var(--line);
+	padding: 5px 0;
+	word-break: break-word;
+}
+
+.log li.error {
+	color: var(--bad);
+}
+
+@media (max-width: 860px) {
+	main {
+		flex-direction: column;
+	}
+
+	.panel {
+		width: auto;
+		max-height: none;
+		border-left: none;
+		border-top: 1px solid var(--line);
+	}
+}

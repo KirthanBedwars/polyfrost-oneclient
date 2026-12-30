@@ -1,0 +1,26 @@
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    groups:
+      actions:
+        patterns:
+          - "*"
+    target-branch: dev
+
+  - package-ecosystem: gradle
+    directories:
+      - /
+      - /annotations
+      - /mixin-lint
+      - /mixin-plugin
+      - /plugin
+    schedule:
+      interval: weekly
+    groups:
+      gradle:
+        patterns:
+          - "*"
+    target-branch: dev

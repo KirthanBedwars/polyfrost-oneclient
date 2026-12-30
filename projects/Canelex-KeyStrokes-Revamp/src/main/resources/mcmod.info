@@ -1,0 +1,19 @@
+[
+    {
+        "modid": "${id}",
+        "name": "${name}",
+        "description": "Keystrokes.",
+        "version": "${version}",
+        "mcversion": "${mcVersionStr}",
+        "url": "www.youtube.com/canelex",
+        "updateUrl": "",
+        "authorList": [
+            "canelex", "Salmon", "Polyfrost"
+        ],
+        "credits": "",
+        "logoFile": "",
+        "screenshots": [],
+        "dependencies": [
+        ]
+    }
+]

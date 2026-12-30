@@ -1,0 +1,17 @@
+id = "m3kNp1iP"
+enabled = true
+hidden = false
+name = "PolyTime"
+filename = "polytime-1.4.0+1.21.11.jar"
+side = "client"
+type = "advanced"
+
+[download]
+url = "https://cdn.modrinth.com/data/m3kNp1iP/versions/FErleMOd/polytime-1.4.0%2B1.21.11.jar"
+hash-format = "sha512"
+hash = "0fd5e04d7772be9728eb4b1692169167997e605a8f46e726a1aa348f9bdc4890d0dbb729a0c32d46a74e3f654bec690c25cd5dab591e44366d85304ad27b6432"
+
+[update]
+[update.modrinth]
+mod-id = "m3kNp1iP"
+version = "FErleMOd"

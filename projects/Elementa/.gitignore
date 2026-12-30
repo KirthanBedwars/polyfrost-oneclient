@@ -1,0 +1,43 @@
+# eclipse
+eclipse
+bin
+*.launch
+.settings
+.metadata
+.classpath
+.project
+
+# idea
+out
+classes
+*.ipr
+*.iws
+*.iml
+.idea
+
+# gradle
+build
+.gradle
+
+#Netbeans
+.nb-gradle
+.nb-gradle-properties
+
+# other
+run
+.DS_Store
+Thumbs.db
+lib/*
+*.default
+
+# minecraft
+saves
+logs
+config
+options.txt
+usercache.json
+usernamecache.json
+*.txt
+
+versions/*/tmp.srg
+versions/*/api/

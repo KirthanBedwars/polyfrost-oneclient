@@ -1,0 +1,16 @@
+id = "r8Cr8YRg"
+enabled = true
+hidden = false
+name = "PolyWeather"
+filename = "PolyWeather-1.2.3+26.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/r8Cr8YRg/versions/pdxjizt0/PolyWeather-1.2.3%2B26.1.jar"
+hash-format = "sha512"
+hash = "9368ed76867193634c130c75316798d3560dfb34f55d86c1fad6cf16fc87cdc6856039d73423e9433fa8332788dc336cd822d7bcaaffe5b46a8d7ac70a5a1b13"
+
+[update]
+[update.modrinth]
+mod-id = "r8Cr8YRg"
+version = "pdxjizt0"

@@ -1,0 +1,17 @@
+id = "PBbfPJZN"
+enabled = true
+hidden = false
+name = "Better Screens"
+filename = "betterscreens-4.1.2+1.8.9-fabric.jar"
+side = "client"
+type = "advanced"
+
+[download]
+url = "https://cdn.modrinth.com/data/PBbfPJZN/versions/M4dJFASd/betterscreens-4.1.2%2B1.8.9-fabric.jar"
+hash-format = "sha512"
+hash = "26166813a662cdaf3ec00e088531844c6a5fd84fb63664e6facbab047b361c54abe0179248c0fc7e644e13dcafaf3c6b5146022fe21171a842acb744fba23bf7"
+
+[update]
+[update.modrinth]
+mod-id = "PBbfPJZN"
+version = "M4dJFASd"

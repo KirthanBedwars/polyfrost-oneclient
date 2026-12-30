@@ -1,0 +1,16 @@
+id = "DWuwk8aA"
+enabled = true
+hidden = false
+name = "Skyboxify"
+filename = "skyboxify-3.2+1.21.10-fabric.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/DWuwk8aA/versions/YvutzX3D/skyboxify-3.2%2B1.21.10-fabric.jar"
+hash-format = "sha512"
+hash = "c5a49d69a50d22c865972458264d7f2dffc96760b020d310951f7a781bde72fc6313b2733763b7d19c4c506b82fb2f4742ce6622d57c1f2b78414dba9567e6c1"
+
+[update]
+[update.modrinth]
+mod-id = "DWuwk8aA"
+version = "YvutzX3D"

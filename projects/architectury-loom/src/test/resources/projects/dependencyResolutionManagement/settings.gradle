@@ -1,0 +1,16 @@
+pluginManagement {
+	plugins {
+		id 'org.polyfrost.loom'
+	}
+}
+
+plugins {
+	id 'org.polyfrost.loom'
+}
+
+dependencyResolutionManagement {
+	repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+}
+
+include 'basic'
+include 'projmap'

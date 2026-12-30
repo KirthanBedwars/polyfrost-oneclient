@@ -1,0 +1,11 @@
+mod.id = "glintcolorizer"
+mod.name = "GlintColorizer"
+mod.version = "3.0.5"
+mod.description = "Change the color of the enchantment glint!"
+
+publish.modrinth = "SevsTfWN"
+publish.curseforge = ""
+publish.github = "Polyfrost/GlintColorizer"
+
+["1.8.9"]
+deps.osl = "0.21.0"

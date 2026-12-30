@@ -1,0 +1,23 @@
+{
+  "compatibilityLevel": "${java_level}",
+  "minVersion": "0.7",
+  "package": "cc.woverflow.overflowanimations.mixin",
+  "refmap": "mixins.${id}.refmap.json",
+  "plugin": "cc.woverflow.overflowanimations.plugin.AnimationsMixinPlugin",
+  "priority": 20000,
+  "client": [
+    "AnimationHandlerMixin",
+    "ForgeHooksClientMixin",
+    "ItemRendererMixin",
+    "LayerArmorBaseMixin_New",
+    "MinecraftMixin",
+    "PlayerControllerMPMixin",
+    "RenderEntityItemMixin",
+    "RendererLivingEntityMixin",
+    "RenderItemAccessor",
+    "RenderItemMixin",
+    "RenderItemMixin_Glint",
+    "RenderSnowballMixin"
+  ],
+  "verbose": true
+}

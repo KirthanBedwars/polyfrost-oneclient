@@ -1,0 +1,33 @@
+{
+    "particles": [
+        "splash",
+        "spell",
+        "mobSpell",
+        "mobSpellAmbient",
+        "witchMagic",
+        "note",
+        "lava",
+        "heart",
+        "reddust",
+        "slime",
+        "heart",
+        "largesmoke",
+        "explode",
+        "flame",
+        "happyVillager"
+    ],
+    "items": [
+        "tile.blockDiamond",
+        "tile.blockIron",
+        "tile.blockGold",
+        "tile.blockRedstone",
+        "tile.blockCoal",
+        "item.bone",
+        "item.diamond",
+        "item.ingotGold",
+        "item.goldNugget",
+        "item.slimeball",
+        "item.pumpkinPie",
+        "tile.blockLapis"
+    ]
+}

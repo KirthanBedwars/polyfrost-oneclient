@@ -1,0 +1,25 @@
+[package]
+name = "freya-clipboard"
+version.workspace = true
+edition = "2024"
+description = "Clipboard integration for Freya."
+license = "MIT"
+authors = ["Marc Espín <mespinsanz@gmail.com>"]
+homepage = "https://github.com/freya-rs/freya"
+repository = "https://github.com/freya-rs/freya"
+keywords = ["freya"]
+categories = ["gui"]
+
+[lints]
+workspace = true
+
+[dependencies]
+freya-core = { workspace = true }
+futures-util = { workspace = true }
+
+[target.'cfg(target_os = "android")'.dependencies]
+jni = "0.22"
+ndk-context = "0.1"
+
+[dev-dependencies]
+freya = { path = "../freya" }

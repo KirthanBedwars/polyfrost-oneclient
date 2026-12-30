@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "polyzoom",
+  "name": "PolyZoom",
+  "version": "${mod_version}",
+  "environment": "client",
+  "description": "zoom",
+  "authors": [
+    "Polyfrost"
+  ],
+  "contact": {
+    "issues": "https://github.com/Polyfrost/PolyZoom/issues",
+    "sources": "https://github.com/Polyfrost/PolyZoom"
+  },
+  "entrypoints": {
+    "client": [
+      {
+        "adapter": "kotlin",
+        "value": "org.polyfrost.polyzoom.PolyZoom"
+      }
+    ],
+    "oneconfig:toggle": [
+      "org.polyfrost.polyzoom.ZoomToggle"
+    ]
+  },
+  "license": "GPL-3.0-or-later",
+  "mixins": [
+    "polyzoom.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "minecraft": "${minecraft_version_range}",
+    "oneconfigv1": ">=${oneconfig_version}",
+    "fabric-language-kotlin": "*"
+  },
+  "custom": {
+    "modmenu": {
+      "links": {
+        "modmenu.discord": "https://discord.gg/polyfrost"
+      }
+    }
+  }
+}

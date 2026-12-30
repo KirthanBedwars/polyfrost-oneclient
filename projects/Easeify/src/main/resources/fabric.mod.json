@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "${id}",
+  "version": "${version}",
+  "name": "${name}",
+  "description": "Ease your client-side Fabric experience!",
+  "authors": [
+    "W-OVERFLOW"
+  ],
+  "contributors": [
+    "Sk1er LLC for Patcher, which inspired many features of this mod."
+  ],
+  "contact": {
+    "homepage": "https://woverflow.cc",
+    "issues": "https://github.com/W-OVERFLOW/Easeify/issues",
+    "sources": "https://github.com/W-OVERFLOW/Easeify"
+  },
+  "license": "LGPL-3.0",
+  "environment": "*",
+  "entrypoints": {
+    "client": [
+      {
+        "adapter": "kotlin",
+        "value": "cc.woverflow.easeify.Easeify"
+      }
+    ],
+    "modmenu": [
+      "cc.woverflow.easeify.config.EaseifyModMenu"
+    ]
+  },
+  "mixins": [
+    "easeify.mixins.json"
+  ],
+  "depends": {
+    "fabric": "*",
+    "fabricloader": ">=0.12.0",
+    "fabric-language-kotlin": ">=1.7.1+kotlin.1.6.10",
+    "minecraft": "${mcVersionStr}",
+    "java": ">=17",
+    "modmenu": "*"
+  },
+  "accessWidener": "easeify.accesswidener"
+}

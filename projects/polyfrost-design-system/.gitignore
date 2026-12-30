@@ -1,0 +1,14 @@
+node_modules/
+dist/
+
+jvm/.gradle/
+jvm/.kotlin/
+jvm/build/
+jvm/*/build/
+jvm/*/src/generated/
+
+rust/target/
+
+.idea/
+*.iml
+.DS_Store

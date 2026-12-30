@@ -1,0 +1,76 @@
+// Copyright 2019 Google LLC
+
+#include "modules/skparagraph/include/DartTypes.h"
+#include "modules/skparagraph/include/ParagraphStyle.h"
+#include "src/core/SkStringUtils.h"
+#include "src/core/SkUTF.h"
+
+namespace skia {
+namespace textlayout {
+
+StrutStyle::StrutStyle() {
+    fFontStyle = SkFontStyle::Normal();
+    fFontSize = 14;
+    fHeight = 1;
+    fLeading = -1;
+    fForceHeight = false;
+    fHeightOverride = false;
+    fTopRatio = -1.0f;
+    fEnabled = false;
+}
+
+TextIndent::TextIndent() {
+    fFirstLine = 0.0;
+    fRestLine = 0.0;
+}
+
+bool ParagraphStyle::almostEquals(const ParagraphStyle& rhs) const {
+    return this->fStrutStyle == rhs.fStrutStyle &&
+           this->fTextAlign == rhs.fTextAlign &&
+           this->fTextDirection == rhs.fTextDirection &&
+           this->fLinesLimit == rhs.fLinesLimit &&
+           this->fEllipsisUtf16 == rhs.fEllipsisUtf16 &&
+           this->fEllipsis == rhs.fEllipsis &&
+           this->fTextHeightBehavior == rhs.fTextHeightBehavior &&
+           this->fTextIndent == rhs.fTextIndent &&
+           this->fHintingIsOn == rhs.fHintingIsOn &&
+           this->fReplaceTabCharacters == rhs.fReplaceTabCharacters &&
+           this->fFakeMissingFontStyles == rhs.fFakeMissingFontStyles &&
+           this->fApplyRoundingHack == rhs.fApplyRoundingHack &&
+           this->fRenderSoftHyphens == rhs.fRenderSoftHyphens;
+}
+
+bool ParagraphStyle::equals(const ParagraphStyle& rhs) const {
+    return this->almostEquals(rhs) &&
+           this->fDefaultTextStyle == rhs.fDefaultTextStyle &&
+           this->fHeight == rhs.fHeight;
+}
+
+bool ParagraphStyle::equalsByLayout(const ParagraphStyle& rhs) const {
+    return this->almostEquals(rhs) &&
+           this->fDefaultTextStyle.equalsByFonts(rhs.fDefaultTextStyle) &&
+           nearlyEqual(fHeight, rhs.fHeight);
+}
+
+ParagraphStyle::ParagraphStyle() {
+    fTextAlign = TextAlign::kStart;
+    fTextDirection = TextDirection::kLtr;
+    fLinesLimit = std::numeric_limits<size_t>::max();
+    fHeight = 1;
+    fTextHeightBehavior = TextHeightBehavior::kAll;
+    fHintingIsOn = true;
+    fReplaceTabCharacters = false;
+    fFakeMissingFontStyles = true;
+}
+
+TextAlign ParagraphStyle::effective_align() const {
+    if (fTextAlign == TextAlign::kStart) {
+        return (fTextDirection == TextDirection::kLtr) ? TextAlign::kLeft : TextAlign::kRight;
+    } else if (fTextAlign == TextAlign::kEnd) {
+        return (fTextDirection == TextDirection::kLtr) ? TextAlign::kRight : TextAlign::kLeft;
+    } else {
+        return fTextAlign;
+    }
+}
+}  // namespace textlayout
+}  // namespace skia

@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "minVersion": "0.7",
+  "package": "org.embeddedt.vintagefix.mixin",
+  "refmap": "mixins.vintagefix.refmap.json",
+  "plugin": "org.embeddedt.vintagefix.core.MixinConfigPlugin",
+  "compatibilityLevel": "JAVA_8",
+  "overwrites": {
+    "conformVisibility": true
+  },
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

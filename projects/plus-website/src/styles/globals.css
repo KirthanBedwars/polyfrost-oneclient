@@ -1,0 +1,35 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap");
+@import "tailwindcss";
+
+@custom-variant light (&:where(.light, .light *));
+
+@theme {
+    --color-primary: #232d32;
+    --color-accent: #1878f1;
+    --color-blue: #1878f1;
+    --color-green: #239a60;
+    --color-red: #ff4444;
+    --color-primary-light: #d0d7f3;
+}
+
+@utility glow {
+    background-image: radial-gradient(closest-side, rgb(24 120 241 / 0.15) 45%, rgb(24 120 241 / 0) 100%);
+}
+
+body {
+    background: #11171c;
+    color: white;
+    font-family: "Poppins", sans-serif;
+    transition:
+        background 0.2s ease,
+        color 0.2s ease;
+}
+
+html.light body {
+    background: #e8edff;
+    color: #000000;
+}
+
+button {
+    cursor: pointer;
+}

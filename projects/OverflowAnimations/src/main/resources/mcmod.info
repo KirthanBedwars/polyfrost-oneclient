@@ -1,0 +1,20 @@
+[
+  {
+    "modid": "${id}",
+    "name": "${name}",
+    "description": "Animations, animations, animations!",
+    "version": "${version}",
+    "mcversion": "${mcVersionStr}",
+    "url": "",
+    "updateUrl": "",
+    "authorList": [
+      "W-OVERFLOW",
+      "Mixces",
+      "Microextent"
+    ],
+    "credits": "",
+    "logoFile": "",
+    "screenshots": [],
+    "dependencies": []
+  }
+]

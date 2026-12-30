@@ -1,0 +1,8 @@
+/node_modules/
+/build/
+/data/
+/config.json
+/config.example.json
+/pnpm-lock.yaml
+/skills/
+/src/web/public/output.css

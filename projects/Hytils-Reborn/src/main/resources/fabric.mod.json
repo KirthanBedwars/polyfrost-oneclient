@@ -1,0 +1,36 @@
+{
+	"schemaVersion": 1,
+	"id": "${mod_id}",
+	"version": "${mod_version}",
+	"name": "${mod_name}",
+	"description": "${mod_description}",
+	"authors": [
+		"Polyfrost"
+	],
+	"contact": {
+		"homepage": "https://polyfrost.org",
+		"issues": "https://github.com/Polyfrost/Hytils-Reborn/issues",
+		"sources": "https://github.com/Polyfrost/Hytils-Reborn"
+	},
+	"license": "GPL-3.0-or-later",
+	"icon": "assets/hytils/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			{
+				"adapter": "kotlin",
+				"value": "org.polyfrost.hytils.HytilsRebornEntrypoint"
+			}
+		]
+	},
+	"mixins": [
+		"mixins.hytils.json"
+	],
+	"depends": {
+		"minecraft": "${mc_compat}",
+		"fabricloader": ">=0.17",
+		"oneconfigv1": ">=${oneconfig_version}",
+		"fabric-api": "*",
+		"fabric-language-kotlin": "*"
+	}
+}

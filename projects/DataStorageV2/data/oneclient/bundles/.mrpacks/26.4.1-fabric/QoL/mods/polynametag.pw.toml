@@ -1,0 +1,17 @@
+id = "HK3p7LMj"
+enabled = true
+hidden = false
+name = "PolyNametag"
+filename = "polynametag-1.5.3+26.4.jar"
+side = "client"
+type = "advanced"
+
+[download]
+url = "https://cdn.modrinth.com/data/HK3p7LMj/versions/vmDD4qxp/polynametag-1.5.3%2B26.4.jar"
+hash-format = "sha512"
+hash = "ed87431c6f6d109d2e76157c7693c96cb9c8edd19e2693d26a87e7d21d8ef4813373e4a68bed15565e69e317c0c9861665dcc3a6fbe483f94b389c3cef923e79"
+
+[update]
+[update.modrinth]
+mod-id = "HK3p7LMj"
+version = "vmDD4qxp"

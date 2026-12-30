@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "polydium",
+  "version": "${mod_version}",
+  "name": "Polydium",
+  "description": "Miscellaneous client-side optimizations for Minecraft 1.8.9",
+  "authors": [
+    "Polyfrost"
+  ],
+  "license": "PolyForm-Shield-1.0.0",
+  "environment": "client",
+  "entrypoints": {
+    "preLaunch": [
+      "org.polyfrost.polydium.vulkan.bridge.VulkanLauncher::preLaunch"
+    ],
+    "client": [
+      {
+        "adapter": "kotlin",
+        "value": "org.polyfrost.polydium.client.PolydiumOptions"
+      }
+    ]
+  },
+  "accessWidener": "polydium.ct",
+  "mixins": [
+    "polydium.mixins.json"
+  ],
+  "depends": {
+    "argentum": "*",
+    "fabric-language-kotlin": "*",
+    "fabricloader": ">=${loader_version}",
+    "java": ">=25",
+    "minecraft": "1.8.9",
+    "pylon": ">=0.3.2"
+  }
+}

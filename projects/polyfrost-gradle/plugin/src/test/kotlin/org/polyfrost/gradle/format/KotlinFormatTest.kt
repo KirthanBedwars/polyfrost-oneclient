@@ -1,0 +1,177 @@
+package org.polyfrost.gradle.format
+
+import com.diffplug.spotless.glue.ktlint.compat.KtLintCompat1Dot0Dot0Adapter
+import java.nio.file.Files
+import org.junit.jupiter.api.Assertions.assertEquals
+import org.junit.jupiter.api.Test
+import org.polyfrost.gradle.features.format.KtlintSettings
+import org.polyfrost.gradle.features.format.StonecutterIndent
+import org.polyfrost.gradle.features.quality.SourceLanguage
+
+class KotlinFormatTest {
+    private val ktlint = KtLintCompat1Dot0Dot0Adapter()
+    private val file = Files.createTempFile("Format", ".kt").also { it.toFile().deleteOnExit() }
+
+    private fun format(text: String): String =
+        StonecutterIndent.align(ktlint.format(text, file, null, KtlintSettings.overrides), SourceLanguage.KOTLIN)
+
+    @Test
+    fun `stonecutter comments that split a function header keep the header indent on every branch`() {
+        listOf(
+            """
+            object Blur {
+                //? if > 1.8.9 {
+                @JvmStatic
+                fun draw(graphics: Graphics, alpha: Float = 1f) {
+                //?} else {
+                /*@JvmStatic
+                fun draw(alpha: Float = 1f) {
+                *///?}
+                    val strength = alpha.coerceIn(0f, 1f)
+                    //? if >= 1.21.8 {
+                    extract(graphics, strength)
+                    //?} else {
+                    /*if (legacy) return
+                    blur(strength)
+                    *///?}
+                }
+
+                //? if >= 26.4 {
+                override fun extractRenderState(ctx: Graphics) {
+                //?} elif > 1.8.9 {
+                /*//~ if >= 26.1 'render' -> 'extractRenderState'
+                override fun extractRenderState(ctx: Graphics, mouseX: Int, mouseY: Int, tickDelta: Float) {
+                *///?} else {
+                /*override fun render(mouseX: Int, mouseY: Int, tickDelta: Float) {
+                *///?}
+                    if (closed) return
+                }
+            }
+            """,
+            """
+            object Blur {
+                //? if > 1.8.9 {
+                /*@JvmStatic
+                fun draw(graphics: Graphics, alpha: Float = 1f) {
+                *///?} else {
+                @JvmStatic
+                fun draw(alpha: Float = 1f) {
+                //?}
+                    val strength = alpha.coerceIn(0f, 1f)
+                    //? if >= 1.21.8 {
+                    /*extract(graphics, strength)
+                    *///?} else {
+                    if (legacy) return
+                    blur(strength)
+                    //?}
+                }
+
+                //? if >= 26.4 {
+                /*override fun extractRenderState(ctx: Graphics) {
+                *///?} elif > 1.8.9 {
+                /*//~ if >= 26.1 'render' -> 'extractRenderState'
+                override fun extractRenderState(ctx: Graphics, mouseX: Int, mouseY: Int, tickDelta: Float) {
+                *///?} else {
+                override fun render(mouseX: Int, mouseY: Int, tickDelta: Float) {
+                //?}
+                    if (closed) return
+                }
+            }
+            """,
+        ).map { it.trimIndent() + "\n" }.forEach { assertEquals(it, format(it)) }
+    }
+
+    @Test
+    fun `disabled code whose first line alone sits too deep keeps the rest of its lines`() {
+        val expected = """
+            object A {
+                //? if >= 26.3 {
+                private val text = builder().build()
+                //?} else {
+                /*private val text = builder()
+                    .withShader("core/text").build()
+                private val gray = builder()
+                    .withShader("core/gray").build()
+                *///?}
+            }
+        """.trimIndent() + "\n"
+        val shifted = expected.replace("    /*private", "        /*private")
+        assertEquals(expected, format(shifted))
+    }
+
+    @Test
+    fun `ktlint keeps the line a stonecutter comment applies to on one line`() {
+        val source = """
+            object A {
+                private val pipeline by lazy {
+                    //~ if >=26.4 'RenderPipelines.register(RenderPipeline.builder(RenderPipelines.GUI_SNIPPET)' -> 'guiPipeline(RenderPipeline.builder(GUI_SNIPPET)'
+                    guiPipeline(RenderPipeline.builder(GUI_SNIPPET)
+                        .withLocation(location("particles"))
+                        .build())
+                }
+
+                fun draw(graphics: Graphics,
+                    //? if >=1.21.6
+                    pipeline: RenderPipeline,
+                    x: Int) {
+                    //? if >=26.2
+                    begin(); end()
+                }
+
+                //? if >1.8.9
+                @JvmStatic @JvmOverloads fun reset(force: Boolean = false) = Unit
+            }
+        """.trimIndent() + "\n"
+        assertEquals(source, format(source))
+    }
+
+    @Test
+    fun `ktlint keeps class headers split by stonecutter comments on their lines`() {
+        val source = """
+            class Entrypoint
+            //? if fabric {
+                : ClientModInitializer
+            //?}
+            {
+                private class Draw
+                //? if >=1.21.10
+                    : PooledGeometry
+                {
+                    var frame = 0
+                }
+            }
+        """.trimIndent() + "\n"
+        assertEquals(source.lines().map(String::trim), format(source).lines().map(String::trim))
+    }
+
+    @Test
+    fun `commented out blocks after disabled code take the indent of the code after them`() {
+        val source = """
+            //? if >=26.3 {
+            class Layer : Renderer() {
+            //?} else {
+            /*class Layer : LegacyRenderer() {
+            *///?}
+
+                //? if <26.1 {
+                /*fun old() = Unit
+                *///?}
+                private fun tint() = Unit
+
+                fun make(): Int {
+                    val target =
+                        //? if >=26.3 {
+                        create(1)
+                        //?} else {
+                        /*create(2)
+                        *///?}
+                    //? if <1.21.5 {
+                    /*target.filter()
+                    *///?}
+                    return target
+                }
+            }
+        """.trimIndent() + "\n"
+        assertEquals(source, format(source))
+    }
+}

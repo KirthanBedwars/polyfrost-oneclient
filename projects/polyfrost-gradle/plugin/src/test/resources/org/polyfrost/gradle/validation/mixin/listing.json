@@ -1,0 +1,18 @@
+{
+    "required": true,
+    "minVersion": "0.8",
+    "package": "org.example.mod.mixins",
+    "compatibilityLevel": "JAVA_21",
+    "injectors": {
+        "defaultRequire": 1
+    },
+    "mixins": [
+        "Mixin_Listed",
+        "Mixin_Gone",
+        "Mixin_Initialised",
+        "Mixin_InitialisedInline"
+    ],
+    "client": [
+        "client.Mixin_ClientListed"
+    ]
+}

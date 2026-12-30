@@ -1,0 +1,9 @@
+{
+    "compatibilityLevel": "${java}",
+    "minVersion": "0.8",
+    "required": true,
+    "package": "org.polyfrost.polyweather.mixin",
+    "injectors": {
+        "defaultRequire": 1
+    }
+}

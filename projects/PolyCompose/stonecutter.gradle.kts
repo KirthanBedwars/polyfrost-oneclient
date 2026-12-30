@@ -1,0 +1,85 @@
+plugins {
+    id("dev.kikugie.stonecutter")
+    id("org.polyfrost.mod.root")
+}
+
+stonecutter active "26.4-fabric"
+
+polyfrost {
+    replacements {
+        classTweakerNamed()
+    }
+}
+
+stonecutter handlers {
+    inherit("aw", "classtweaker", "ct")
+}
+
+stonecutter parameters {
+    constants {
+        this["sdl"] = eval(current.version, ">= 26.3") || eval(current.version, "= 1.8.9")
+    }
+    replacements {
+        string(eval(current.version, ">= 26.1"), "gui_graphics") {
+            replace("GuiGraphics", "GuiGraphicsExtractor")
+        }
+
+        string(eval(current.version, "< 26.1")) {
+            replace(
+                "import net.minecraft.client.gui.GuiGraphicsExtractor\n",
+                "import net.minecraft.client.gui.GuiGraphics as GuiGraphicsExtractor\n",
+            )
+        }
+
+        string(eval(current.version, ">= 26.2"), "main_render_target") {
+            replace("mainRenderTarget", "gameRenderer.mainRenderTarget()")
+        }
+
+        string(eval(current.version, "< 1.21.11")) {
+            replace(
+                "import net.minecraft.resources.Identifier\n",
+                "import net.minecraft.resources.ResourceLocation as Identifier\n",
+            )
+        }
+
+        string(eval(current.version, "< 1.21.2")) {
+            replace("Minecraft.getInstance().schedule(", "Minecraft.getInstance().tell(")
+        }
+
+        string(eval(current.version, "< 1.20.5")) {
+            replace("modelView.pushMatrix()", "modelView.pushPose()")
+            replace("modelView.popMatrix()", "modelView.popPose()")
+            replace("modelView.identity()", "modelView.setIdentity()")
+        }
+
+        string(eval(current.version, "= 1.8.9")) {
+            replace("com.mojang.blaze3d.platform.InputConstants", "org.polyfrost.compose.minecraft.legacy.InputConstants")
+            replace("com.mojang.blaze3d.platform.NativeImage", "org.polyfrost.compose.minecraft.legacy.NativeImage")
+            replace(
+                "net.minecraft.server.packs.resources.ResourceManager",
+                "net.ornithemc.osl.resource.loader.api.resource.manager.ResourceManager",
+            )
+        }
+
+        string(eval(current.version, ">= 26.3")) {
+            replace("com.mojang.blaze3d.opengl", "com.mojang.renderpearl.backend.opengl")
+            replace("com.mojang.blaze3d.vulkan", "com.mojang.renderpearl.backend.vulkan")
+            replace("com.mojang.blaze3d.textures", "com.mojang.renderpearl.api.textures")
+            replace("com.mojang.blaze3d.buffers", "com.mojang.renderpearl.api.buffers")
+            replace("com.mojang.blaze3d.GpuFormat", "com.mojang.renderpearl.api.GpuFormat")
+            replace("com.mojang.blaze3d.systems.RenderPass", "com.mojang.renderpearl.api.commands.RenderPass")
+            replace("com/mojang/blaze3d/systems/GpuSurface", "com/mojang/renderpearl/api/device/GpuSurface")
+            replace("com/mojang/blaze3d/systems/CommandEncoder", "com/mojang/renderpearl/api/commands/CommandEncoder")
+            replace("com/mojang/blaze3d/systems/RenderPass", "com/mojang/renderpearl/api/commands/RenderPass")
+            replace("com/mojang/blaze3d/textures/GpuTextureView", "com/mojang/renderpearl/api/textures/GpuTextureView")
+        }
+
+        string(eval(current.version, ">= 26.4")) {
+            replace("net.minecraft.client.renderer.RenderPipelines", "net.minecraft.client.renderer.pipeline.RenderPipelines")
+        }
+    }
+}
+
+stonecutter tasks {
+    order("runClient")
+}

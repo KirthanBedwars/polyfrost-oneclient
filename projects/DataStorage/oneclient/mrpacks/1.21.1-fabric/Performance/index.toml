@@ -1,0 +1,181 @@
+hash-format = "sha256"
+
+[[files]]
+file = "mods/asyncparticles.pw.toml"
+hash = "229e3b44965d0cece672b6de343194effb8a29c7c36fcdac09bdaf8e526a2f97"
+metafile = true
+
+[[files]]
+file = "mods/badoptimizations.pw.toml"
+hash = "bceef1ff8d0e144d32ea31964e38f52f422c56919f219f27c413b9da496a78de"
+metafile = true
+
+[[files]]
+file = "mods/better-mipmaps.pw.toml"
+hash = "f9d286c3ba8a9309820f9742fd6d278ae7586a1ec6ea5efad6d5146ae2b9268c"
+metafile = true
+
+[[files]]
+file = "mods/c2me-fabric.pw.toml"
+hash = "d2e365178207751d415f830d2e9d75c3b0ba1558bcaa6c1a079c0f732ba4bfaa"
+metafile = true
+
+[[files]]
+file = "mods/cloth-config.pw.toml"
+hash = "37892a1101fb31f445c6c9e913e5090fc7dc4d7949f6856effbeafd62ef80d01"
+metafile = true
+
+[[files]]
+file = "mods/collective.pw.toml"
+hash = "930409bd1a318435ef4faa11d3827b0bab620e56978a259b90881b83c7cc1dbd"
+metafile = true
+
+[[files]]
+file = "mods/compose-multiplatform.pw.toml"
+hash = "4e4aa134cd255d6ab0b6feb25a8729c505f8120ed95067cf47b81b5628d3e700"
+metafile = true
+
+[[files]]
+file = "mods/debugify.pw.toml"
+hash = "f96234c62f4e3fd26a4875bf6032fd2173eab797138b5cbf0b7dbfb4771e2e23"
+metafile = true
+
+[[files]]
+file = "mods/dynamic-fps.pw.toml"
+hash = "0c11639e9841ab4134686bc1cd17a2d8040df58bd571969057fa578d07256f60"
+metafile = true
+
+[[files]]
+file = "mods/entityculling.pw.toml"
+hash = "ecaf98cfe76f7fbf22438ec9631480796ca7c8724cbf2edef1402cf0c4f68341"
+metafile = true
+
+[[files]]
+file = "mods/fabric-api.pw.toml"
+hash = "5fe111716610e23419d72f3b2d5d8eb2e48085cf7d7b3ae395cd621ca874bf1d"
+metafile = true
+
+[[files]]
+file = "mods/fabric-language-kotlin.pw.toml"
+hash = "29c8ab8a604e799127815a4ab61392dd7e58a5ae9d2f64794ab42020ac565bf6"
+metafile = true
+
+[[files]]
+file = "mods/fastquit.pw.toml"
+hash = "c37f4c3c2e3b6a15572b9550a985602667c2b5b1b1a3d613a3a15861a196bebb"
+metafile = true
+
+[[files]]
+file = "mods/fastserverpings.pw.toml"
+hash = "4aea946873243dd0f16f1f90e39a2db076983d1a8a9e77aead3ce2fd18de9f2b"
+metafile = true
+
+[[files]]
+file = "mods/ferrite-core.pw.toml"
+hash = "4cff74bd476d0f2d9cfeb5176c2c0fbf5510d6a11de8343d077d28a25bfadc8d"
+metafile = true
+
+[[files]]
+file = "mods/fix-keyboard-on-linux.pw.toml"
+hash = "a6be0d290ca6903988d05df68e1548f6cf21f8203608ab7c2bddad00f558e2ee"
+metafile = true
+
+[[files]]
+file = "mods/forcecloseworldloadingscreen.pw.toml"
+hash = "6f2b19011d3fac0ea1add0dbd0e96191b9792784ca9f8e9a2c1091af809dbbcf"
+metafile = true
+
+[[files]]
+file = "mods/fzzy-config.pw.toml"
+hash = "9d651ef36c8ba89357d823b027f9a8375372c8f75f74012fefa09c5bc391117c"
+metafile = true
+
+[[files]]
+file = "mods/immediatelyfast.pw.toml"
+hash = "d60b60517587abc31de99d074a877a00c41f7c02a26d36aa470568cb7ef0eb15"
+metafile = true
+
+[[files]]
+file = "mods/iris.pw.toml"
+hash = "8bf82be3fd59c3ef7bc56a2da4c521f749e5079a74b2431a934aa310e87fced7"
+metafile = true
+
+[[files]]
+file = "mods/ixeris.pw.toml"
+hash = "c8c6cd23a22db643f220f6470113cf1b58afc44df6c97245652fa6752a327651"
+metafile = true
+
+[[files]]
+file = "mods/lazy-language-loader.pw.toml"
+hash = "847a65082cab446494b66dd6fa0a960e21f6e125873400e8f9b61f3c1d948325"
+metafile = true
+
+[[files]]
+file = "mods/lithium.pw.toml"
+hash = "08ae3cea7110fe56b1c4dae6b0fb44e2f3c51a3d591d1f7681d4056b763959f4"
+metafile = true
+
+[[files]]
+file = "mods/modernfix.pw.toml"
+hash = "88f6e64310c73b666086f4e764c8a6b184bc305a93846f7d36ffe5f366bca6a7"
+metafile = true
+
+[[files]]
+file = "mods/modmenu.pw.toml"
+hash = "538df5dd1fc933cf905411659acd2394f9ea5f91d1f97f2f9319cc696266e6ad"
+metafile = true
+
+[[files]]
+file = "mods/noisium.pw.toml"
+hash = "089a7a5af53243a3a4487c67d9b95575d11dd7eeeeb6dfb5b08e77c90228f1e0"
+metafile = true
+
+[[files]]
+file = "mods/noxesium.pw.toml"
+hash = "c719a89e1da00ef81a3d104d00357d45b1a28e44643a59ca153625cd31d45069"
+metafile = true
+
+[[files]]
+file = "mods/oneconfig.pw.toml"
+hash = "9cbd4677d28104dfb76f759155fdf737f597c2bd43b24e33d23fcdaa3c6d1b40"
+metafile = true
+
+[[files]]
+file = "mods/particle-core.pw.toml"
+hash = "9bd4f9b6008be54bf3cddd4ea69765fbe59449c199f6784a02ba4d5192030b23"
+metafile = true
+
+[[files]]
+file = "mods/quick-pack.pw.toml"
+hash = "47b919014db2903476a9402383cc6639b9fc1c2dd7d474fc076948b5fdcad1dd"
+metafile = true
+
+[[files]]
+file = "mods/scalablelux.pw.toml"
+hash = "5a3883bb2d6b943edc61f1dff826a328f5acfa119b6ae1200c016eb95aa6839b"
+metafile = true
+
+[[files]]
+file = "mods/sciophobia.pw.toml"
+hash = "bb8ffdc5df8517e167251dc31599027b25a45462e3753b2123e73d3ffefd0337"
+metafile = true
+
+[[files]]
+file = "mods/screenshot-compression.pw.toml"
+hash = "23580720a6179e2d5db6f07a34b23ae849297bd5c70160ce81d223b10b99efcd"
+metafile = true
+
+[[files]]
+file = "mods/sodium-extra.pw.toml"
+hash = "037cb664e61e9ef3cf036ff8e19953d181653e6992cd2ed71f8b2621e9e1e8a7"
+metafile = true
+
+[[files]]
+file = "mods/sodium.pw.toml"
+hash = "1e9424be22fce5eed52c74fcc05ccafdfa812c21bd3feacdc438e9ddcb03a884"
+metafile = true
+
+[[files]]
+file = "mods/yacl.pw.toml"
+hash = "f58d19dbd7d1ffe8d4b38f29d4ac0bd84a2c3b32ddb1cfe4eabab5eb02ee5d9f"
+metafile = true

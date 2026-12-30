@@ -1,0 +1,14 @@
+{
+  "package": "org.polyfrost.polyplus.mixin",
+  "required": true,
+  "compatibilityLevel": "${java}",
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "conformVisibility": true,
+    "requireAnnotations": true
+  },
+  "minVersion": "0.8",
+  "plugin": "org.polyfrost.polyplus.mixin.PolyPlusMixinPlugin"
+}

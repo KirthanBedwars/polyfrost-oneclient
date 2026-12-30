@@ -1,0 +1,96 @@
+package org.polyfrost.compose.minecraft.mixin.host;
+
+import org.polyfrost.compose.minecraft.platform.GameKeyRouter;
+import org.spongepowered.asm.mixin.Mixin;
+import org.spongepowered.asm.mixin.Unique;
+import org.spongepowered.asm.mixin.injection.At;
+import org.spongepowered.asm.mixin.injection.Inject;
+
+//? if > 1.8.9 {
+import com.mojang.blaze3d.platform.InputConstants;
+import net.minecraft.client.MouseHandler;
+import org.polyfrost.compose.minecraft.platform.McWindow;
+import org.polyfrost.compose.minecraft.screen.RawScroll;
+import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
+//?}
+
+//? if >= 1.21.10 {
+import net.minecraft.client.input.MouseButtonInfo;
+//?}
+
+//? if = 1.8.9 {
+/*import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
+import com.llamalad7.mixinextras.injector.wrapoperation.WrapOperation;
+import org.lwjgl.input.Mouse;
+import org.jspecify.annotations.Nullable;
+import org.polyfrost.compose.minecraft.legacy.KeyCodes;
+import org.polyfrost.compose.minecraft.legacy.LegacyInputDrain;
+import org.polyfrost.compose.minecraft.platform.LegacyInputDispatch;
+import org.polyfrost.lint.annotations.AllowInjector;
+import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
+import pl.tomgirl.pylon.window.MouseSdl;
+*///?}
+
+//? if > 1.8.9 {
+@Mixin(value = MouseHandler.class, priority = 900)
+//?} else
+//@Mixin(value = Mouse.class, priority = 900, remap = false)
+public class Mixin_HostMouse {
+    //? if >= 1.21.10 {
+    @Inject(method = "onButton", at = @At("HEAD"), cancellable = true)
+    private void polycompose$routeButton(long window, MouseButtonInfo buttonInfo, int action, CallbackInfo ci) {
+        if (window == McWindow.handle() && polycompose$buttonConsumed(buttonInfo.button(), action)) ci.cancel();
+    }
+    //?} elif > 1.8.9 {
+    /*@Inject(method = "onPress", at = @At("HEAD"), cancellable = true)
+    private void polycompose$routeButton(long handle, int button, int action, int mods, CallbackInfo ci) {
+        if (handle == McWindow.handle() && polycompose$buttonConsumed(button, action)) ci.cancel();
+    }
+    *///?}
+
+    //? if > 1.8.9 {
+    @Inject(method = "onScroll", at = @At("HEAD"), cancellable = true)
+    private void polycompose$routeScroll(long window, double x, double y, CallbackInfo ci) {
+        if (!GameKeyRouter.getScrollAfterOthers() && window == McWindow.handle() && RawScroll.consume(x, y)) ci.cancel();
+    }
+
+    //? if < 1.20.5 {
+    /*@Inject(method = "onScroll", at = @At("RETURN"))
+    private void polycompose$endScroll(long window, double x, double y, CallbackInfo ci) {
+        RawScroll.clear();
+    }
+    *///?}
+
+    @Unique
+    private static boolean polycompose$buttonConsumed(int button, int action) {
+        if (action != InputConstants.PRESS && action != InputConstants.RELEASE) return false;
+        return polycompose$buttonConsumed(button, action == InputConstants.PRESS);
+    }
+    //?} else {
+    /*@AllowInjector.OriginalCall(reason = "Reads past consumed events, so the original runs once per queued event")
+    @WrapOperation(method = "next", at = @At(value = "INVOKE", target = "Lpl/tomgirl/pylon/window/MouseSdl;nextMouseEvent()Lpl/tomgirl/pylon/window/MouseSdl$Event;"))
+    private static MouseSdl.@Nullable Event polycompose$skipConsumed(MouseSdl sdl, Operation<MouseSdl.Event> original) {
+        MouseSdl.Event event;
+        do {
+            event = original.call(sdl);
+        } while (event != null && !LegacyInputDrain.active && polycompose$legacyConsumed(event));
+        return event;
+    }
+
+    @Inject(method = "next", at = @At("RETURN"))
+    private static void polycompose$passed(CallbackInfoReturnable<Boolean> cir) {
+        if (cir.getReturnValue() && !LegacyInputDrain.active) LegacyInputDispatch.mousePassed();
+    }
+
+    @Unique
+    private static boolean polycompose$legacyConsumed(MouseSdl.Event event) {
+        if (event.button >= 0) return polycompose$buttonConsumed(KeyCodes.mouseFromLegacy(event.button), event.state);
+        return event.wheelDelta != 0.0 && GameKeyRouter.consumeScroll(0.0, event.wheelDelta);
+    }
+    *///?}
+
+    @Unique
+    private static boolean polycompose$buttonConsumed(int button, boolean pressed) {
+        return GameKeyRouter.consumeButton(button, pressed);
+    }
+}

@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "org.polyfrost.polydium.mixin",
+  "compatibilityLevel": "${java}",
+  "plugin": "org.polyfrost.polydium.mixin.PolydiumMixinPlugin",
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "mixinextras": {
+    "minVersion": "0.5.1"
+  }
+}

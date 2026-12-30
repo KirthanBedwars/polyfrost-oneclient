@@ -1,0 +1,18 @@
+name = "OneClient 26.2 Fabric [HUD]"
+author = "Polyfrost"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+poly-format = "1"
+enabled = true
+category = "HUD"
+id = "hud-26.2-fabric"
+update-url = "oneclient/generated/hud-26.2-fabric.mrpack"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "d4e7328acf589b9a229ffb0ecd2d32d46113441a1f9ccef55dd51a1c3fc91dd9"
+
+[versions]
+fabric = "0.19.3"
+minecraft = "26.2"

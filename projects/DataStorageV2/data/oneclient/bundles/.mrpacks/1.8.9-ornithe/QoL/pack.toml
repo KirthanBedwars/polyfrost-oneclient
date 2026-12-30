@@ -1,0 +1,22 @@
+name = "OneClient 1.8.9 Ornithe [QoL]"
+author = "Polyfrost"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+poly-format = "1"
+enabled = true
+category = "QoL"
+id = "qol-1.8.9-ornithe"
+update-url = "oneclient/generated/qol-1.8.9-ornithe.mrpack"
+java-version-override = 25
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "1e35ce9b481a8b80fa0903a7fc10938eff23c9578e914ca3f4d783473a06d97c"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "1.8.9"
+
+[options]
+acceptable-game-versions = []

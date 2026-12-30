@@ -1,0 +1,8 @@
+tiny	2	0	intermediary	named
+c	net/minecraft/unmapped/C_32232284	net/minecraft/client/renderer/entity/EntityRenderDispatcher
+c	net/minecraft/unmapped/C_53593123	net/minecraft/client/renderer/entity/EntityRenderer
+c	net/minecraft/unmapped/C_71252617	net/minecraft/client/renderer/entity/LivingEntityRenderer
+c	net/minecraft/unmapped/C_42232651	net/minecraft/world/entity/Entity
+c	net/minecraft/unmapped/C_74425583	net/minecraft/world/entity/LivingEntity
+c	net/minecraft/unmapped/C_97595263	net/minecraft/world/scores/PlayerTeam
+c	net/minecraft/unmapped/C_49122968	net/minecraft/ChatFormatting

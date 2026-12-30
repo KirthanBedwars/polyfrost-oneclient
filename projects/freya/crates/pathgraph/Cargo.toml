@@ -1,0 +1,15 @@
+[package]
+name = "pathgraph"
+description = "Array-indexed hashmap"
+version.workspace = true
+edition = "2024"
+license = "MIT"
+authors = ["Marc Espín <mespinsanz@gmail.com>"]
+readme = "../../README.md"
+homepage = "https://freyaui.dev/"
+repository = "https://github.com/freya-rs/freya"
+
+[lints]
+workspace = true
+
+[dependencies]

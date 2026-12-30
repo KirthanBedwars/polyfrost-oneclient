@@ -1,0 +1,17 @@
+id = "m3kNp1iP"
+enabled = true
+hidden = false
+name = "PolyTime"
+filename = "polytime-1.4.0+1.8.9.jar"
+side = "client"
+type = "advanced"
+
+[download]
+url = "https://cdn.modrinth.com/data/m3kNp1iP/versions/9eNbff2A/polytime-1.4.0%2B1.8.9.jar"
+hash-format = "sha512"
+hash = "7f7992723f26b33d2014b25e504847e2e108559085d804542cb7823942655f26f792325705ed4fb4a723be64421a830e618ebb0a10e45226b47f6d13685c0b55"
+
+[update]
+[update.modrinth]
+mod-id = "m3kNp1iP"
+version = "9eNbff2A"

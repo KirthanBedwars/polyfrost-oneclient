@@ -1,0 +1,43 @@
+{
+    "schemaVersion": 1,
+    "id": "${mod_id}",
+    "name": "${mod_name}",
+    "icon": "icon.png",
+    "version": "${mod_version}",
+    "description": "",
+    "authors": [
+        "Polyfrost"
+    ],
+    "contact": {
+        "homepage": "https://github.com/Polyfrost/${mod_name}",
+        "sources": "https://github.com/Polyfrost/${mod_name}",
+        "issues": "https://github.com/Polyfrost/${mod_name}/issues"
+    },
+    "entrypoints": {
+        "client": [
+            {
+                "adapter": "kotlin",
+                "value": "org.polyfrost.overflowparticles.OverflowParticlesEntrypoint"
+            }
+        ]
+    },
+    "mixins": [
+        "mixins.overflowparticles.json"
+    ],
+    "accessWidener": "overflowparticles.ct",
+    "license": "LicenseRef-GPL-3.0-with-Minecraft-Linking-Exception",
+    "environment": "client",
+    "depends": {
+        "minecraft": "${minecraft_version_range}",
+        "fabricloader": ">=${loader_version}",
+        "oneconfigv1": ">=${oneconfig_version}",
+        "fabric-language-kotlin": ">=1.13.8+kotlin.2.3.0"
+    },
+    "custom": {
+        "modmenu": {
+            "links": {
+                "modmenu.discord": "https://discord.gg/polyfrost"
+            }
+        }
+    }
+}

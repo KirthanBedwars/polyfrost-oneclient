@@ -1,0 +1,22 @@
+{
+    "schemaVersion": 1,
+    "id": "testmod",
+    "name": "Test Mod",
+    "version": "1.0.0",
+    "description": "A test mod for testing purposes.",
+    "environment": "*",
+    "authors": [
+        "Deftu"
+    ],
+    "depends": {
+        "fabricloader": "*"
+    },
+    "entrypoints": {
+        "main": [
+            "com.test.TestMod"
+        ],
+        "client": [
+            "com.test.TestMod"
+        ]
+    }
+}

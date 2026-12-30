@@ -1,0 +1,16 @@
+id = "nZ3E8WQz"
+enabled = true
+hidden = false
+name = "CrashPatch"
+filename = "CrashPatch-2.1.4+1.21.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/nZ3E8WQz/versions/G9eKxh6p/CrashPatch-2.1.4%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "a6e064c6adf55a7aab1c9bbf547cc34fbeec2f48c61253ed6d901b03450d4ee7972c68db3f1c1b4df86d3146c6436c15170a03746656b8a5aa13ea4db5bcf641"
+
+[update]
+[update.modrinth]
+mod-id = "nZ3E8WQz"
+version = "G9eKxh6p"

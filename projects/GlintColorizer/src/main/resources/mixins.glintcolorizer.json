@@ -1,0 +1,10 @@
+{
+  "required": true,
+  "compatibilityLevel": "${java}",
+  "minVersion": "0.8",
+  "package": "org.polyfrost.glintcolorizer.mixin",
+  "verbose": true,
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

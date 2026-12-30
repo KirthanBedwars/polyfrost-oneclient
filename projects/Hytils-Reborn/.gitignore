@@ -1,0 +1,37 @@
+# eclipse
+eclipse
+bin
+*.launch
+.settings
+.metadata
+.classpath
+.project
+
+# idea
+out
+classes
+*.ipr
+*.iws
+*.iml
+.idea
+!.idea/copyright
+
+# gradle
+build
+.gradle
+.kotlin
+
+#Netbeans
+.nb-gradle
+.nb-gradle-properties
+
+# unit tests
+versions/*/.fabric
+versions/*/logs
+versions/*/mods
+
+# other
+run
+.DS_Store
+Thumbs.db
+.vscode
