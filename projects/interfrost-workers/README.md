@@ -2,7 +2,7 @@
 
 a collection of core workers for Polyfrost/pulseflow apis
 
-interfrost forked from `modrinth/daedalus` under MIT license.
+interfrost is forked from `modrinth/daedalus`.
 
 ## MSRV (Minimum Supported Rust Version)
 

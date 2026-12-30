@@ -379,9 +379,6 @@ Generates a simple project version based on the current branch and the `BUILD_ID
 Miscellaneous extension functions to avoid having to write the same thing in multiple projects.
 See [the file](src/main/kotlin/org/polyfrost/gradle/util/extensions.kt) for details.
 
-## License
-The polyfrost-gradle-toolkit is provided under the terms of the GNU General Public License Version 3 or (at your option) any later version.
-See `LICENSE.md` for the full license text.
 
 [architectury-loom]: https://github.com/Polyfrost/architectury-loom
 [preprocessor]: https://github.com/ReplayMod/preprocessor

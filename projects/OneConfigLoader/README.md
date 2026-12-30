@@ -69,10 +69,6 @@ The **Polyfrost API** regarding artifacts and metadata is currently a work-in-pr
 
 If you wish to see the older version, please check out the [main branch readme](https://github.com/Polyfrost/OneConfigLoader?tab=readme-ov-file#api).
 
-## License
-
-This project and its files (code, assets, etc.), except where stated otherwise, is licensed under the GNU Lesser General Public License v3.0, see the [LICENSE](./LICENSE) file for more information.
-
 [Polyfrost Documentation]: https://docsv1.polyfrost.org/
 [OneConfig]: https://github.com/Polyfrost/OneConfig
 

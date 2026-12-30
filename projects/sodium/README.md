@@ -94,8 +94,3 @@ with `./gradlew.bat` (Windows) or `./gradlew` (macOS and Linux).
 - Gradle 8.10.x
     - Typically, newer versions of Gradle will work without issues, but the build script is only tested against the
       version used by the [wrapper script](/gradle/wrapper/gradle-wrapper.properties).
-
-## 📜 License
-
-Except where otherwise stated (see [third-party license notices](thirdparty/NOTICE.txt)), the content of this repository is provided
-under the [Polyform Shield 1.0.0](LICENSE.md) license by [JellySquid](https://jellysquid.me).

@@ -114,9 +114,3 @@ implementation("dev.deftu:omnicore-<minecraft>-<loader>:<version>")
 
 [![BisectHosting](https://www.bisecthosting.com/partners/custom-banners/8fb6621b-811a-473b-9087-c8c42b50e74c.png)](https://s.deftu.dev/bisect)
 
----
-
-**This project is licensed under [LGPL-3.0][lgpl]**\
-**&copy; 2024 Deftu**
-
-[lgpl]: https://www.gnu.org/licenses/lgpl-3.0.en.html

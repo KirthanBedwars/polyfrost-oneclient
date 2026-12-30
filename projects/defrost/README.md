@@ -35,7 +35,3 @@ class Test {
 So *basically*, we need a (parent) (URL)ClassLoader, that loads the (launchwrapper) (URL)ClassLoader, that loads everything.
 
 fuck.
-
-## License
-
-This project is licensed under the [LGPLv3-only license](./LICENSE).

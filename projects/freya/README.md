@@ -794,7 +794,3 @@ npx skills add freya-rs/freya --skill freya
 ```
 
 Choose your coding agent when prompted. You can also use the [skill document](skills/freya/SKILL.md) directly as context.
-
-### License
-
-[MIT License](./LICENSE.md)

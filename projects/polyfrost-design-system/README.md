@@ -139,10 +139,4 @@ The files in `rust/src/generated` are committed, because git dependencies can't 
 
 ## Fonts
 
-`fonts/` holds the fonts the themes use: Poppins for UI text, JetBrains Mono for code and logs, and the Minecraft font for the pixel style. Each font's folder has its license file where it has one.
-
-## License
-
-The code is under LGPL-3.0-or-later with the Additional Terms Applicable to OneConfig. See [LICENSE](LICENSE).
-
-That license doesn't cover the Polyfrost, OneConfig and OneClient names, logos and wordmarks. See [BRAND.md](BRAND.md).
+`fonts/` holds the fonts the themes use: Poppins for UI text, JetBrains Mono for code and logs, and the Minecraft font for the pixel style.

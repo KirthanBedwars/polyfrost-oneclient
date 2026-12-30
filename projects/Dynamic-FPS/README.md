@@ -41,11 +41,6 @@ The mod contains the hashes for these files ahead of time and will verify them b
 
 You may disable this behavior in the mod's settings, or [install the library yourself](docs/manual-natives-install.md) if you wish.
 
-## License
-
-Dynamic FPS' code and translations are available under the [MIT license](LICENSE).  
-Other assets included in this repository may not be released under an open source license.
-
 ## Developer Info
 
 If Dynamic FPS' optimizations conflict with a feature of your mod you can request to disable them.  

@@ -63,7 +63,3 @@ ChatTweaks needs [OneConfig](https://modrinth.com/mod/oneconfig). The Fabric bui
 
 - Report bugs and ask questions on the [Polyfrost Discord](https://discord.gg/polyfrost).
 - Check [Polyfrost Status](https://status.polyfrost.org/) if a Polyfrost service is down.
-
-## License
-
-ChatTweaks is adapted from [PolyPatcher](https://modrinth.com/mod/patcher) by Polyfrost. Both use the CC BY-NC-SA 4.0 license.

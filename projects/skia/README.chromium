@@ -5,8 +5,6 @@ Revision: DEPS
 Update Mechanism: Autoroll
 Security Critical: yes
 Shipped: yes
-License: BSD-3-Clause
-License File: LICENSE
 
 Description:
 See https://skia.org/

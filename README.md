@@ -7,6 +7,7 @@ A single-repository snapshot of **everything Polyfrost has published under their
 - **Layout:** every repository lives at [`projects/<repo-name>/`](projects)
 - **Scope:** 149 repositories (the other 2 repositories in the organization are empty and listed in [`skipped.json`](skipped.json))
 - **Index:** [`MANIFEST.md`](MANIFEST.md) (human-readable) and [`manifest.json`](manifest.json) (machine-readable), with upstream URL, default branch, exact commit SHA, language, and size for each project.
+- **Agent rules:** [`AGENTS.md`](AGENTS.md) — instructions for AI agents working here, including not researching OneClient outside this repository.
 
 > This is an unofficial community snapshot and is not affiliated with or endorsed by Polyfrost. Every project remains the work of its respective authors.
 

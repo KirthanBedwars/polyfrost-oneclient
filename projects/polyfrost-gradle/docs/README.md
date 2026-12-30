@@ -24,7 +24,7 @@ The repo is an umbrella build. Each subdirectory is its own Gradle build, with i
 |---|---|---|
 | `annotations/` | `org.polyfrost.gradle:annotations` | `@AllowInjector.<Check>(reason = ...)`, Java 8, SOURCE retention. |
 | `mixin-lint/` | `org.polyfrost.gradle:mixin-lint` | Custom Error Prone checks for mixins, Java 21. |
-| `mixin-plugin/` | `org.polyfrost.gradle:mixin-plugin` | The [mixin config plugin](configures.md#the-shared-mixin-plugin) bundled in every mod, Java 17, MIT license. |
+| `mixin-plugin/` | `org.polyfrost.gradle:mixin-plugin` | The [mixin config plugin](configures.md#the-shared-mixin-plugin) bundled in every mod, Java 17. |
 | `plugin/` | `org.polyfrost.gradle:plugin` | The Gradle plugins, Kotlin, built with a Java 25 toolchain. |
 
 `VERSION` holds the version of all four. Each build reads it with `rootDir.resolve("../VERSION")`. The plugin adds `mixin-lint`, `annotations` and `mixin-plugin` to mods at its own version, so always publish all four together.

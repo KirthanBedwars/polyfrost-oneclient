@@ -12,8 +12,7 @@ output (glyph images) of most vector and bitmap font formats.
 Please   read  the   `docs/CHANGES`   file,   it  contains   IMPORTANT
 INFORMATION.
 
-Read the files `docs/INSTALL*`  for installation instructions; see the
-file `LICENSE.TXT` for the available licenses.
+Read the files `docs/INSTALL*`  for installation instructions.
 
 For using FreeType's git repository  instead of a distribution bundle,
 please read file  `README.git`.  Note that you have  to actually clone
@@ -94,17 +93,3 @@ Details on the process can be found here:
 Enjoy!
 
   The FreeType Team
-
-----------------------------------------------------------------------
-
-Copyright (C) 2006-2026 by
-David Turner, Robert Wilhelm, and Werner Lemberg.
-
-This  file is  part of  the FreeType  project, and  may only  be used,
-modified,  and distributed  under the  terms of  the  FreeType project
-license,  LICENSE.TXT.  By  continuing to  use, modify,  or distribute
-this file you  indicate that you have read  the license and understand
-and accept it fully.
-
-
---- end of README ---

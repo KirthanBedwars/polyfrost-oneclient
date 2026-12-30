@@ -16,9 +16,3 @@ These features were created by Moulberry for [MoulberrysTweaks](https://modrinth
 Neither MoulberrysTweaks nor Firmament are updated to the latest version of Minecraft at the time of writing, 1.21.8. Additionally, both include features that I do not want, especially Firmament, which is a massive SkyBlock mod, while I wanted something more lightweight.
 
 If you play SkyBlock or have any uses for the other features in MoulberrysTweaks, I recommend you to use their mods instead.
-
-## Licenses
-
-MoulberrysTweaks is under the [MIT](https://github.com/Moulberry/MoulberrysTweaks/blob/master/LICENSE) license.
-
-Firmament is under the [GPL-3.0-or-later](https://github.com/nea89o/Firmament/blob/master/LICENSES/GPL-3.0-or-later.txt) license.

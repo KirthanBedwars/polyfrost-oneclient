@@ -3,7 +3,7 @@
 
 PolyPatcher is a Forge mod for 1.8.9 & 1.12.2 created to improve your all-around Minecraft experience, bringing tons of Quality of Life additions, performance improvements, and tons of Vanilla bug fixes.
 
-This work, "PolyPatcher", is adapted from ["Patcher"](https://sk1er.club/mods/patcher) by [Sk1erLLC](https://sk1er.club), used under CC BY-NC-SA 4.0. "PolyPatcher" is licensed under CC BY-NC-SA 4.0 by Polyfrost. This is a fork of Sk1erLLC's original mod, adding various changes and improvements as well as using OneConfig instead of Essential. For the original, please go [here](https://sk1er.club/mods/patcher) to download the mod.
+This is a fork of Sk1erLLC's original [Patcher](https://sk1er.club/mods/patcher), adapted by Polyfrost, adding various changes and improvements as well as using OneConfig instead of Essential. For the original, please go [here](https://sk1er.club/mods/patcher) to download the mod.
 
 ## Feature List
 
@@ -350,13 +350,5 @@ This list may not always be up-to-date. To view an updated list, click [here](ht
 - **InputFix**
 - **HUDCaching**
 - **NoScroll**
-
-</details>
-<details>
-    <summary>License disclaimers</summary>
-
-PolyPatcher uses code from [CaffeineMC's lithium mod](https://github.com/CaffeineMC/lithium-fabric/tree/develop), licensed under the [LGPL-3.0 license](https://github.com/CaffeineMC/lithium-fabric/blob/develop/LICENSE.txt).
-
-PolyPatcher uses code from [CaffeineMC's hydrogen mod](https://github.com/CaffeineMC/hydrogen-fabric/tree/develop), licensed under the [LGPL-3.0 license](https://github.com/CaffeineMC/hydrogen-fabric/blob/1.17.x/LICENSE.txt).
 
 </details>
