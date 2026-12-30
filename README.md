@@ -6,9 +6,9 @@ A single-repository snapshot of **everything Polyfrost has published under their
 - **Snapshot date:** 2026-12-30
 - **Layout:** every repository lives at [`projects/<repo-name>/`](projects)
 - **Scope:** 149 repositories (the other 2 repositories in the organization are empty and listed in [`skipped.json`](skipped.json))
-- **Index:** [`MANIFEST.md`](MANIFEST.md) (human-readable) and [`manifest.json`](manifest.json) (machine-readable), with upstream URL, default branch, exact commit SHA, license, language, and size for each project.
+- **Index:** [`MANIFEST.md`](MANIFEST.md) (human-readable) and [`manifest.json`](manifest.json) (machine-readable), with upstream URL, default branch, exact commit SHA, language, and size for each project.
 
-> This is an unofficial community snapshot and is not affiliated with or endorsed by Polyfrost. Every project remains the work of its respective authors and is included under its original license. Where a repository has no declared license, all rights remain with its author; the absence of a license is not permission to reuse it.
+> This is an unofficial community snapshot and is not affiliated with or endorsed by Polyfrost. Every project remains the work of its respective authors.
 
 ## What's inside
 
@@ -45,7 +45,7 @@ All 58 archived repositories from the Polyfrost organization are included as wel
 
 ## Important notes
 
-- **Licensing:** each folder keeps its upstream `LICENSE` file. Licenses vary across the snapshot (GPL-3.0, LGPL, AGPL, MIT, Apache-2.0, MPL, Unlicense, CC0, custom or none). Review `MANIFEST.md` before reusing anything.
+- **Licenses:** license files were stripped from this snapshot on request. Removing them does not change copyright ownership or any upstream license terms, which still apply to the code; check each project's upstream repository via the links in `MANIFEST.md`.
 - **Forks:** third-party projects that Polyfrost forked and maintained (for example Sodium, Freya, Skia, Skiko, FreeType, Spark, SkinView3D, UniversalCraft, PolyMixin, PolyPatcher, VintageFix and others) are included too, with their upstream attribution intact.
 - **What may be missing:** repositories that contain files larger than GitHub's 100 MB limit or that failed to clone are listed in [`skipped.json`](skipped.json) (if that file is present).
 - **This is a snapshot, not a build system.** The ~150 projects span many different Minecraft versions, Gradle setups, services and languages, so they are grouped in one repository rather than merged into a single build. Build each project from its own folder, as you would from its upstream repository.
