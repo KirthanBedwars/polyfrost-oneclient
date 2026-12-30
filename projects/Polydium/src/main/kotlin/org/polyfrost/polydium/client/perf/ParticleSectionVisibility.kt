@@ -1,6 +1,6 @@
 package org.polyfrost.polydium.client.perf
 
-// Ported from Argentum (ParticleMixin) with permission from rdh
+// Ported from another rendering mod.
 class ParticleSectionVisibility private constructor() {
     interface Access {
         fun `polydium$sectionVisibleTick`(): Long

@@ -20,7 +20,6 @@ import static org.lwjgl.util.mapped.MappedHelper.*;
  * 1 access is a write), performance drops considerably. We detect this
  * performance drop while decreasing the memory padding in every test step.
  *
- * @author Spasi
  */
 final class CacheLineSize {
 

@@ -1,19 +1,4 @@
-/****************************************************************************
- *
- * ttobjs.c
- *
- *   Objects manager (body).
- *
- * Copyright (C) 1996-2026 by
- * David Turner, Robert Wilhelm, and Werner Lemberg.
- *
- * This file is part of the FreeType project, and may only be used,
- * modified, and distributed under the terms of the FreeType project
- * license, LICENSE.TXT.  By continuing to use, modify, or distribute
- * this file you indicate that you have read the license and
- * understand and accept it fully.
- *
- */
+
 
 
 #include <freetype/internal/ftdebug.h>
@@ -171,16 +156,7 @@
     static const char trick_names[TRICK_NAMES_COUNT]
                                  [TRICK_NAMES_MAX_CHARACTERS + 1] =
     {
-      /*
-         PostScript names are given in brackets if they differ from the
-         family name.  The version numbers, together with the copyright or
-         release year data, are taken from fonts available to the
-         developers.
-
-         Note that later versions of the fonts might be no longer tricky;
-         for example, `MingLiU' version 7.00 (file `mingliu.ttc' from
-         Windows 7) is an ordinary TTC with non-tricky subfonts.
-       */
+      
 
       "cpop",               /* dftt-p7.ttf; version 1.00, 1992 [DLJGyShoMedium] */
       "DFGirl-W6-WIN-BF",   /* dftt-h6.ttf; version 1.00, 1993 */

@@ -9,7 +9,7 @@ import org.polyfrost.polydium.client.WindowCache;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
 
-// Ported from awruff's FPS mod with permission
+// Ported from a legacy FPS mod.
 @Mixin(Gui.class)
 public abstract class GameGuiMixin {
     @WrapOperation(method = {"render", "renderBossBars"}, at = @At(value = "NEW", target = "(Lnet/minecraft/client/Minecraft;)Lnet/minecraft/client/render/Window;"))

@@ -4,7 +4,6 @@
   "version": "${version}",
   "name": "Pylon",
   "icon": "assets/pylon/icon.png",
-  "authors": [ "notdevcody" ],
   "license": "LGPL-3.0-only",
   "environment": "client",
   "entrypoints": {

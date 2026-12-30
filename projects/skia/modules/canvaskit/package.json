@@ -16,6 +16,5 @@
   "scripts": {
     "test": "make test-continuous"
   },
-  "author": "",
   "license": "BSD-3-Clause"
 }

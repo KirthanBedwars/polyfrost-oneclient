@@ -129,8 +129,7 @@ other release numbers.
 
 ----------------------------------------------------------------------
 
-Copyright (C) 2002-2026 by
-David Turner, Robert Wilhelm, and Werner Lemberg.
+the FreeType contributors.
 
 This  file is  part of  the FreeType  project, and  may only  be used,
 modified,  and distributed  under the  terms of  the FreeType  project

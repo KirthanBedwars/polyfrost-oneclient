@@ -56,7 +56,6 @@ public abstract class WorldMixin implements ExtendedWorld {
 
     /**
      * @reason Queue the change for starlight. Changes are propagated at the end of the tick
-     * @author Spottedleaf
      */
     @Overwrite
     public boolean checkLight(final BlockPos pos) {

@@ -1,19 +1,4 @@
-/****************************************************************************
- *
- * ttgxvar.c
- *
- *   TrueType GX Font Variation loader
- *
- * Copyright (C) 2004-2026 by
- * David Turner, Robert Wilhelm, Werner Lemberg, and George Williams.
- *
- * This file is part of the FreeType project, and may only be used,
- * modified, and distributed under the terms of the FreeType project
- * license, LICENSE.TXT.  By continuing to use, modify, or distribute
- * this file you indicate that you have read the license and
- * understand and accept it fully.
- *
- */
+
 
 
   /**************************************************************************
@@ -1709,7 +1694,7 @@
        * directly is already served by the delta application code above.)
        *
        * The MVAR table supports variations for both typo and win metrics.
-       * According to Behdad Esfahbod, the thinking of the working group was
+       * According to a contributor, the thinking of the working group was
        * that no one uses win metrics anymore for setting line metrics (the
        * specification even calls these metrics "horizontal clipping
        * ascent/descent", probably for their role on the Windows platform in

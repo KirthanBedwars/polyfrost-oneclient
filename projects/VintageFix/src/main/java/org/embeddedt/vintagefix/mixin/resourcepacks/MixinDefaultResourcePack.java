@@ -59,7 +59,6 @@ public abstract class MixinDefaultResourcePack implements ICachedResourcePack {
     }
 
     /**
-     * @author embeddedt
      * @reason use cached list of class resources instead of rechecking
      */
     @Overwrite

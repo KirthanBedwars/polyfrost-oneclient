@@ -26,7 +26,6 @@ import com.mojang.blaze3d.textures.GpuTextureView
  * This includes creating, binding, deleting framebuffers, clearing buffers, and checking framebuffer status.
  *
  * @since 1.0.0
- * @author Deftu
  */
 @ApiStatus.Internal
 public object FramebufferInternals {

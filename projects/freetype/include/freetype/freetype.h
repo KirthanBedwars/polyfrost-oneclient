@@ -1,19 +1,4 @@
-/****************************************************************************
- *
- * freetype.h
- *
- *   FreeType high-level API and common types (specification only).
- *
- * Copyright (C) 1996-2026 by
- * David Turner, Robert Wilhelm, and Werner Lemberg.
- *
- * This file is part of the FreeType project, and may only be used,
- * modified, and distributed under the terms of the FreeType project
- * license, LICENSE.TXT.  By continuing to use, modify, or distribute
- * this file you indicate that you have read the license and
- * understand and accept it fully.
- *
- */
+
 
 
 #ifndef FREETYPE_H_
@@ -4625,7 +4610,6 @@ FT_BEGIN_HEADER
    *   FT_FSTYPE_RESTRICTED_LICENSE_EMBEDDING ::
    *     Fonts that have only this bit set must not be modified, embedded or
    *     exchanged in any manner without first obtaining permission of the
-   *     font software copyright owner.
    *
    *   FT_FSTYPE_PREVIEW_AND_PRINT_EMBEDDING ::
    *     The font may be embedded and temporarily loaded on the remote

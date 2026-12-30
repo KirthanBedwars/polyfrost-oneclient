@@ -1,9 +1,4 @@
-/**
- * THE FOLLOWING CODE IS LICENSED UNDER THE GNU Lesser General Public License v3.0
- * This work, "PolyPatcher", uses code from CaffeineMC's "lithium-fabric", licensed under the LGPL-3.0 license. The original license is included in the repository.
- * https://github.com/CaffeineMC/lithium-fabric/tree/develop
- * https://github.com/CaffeineMC/lithium-fabric/blob/develop/LICENSE.txt
- */
+
 package me.jellysquid.mods.lithium.common.util.math;
 
 import net.minecraft.util.MathHelper;
@@ -31,10 +26,7 @@ import java.lang.reflect.Field;
  * Unlike other "fast math" implementations, the values returned by this class are *bit-for-bit identical* with those
  * from {@link MathHelper}. Validation is performed during runtime to ensure that the table is correct.
  *
- * @author coderbot16   Author of the original (and very clever) implementation in Rust:
  *  https://gitlab.com/coderbot16/i73/-/tree/master/i73-trig/src
- * @author jellysquid3  Additional optimizations, port to Java
- * @author Wyvest       Port to Minecraft 1.8.9 / 1.12.2 mappings
  */
 public class CompactSineLUT {
     private static final int[] SINE_TABLE_INT = new int[16384 + 1];

@@ -10,7 +10,6 @@ import net.minecraft.resource.Identifier;
 @Mixin(NamespacedIdentifiers.class)
 public class NamespacedIdentifiersMixin {
 	/**
-	 * @author rdh
 	 * @reason be more lenient with identifier parsing
 	 */
 	@Overwrite

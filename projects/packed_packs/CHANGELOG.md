@@ -1,2 +1,2 @@
 - Fixed compatibility with mods that modify the pack selection config (fixes server packs being immovable even with
-  Server Pack Unlocker or Catharis [#76](https://github.com/fishstiz/packed_packs/issues/76)) 
+  Server Pack Unlocker or Catharis #76) 

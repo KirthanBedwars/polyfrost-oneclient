@@ -1,19 +1,4 @@
-/****************************************************************************
- *
- * ttgpos.h
- *
- *   Routines to parse and access the 'GPOS' table for simple kerning
- *   (specification).
- *
- * Copyright (C) 2024-2026 by
- * David Saltzman
- *
- * This file is part of the FreeType project, and may only be used,
- * modified, and distributed under the terms of the FreeType project
- * license, LICENSE.TXT.  By continuing to use, modify, or distribute
- * this file you indicate that you have read the license and
- * understand and accept it fully.
- */
+
 
 
 #ifndef TTGPOS_H_

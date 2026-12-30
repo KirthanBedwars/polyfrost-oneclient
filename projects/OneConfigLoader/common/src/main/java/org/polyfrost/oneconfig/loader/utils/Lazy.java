@@ -7,7 +7,6 @@ import java.util.function.Supplier;
  *
  * @param <T> the type of the value
  *
- * @author xtrm
  * @since 1.1.0
  */
 public class Lazy<T> implements Supplier<T> {

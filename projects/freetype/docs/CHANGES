@@ -92,7 +92,7 @@ CHANGES BETWEEN 2.13.3 and 2.14.0 (2025-Sep-06)
     A  side effect  of this  change is  that FreeType  no longer  uses
     HarfBuzz header files (if HarfBuzz support is activated).
 
-    This code was contributed by Behdad Esfahbod.
+    This code was contributed by a contributor.
 
   - The auto-hinter got new abilities.
 
@@ -145,7 +145,7 @@ CHANGES BETWEEN 2.13.3 and 2.14.0 (2025-Sep-06)
     15% gain in the glyph loading speed.
 
   - Handling of Variation Fonts is now considerably faster,  thanks to
-    contributions by Behdad Esfahbod.
+    contributions by a contributor.
 
   - TrueType and CFF glyph loading speed has been improved by 5-10% on
     modern 64-bit platforms  as  a result of better handling of fixed-
@@ -281,7 +281,7 @@ CHANGES BETWEEN 2.12.1 and 2.13.0 (2023-Feb-09)
   II. MISCELLANEOUS
 
   - For  OpenType  Variable Fonts,  `avar`  table  format 2.0  is  now
-    supported.  The code was contributed by Behdad Esfahbod.
+    supported.  The code was contributed by a contributor.
 
     Note that this is an extension supported on recent Apple platforms
     and by HarfBuzz, but not yet in the OpenType standard!  See
@@ -2017,7 +2017,7 @@ CHANGES BETWEEN 2.4.12 and 2.5 (2013-Jun-19)
 
   II. IMPORTANT CHANGES
 
-    - Behdad Esfahbod  (on behalf  of Google) contributed  support for
+    - a contributor  (on behalf  of Google) contributed  support for
       color embedded bitmaps (eg. color emoji).
 
       A  new  load  flag,  FT_LOAD_COLOR, makes  FreeType  load  color
@@ -4138,7 +4138,7 @@ CHANGES BETWEEN 2.1.1 and 2.1.0
       * A Type42  font driver, contributed by Roberto  Alameda.  It is
         still experimental but seems to work relatively well.
 
-      * A PFR  font driver, contributed  by David Turner  himself.  It
+      * A PFR  font driver, contributed  by the FreeType project  himself.  It
         doesn't  support PFR  hinting --  note that  BitStream  has at
         least two patents on this format!
 
@@ -4197,9 +4197,7 @@ CHANGES BETWEEN 2.1.0 and 2.0.9
       to use the following text in your documentation:
 
       """
-        Portions of this software are copyright © 1996-2002 The
-        FreeType Project (https://freetype.org).  All rights reserved.
-      """
+              """
 
     - The default size of the render pool has been reduced to 16kByte.
       This  shouldn't result  in any  noticeable  performance penalty,
@@ -5260,7 +5258,6 @@ OLD CHANGES 16 May 2000
   - tagged `BETA-6'  in the  CVS tree.  This one is a  serious release
     candidate even though it doesn't incorporate the auto-hinter yet..
 
-  - various obsolete files were removed, and copyright header updated
 
   - finally  updated  the  standard   raster  to  fix  the  monochrome
     rendering bug + re-enable  support for 5-gray levels anti-aliasing
@@ -5881,18 +5878,6 @@ Extensions support:
 
      return ext_interface->do_it(ext);
    }
-
-------------------------------------------------------------------------
-
-Copyright (C) 2000-2026 by
-David Turner, Robert Wilhelm, and Werner Lemberg.
-
-This  file  is  part  of the  FreeType  project, and may  only be  used,
-modified,  and  distributed  under  the  terms of  the FreeType  project
-license, LICENSE.TXT.   By continuing to use, modify, or distribute this
-file you  indicate that  you have  read the  license and understand  and
-accept it fully.
-
 
 Local Variables:
 version-control: never

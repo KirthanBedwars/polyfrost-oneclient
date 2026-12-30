@@ -9,7 +9,7 @@ type = "advanced"
 [overrides]
 name = "Confirm Reset Keys"
 description = "Makes sure you don't accidentally reset your keys!"
-authors = ["Microcontrollers"]
+authors = []
 icon = "https://cdn.modrinth.com/data/y0E9vcbS/761d98b80cbf22b1e4eebdb651344d19b28d0059_96.webp"
 
 [download]

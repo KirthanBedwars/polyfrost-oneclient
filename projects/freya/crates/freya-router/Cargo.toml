@@ -1,6 +1,5 @@
 [package]
 name = "freya-router"
-authors = ["Marc Espín <mespinsanz@gmail.com>"]
 version.workspace = true
 edition = "2024"
 description = "Router management for Freya apps"

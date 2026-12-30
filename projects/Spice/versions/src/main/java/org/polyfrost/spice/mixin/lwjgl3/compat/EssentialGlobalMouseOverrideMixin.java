@@ -10,7 +10,6 @@ import org.spongepowered.asm.mixin.Pseudo;
 @Mixin(targets = "gg.essential.gui.overlay.OverlayManagerImpl$GlobalMouseOverride", remap = false)
 public class EssentialGlobalMouseOverrideMixin {
     /**
-     * @author Wyvest
      * @reason Fix silly Essential reflection
      */
     @Overwrite

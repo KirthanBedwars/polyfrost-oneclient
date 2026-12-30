@@ -4,9 +4,7 @@ Compares the rendererings of serialized SkPictures to expected images.
 Launch with --help to see more information.
 
 
-Copyright 2012 Google Inc.
 
-Use of this source code is governed by a BSD-style license that can be
 found in the LICENSE file.
 '''
 # common Python modules

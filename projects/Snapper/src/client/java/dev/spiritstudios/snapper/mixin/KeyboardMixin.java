@@ -17,7 +17,6 @@ public abstract class KeyboardMixin {
     private MinecraftClient client;
 
     /**
-     * @author CallMeEcho
      * @reason Change message logic to show an overlay instead of chat message
      */
     @Overwrite

@@ -1,25 +1,4 @@
-/****************************************************************************
- *
- * ftbzip2.c
- *
- *   FreeType support for .bz2 compressed files.
- *
- * This optional component relies on libbz2.  It should mainly be used to
- * parse compressed PCF fonts, as found with many X11 server
- * distributions.
- *
- * Copyright (C) 2010-2026 by
- * Joel Klinghed.
- *
- * based on `src/gzip/ftgzip.c'
- *
- * This file is part of the FreeType project, and may only be used,
- * modified, and distributed under the terms of the FreeType project
- * license, LICENSE.TXT.  By continuing to use, modify, or distribute
- * this file you indicate that you have read the license and
- * understand and accept it fully.
- *
- */
+
 
 
 #include <freetype/internal/ftmemory.h>

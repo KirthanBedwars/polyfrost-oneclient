@@ -804,7 +804,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Added a separate lobby music volume, also in the scene picker
 - Added an option to mute the lobby music while the game is in the background
 - Conversations can be hidden and players blocked from any social menu
-- Clicking the copyright text opens the credits
 - Clicking the lobby's social prompt opens Social
 
 ### Changed
@@ -1910,7 +1909,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 
 - The e4mc hint shows as a hover tooltip
-- Corrected punctuation in Mojang copyright
 
 ## [1.1.9] - 2026-07-31
 

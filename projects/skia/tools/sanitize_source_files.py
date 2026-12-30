@@ -1,5 +1,4 @@
 #!/usr/bin/env python
-# Copyright (c) 2012 The Chromium Authors. All rights reserved.
 # Use of this source code is governed by a BSD-style license that can be
 # found in the LICENSE file.
 
@@ -111,7 +110,6 @@ def TabReplacer(line, file_path, line_number):
 
 def CopywriteChecker(file_content, unused_file_path):
   """Ensures that the copywrite information is correct."""
-  # TODO(rmistry): Figure out the legal implications of changing old copyright
   # headers.
   return file_content
 

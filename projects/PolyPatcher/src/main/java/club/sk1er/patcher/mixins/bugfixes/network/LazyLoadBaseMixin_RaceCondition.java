@@ -14,7 +14,6 @@ public abstract class LazyLoadBaseMixin_RaceCondition<T> {
     @Shadow protected abstract T load();
 
     /**
-     * @author LlamaLad7
      * @reason Fix race condition
      */
     @Overwrite

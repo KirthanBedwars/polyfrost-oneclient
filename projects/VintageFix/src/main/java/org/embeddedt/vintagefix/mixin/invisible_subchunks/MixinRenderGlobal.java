@@ -14,7 +14,6 @@ import java.util.Set;
 @Mixin(RenderGlobal.class)
 public class MixinRenderGlobal {
     /**
-     * @author MrGrim
      * @reason Prevent excessive removal of neighboring subchunks (MC-63020)
      */
     @Redirect(method = "setupTerrain", at = @At(value = "INVOKE", target = "Ljava/util/Set;size()I", remap = false, ordinal = 0),

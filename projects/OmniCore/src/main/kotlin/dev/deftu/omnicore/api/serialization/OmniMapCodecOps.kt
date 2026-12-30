@@ -15,7 +15,6 @@ public object OmniMapCodecOps {
      * Encoding picks Right (single) when size==1, otherwise Left (list).
      *
      * @since 0.42.0
-     * @author Deftu
      */
     @JvmStatic
     public fun <T> singleOrList(
@@ -32,7 +31,6 @@ public object OmniMapCodecOps {
      * Convenience function to automatically build the map-codecs from names + element codec.
      *
      * @since 0.42.0
-     * @author Deftu
      */
     public fun <T> singleOrList(
         singleName: String,

@@ -17,7 +17,6 @@ or MSys on Win32:
     This should dump some text that begins with:
 
        GNU Make  <version number>
-       Copyright (C) <year> Free Software Foundation Inc.
 
     Note that version  3.81 or higher is *required* or the  build will
     fail.
@@ -122,18 +121,6 @@ or MSys on Win32:
     3. Call    FreeType's    `configure'   script    without    option
        `--without-harfbuzz' (after  executing `make  distclean'), then
        compile and install FreeType again.
-
-
-----------------------------------------------------------------------
-
-Copyright (C) 2003-2026 by
-David Turner, Robert Wilhelm, and Werner Lemberg.
-
-This  file is  part of  the FreeType  project, and  may only  be used,
-modified,  and distributed  under the  terms of  the  FreeType project
-license,  LICENSE.TXT.  By  continuing to  use, modify,  or distribute
-this file you  indicate that you have read  the license and understand
-and accept it fully.
 
 
 --- end of INSTALL.UNIX ---

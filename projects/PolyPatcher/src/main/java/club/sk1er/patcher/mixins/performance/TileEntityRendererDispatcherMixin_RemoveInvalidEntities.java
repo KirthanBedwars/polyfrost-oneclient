@@ -15,7 +15,6 @@ public abstract class TileEntityRendererDispatcherMixin_RemoveInvalidEntities {
     public abstract <T extends TileEntity> TileEntitySpecialRenderer<T> getSpecialRendererByClass(Class<? extends TileEntity> teClass);
 
     /**
-     * @author MicrocontrollersDev and Wyvest
      * @reason Remove invalid tile entities from being rendered
      */
     @Overwrite

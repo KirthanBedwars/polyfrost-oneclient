@@ -1,9 +1,9 @@
 # Polyfrost Gradle Toolkit
-**NOTE: This is EoL and will soon be archived. Please use [Deftu's Gradle Toolkit (DGT)](https://github.com/Deftu/Gradle-Toolkit) instead!**
+**NOTE: This is EoL and will soon be archived.**
 
 A Gradle plugin providing various utility methods and common code required to set up multi-version Minecraft mods via [architectury-loom] and [preprocessor].
 
-Fork of Essential Gradle Toolkit, with Legacy Fabric support and an updated fork of Preprocessor by Deftu.
+Fork of a Gradle toolkit, with Legacy Fabric support and an updated fork of Preprocessor.
 
 ### Dependency
 <img alt="version badge" src="https://img.shields.io/maven-metadata/v?metadataUrl=https%3A%2F%2Frepo.polyfrost.org%2Freleases%2Forg%2Fpolyfrost%2Fpolyfrost-gradle-toolkit%2Fmaven-metadata.xml">
@@ -63,7 +63,7 @@ plugins {
     // This marks the current project as the root of a multi-version project.
     // Any project using `org.polyfrost.multi-version` must have a parent with this root plugin applied.
     // Advanced users may use multiple (potentially independent) multi-version trees in different sub-projects.
-    // This is currently equivalent to applying `dev.deftu.preprocess-root`.
+    // This is currently equivalent to applying the preprocessor root plugin.
     id("org.polyfrost.multi-version.root")
 }
 
@@ -100,7 +100,7 @@ plugins {
     // If you're using Kotlin, it needs to be applied before the multi-version plugin
     kotlin("jvm")
     // Apply the multi-version plugin, this does all the configuration necessary for the preprocessor to
-    // work. In particular it also applies `dev.deftu.preprocess`.
+    // work. In particular it also applies the preprocessor plugin.
     // In addition it primarily also provides a `platform` extension which you can use in this build script
     // to get the version and mod loader of the current project.
     id("org.polyfrost.multi-version")
@@ -386,4 +386,3 @@ See [the file](src/main/kotlin/org/polyfrost/gradle/util/extensions.kt) for deta
 [MixinExtras]: https://github.com/LlamaLad7/MixinExtras
 [Gradle artifact transform]: https://docs.gradle.org/current/userguide/artifact_transforms.html
 [UniversalCraft]: https://github.com/Polyfrost/UniversalCraft
-[Elementa]: https://github.com/EssentialGG/Elementa

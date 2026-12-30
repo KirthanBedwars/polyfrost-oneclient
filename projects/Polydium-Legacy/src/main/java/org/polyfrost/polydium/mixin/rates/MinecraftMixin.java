@@ -11,7 +11,7 @@ import org.spongepowered.asm.mixin.Shadow;
 import org.spongepowered.asm.mixin.Unique;
 import org.spongepowered.asm.mixin.injection.At;
 
-// Ported from awruff's FPS mod with permission
+// Ported from a legacy FPS mod.
 @Mixin(Minecraft.class)
 public abstract class MinecraftMixin {
     @Shadow

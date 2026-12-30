@@ -1,14 +1,4 @@
-/*
- * Forge Mod Loader
- * Copyright (c) 2012-2013 cpw.
- * All rights reserved. This program and the accompanying materials
- * are made available under the terms of the GNU Lesser Public License v2.1
- * which accompanies this distribution, and is available at
- * http://www.gnu.org/licenses/old-licenses/gpl-2.0.html
- * 
- * Contributors:
- *     cpw - implementation
- */
+
 
 package net.minecraftforge.fml.common.event;
 
@@ -31,7 +21,6 @@ import java.lang.reflect.Constructor;
  * Recommended activities: interact with other mods to establish cross-mod behaviours.
  *
  * @see net.minecraftforge.fml.common.Mod.EventHandler for how to subscribe to this event
- * @author cpw
  */
 public class FMLPostInitializationEvent extends FMLStateEvent
 {

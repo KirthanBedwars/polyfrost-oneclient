@@ -20,7 +20,7 @@ interface PreparedTextCacheAccess {
     }
 }
 
-// Geometry-cache idea ported from Argentum (TextBatcher), with permission from rdh.
+// Geometry-cache idea ported from another rendering mod.
 class PreparedTextCache<V>(private val limit: Int) {
     class Key internal constructor(@JvmField internal val chars: IntArray, @JvmField internal val styles: Array<Any?>) {
         @JvmField internal var length = 0

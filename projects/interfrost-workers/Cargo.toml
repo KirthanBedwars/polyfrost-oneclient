@@ -3,7 +3,6 @@ resolver = "2"
 members = ["crates/*"]
 
 [workspace.package]
-authors = ["pauliesnug", "Polyfrost"]
 edition = "2024"
 homepage = "https://github.com/Polyfrost/interfrost-workers"
 repository = "https://github.com/Polyfrost/interfrost-workers"

@@ -25,7 +25,6 @@ public class ChunkMixin {
 
     /**
      * @reason Reduce method size to help the JVM inline
-     * @author JellySquid
      */
     @Overwrite
     public IBlockState getBlockState(int x, int y, int z) {

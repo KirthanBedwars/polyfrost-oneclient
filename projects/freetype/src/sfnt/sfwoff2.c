@@ -1,19 +1,4 @@
-/****************************************************************************
- *
- * sfwoff2.c
- *
- *   WOFF2 format management (base).
- *
- * Copyright (C) 2019-2026 by
- * Nikhil Ramakrishnan, David Turner, Robert Wilhelm, and Werner Lemberg.
- *
- * This file is part of the FreeType project, and may only be used,
- * modified, and distributed under the terms of the FreeType project
- * license, LICENSE.TXT.  By continuing to use, modify, or distribute
- * this file you indicate that you have read the license and
- * understand and accept it fully.
- *
- */
+
 
 #include "sfwoff2.h"
 #include "woff2tags.h"

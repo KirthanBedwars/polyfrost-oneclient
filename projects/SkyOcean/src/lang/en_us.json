@@ -18,7 +18,7 @@
           "desc": [
             "The mod may change the appearance of an item (or other visual components), by for example manipulating it's tooltip.",
             "",
-            "If such a modification is present there will be a <color #355AA0>\uD83C\uDF0A</color> prefix (or whatever modify indicator is selected), this is done to help identify the origin of any changes and therefore we advise against disabling it."
+            "If such a modification is present there will be a <color #355AA0>🌊</color> prefix (or whatever modify indicator is selected), this is done to help identify the origin of any changes and therefore we advise against disabling it."
           ]
         },
         "text_shadow": {
@@ -36,7 +36,7 @@
         "modify_indicator": {
           "@value": "SkyOcean Modify Indicator",
           "desc": [
-            "Items modified or added by SkyOcean will have a small indicator (normally <color #355AA0>\uD83C\uDF0A</color>) in their name.",
+            "Items modified or added by SkyOcean will have a small indicator (normally <color #355AA0>🌊</color>) in their name.",
             "This indicator can be customized here."
           ],
           "prefix": "Prefix in name",
@@ -284,7 +284,6 @@
         "accessories_helper": {
           "@value": "Accessories Helper",
           "desc": "Enables showing an icon as a stack size that represents the status of you owning that accessory or if it can been upgraded.",
-
           "disabled_icons": {
             "@value": "Disabled Accessories Icons",
             "desc": "Choose what icons will not be shown."
@@ -319,8 +318,6 @@
             ],
             "text": "Open"
           }
-
-
         },
         "inventory_buttons": {
           "@value": "Inventory Buttons",
@@ -652,10 +649,6 @@
                 }
               }
             }
-          },
-          "credits": {
-            "@value": "Credits",
-            "desc": "Background Music is sourced from <hover 'Click to visit their site'><url 'https://noteblock.world'><color #6294FD>noteblock.world:</color></url></hover> <hover 'Click to visit the Page for the Song'><url 'https://noteblock.world/song/bGGNXKGUKP'><color #4AE84A>Invincibility Theme - Super Mario Bros. by Sandriix701</color></url></hover>"
           }
         }
       },
@@ -1711,7 +1704,7 @@
           "desc": [
             "Compacts the installed upgrade parts into one line each.",
             "",
-            "Example: <green><hover show_text '<color #355AA0>\uD83C\uDF0A</color><aqua> Heated Divans Drill</aqua>",
+            "Example: <green><hover show_text '<color #355AA0>🌊</color><aqua> Heated Divans Drill</aqua>",
             "<dark_gray>Breaking Power 10</dark_gray>",
             "",
             "<gray>Damage: <red>+75</red></gray>",
@@ -1789,7 +1782,7 @@
           "desc": [
             "Adds the dungeon quality to the lore.",
             "",
-            "Example: <green><hover '<color #355AA0>\uD83C\uDF0A</color> <gold>Smart Skeleton Master Leggings</gold>",
+            "Example: <green><hover '<color #355AA0>🌊</color> <gold>Smart Skeleton Master Leggings</gold>",
             "<gray>Item Quality: <red>50<gray>/</gray>50</red></gray>",
             "<gray>Tier: <light_purple>8<gray>/</gray>10</light_purple></gray>",
             "<gray>Gear Score: <light_purple>555</light_purple> <dark_gray>(2543)</dark_gray></gray>",
@@ -1835,7 +1828,7 @@
           "desc": [
             "Compacts the bars in the SkyBlock levels menu into one line, making them fit on smaller screens.",
             "",
-            "Example: <green><hover '<color #355AA0>\uD83C\uDF0A</color> <dark_aqua>Dungeon Tasks</dark_aqua>",
+            "Example: <green><hover '<color #355AA0>🌊</color> <dark_aqua>Dungeon Tasks</dark_aqua>",
             "<dark_gray>3 Tasks</dark_gray>",
             "",
             "<gray>All Dungeon related XP Tasks</gray>",
@@ -1987,14 +1980,6 @@
             "@value": "Animation Time",
             "desc": "Changes the time the animation takes. (in seconds)"
           }
-        },
-        "credits": {
-          "@value": "Credits",
-          "desc": [
-            "Dungeon Chest Gambling is recreation from the 1.8 mod <hover 'Click to visit their GitHub'><url 'https://github.com/Ev-Hoang/Bedrock-Chest-Case-Opening'><blue>Bedrock Chest Case Opening</blue></url></hover>.",
-            "",
-            "Slot Machine textures are created by <hover 'Click to visit her BlueSky'><url 'https://bsky.app/profile/vrachel.bsky.social'><color:#4FB1FF>rachel</color></url></hover>."
-          ]
         }
       },
       "hotkeys": {
@@ -2015,7 +2000,6 @@
       },
       "environmental": {
         "@value": "Environmental",
-
         "hideLightning": {
           "@value": "Hide Lightning",
           "desc": "Hides lightning bolts and sky flash effect."

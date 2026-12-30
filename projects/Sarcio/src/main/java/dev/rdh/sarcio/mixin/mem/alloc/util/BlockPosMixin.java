@@ -15,7 +15,6 @@ abstract class BlockPosMixin extends Vec3i {
 	}
 
 	/**
-	 * @author rdh
 	 * @reason save a few allocations
 	 */
 	@Overwrite
@@ -24,7 +23,6 @@ abstract class BlockPosMixin extends Vec3i {
 	}
 
 	/**
-	 * @author rdh
 	 * @reason save a few allocations
 	 */
 	@Overwrite
@@ -33,7 +31,6 @@ abstract class BlockPosMixin extends Vec3i {
 	}
 
 	/**
-	 * @author rdh
 	 * @reason save a few allocations
 	 */
 	@Overwrite
@@ -42,7 +39,6 @@ abstract class BlockPosMixin extends Vec3i {
 	}
 
 	/**
-	 * @author rdh
 	 * @reason save a few allocations
 	 */
 	@Overwrite
@@ -51,7 +47,6 @@ abstract class BlockPosMixin extends Vec3i {
 	}
 
 	/**
-	 * @author rdh
 	 * @reason save a few allocations
 	 */
 	@Overwrite
@@ -60,7 +55,6 @@ abstract class BlockPosMixin extends Vec3i {
 	}
 
 	/**
-	 * @author rdh
 	 * @reason save a few allocations
 	 */
 	@Overwrite
@@ -69,7 +63,6 @@ abstract class BlockPosMixin extends Vec3i {
 	}
 
 	/**
-	 * @author rdh
 	 * @reason save a few allocations
 	 */
 	@Overwrite

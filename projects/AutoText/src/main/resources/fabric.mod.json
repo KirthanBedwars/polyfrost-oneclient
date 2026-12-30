@@ -4,9 +4,6 @@
   "version": "${mod_version}",
   "name": "${mod_name}",
   "description": "Send a saved chat message or command with one key press.",
-  "authors": [
-    "Polyfrost", "anolithme"
-  ],
   "contact": {
     "sources": "https://github.com/Polyfrost/AutoText",
     "issues": "https://github.com/Polyfrost/AutoText/issues"

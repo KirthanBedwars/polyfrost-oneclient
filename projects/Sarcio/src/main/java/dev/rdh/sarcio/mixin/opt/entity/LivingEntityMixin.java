@@ -16,7 +16,6 @@ abstract class LivingEntityMixin extends Entity {
 	}
 
 	/**
-	 * @author rdh
 	 * @reason faster collisions
 	 */
 	@Overwrite

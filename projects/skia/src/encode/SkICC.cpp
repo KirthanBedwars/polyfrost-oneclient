@@ -1,5 +1,4 @@
 /*
- * Copyright 2016 Google Inc.
  *
  * Use of this source code is governed by a BSD-style license that can be
  * found in the LICENSE file.
@@ -615,7 +614,6 @@ sk_sp<SkData> SkWriteICCProfile(const skcms_ICCProfile* profile, const char* des
         tags.emplace_back(kTAG_B2A0, std::move(b2a_data));
     }
 
-    // Compute copyright tag
     tags.emplace_back(kTAG_cprt, write_text_tag("Google Inc. 2016"));
 
     // Ensure that the desc isn't empty https://crbug.com/329032158

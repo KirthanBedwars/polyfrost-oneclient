@@ -101,31 +101,3 @@ Once your PR is merged, your changes will be included in the next release.
 Build errors can occur when the Xcode command line tools are not installed or not in your `PATH`.
 
 Run `xcode-select --install` in the terminal to install them. If they are already installed, ensure that macOS is updated to the latest version available.
-
-### Credits
-
-This CONTRIBUTING.md file was inspired by the [`github/docs` CONTRIBUTING.md] file, and we extend our gratitude to the original authors.
-
-[cargo-packager]: https://github.com/crabnebula-dev/cargo-packager
-[Skia]: https://skia.org/
-[Freya setup guide]: https://book.freyaui.dev/setup.html
-[`cargo`]: https://doc.rust-lang.org/cargo/getting-started/installation.html
-[rustup]: https://rustup.rs/
-[Labels]: https://github.com/Polyfrost/OneLauncher/labels
-[The Rust Book]: https://doc.rust-lang.org/book/
-[The `cargo` CLI]: https://doc.rust-lang.org/cargo/
-[Collaborating with pull requests]: https://docs.github.com/en/github/collaborating-with-pull-requests
-[GitHub flow]: https://docs.github.com/en/get-started/quickstart/github-flow
-[Setting up Git]: https://docs.github.com/en/get-started/quickstart/set-up-git
-[Finding ways to contribute to open-source on GitHub]: https://docs.github.com/en/get-started/exploring-projects-on-github/finding-ways-to-contribute-to-open-source-on-github
-[Code of Conduct]: ./CODE_OF_CONDUCT.md
-[README]: ./README.md
-[search if a related issue has already been reported]: https://docs.github.com/en/github/searching-for-information-on-github/searching-on-github/searching-issues-and-pull-requests#search-by-the-title-body-or-comments
-[issue form]: https://github.com/Polyfrost/OneLauncher/issues/new/choose
-[existing issues]: https://github.com/Polyfrost/OneLauncher/issues
-[`github/docs` CONTRIBUTING.md]: https://github.com/github/docs/blob/main/CONTRIBUTING.md
-[link your PR to the issue]: https://docs.github.com/en/issues/tracking-your-work-with-issues/linking-a-pull-request-to-an-issue
-[allow maintainer edits]: https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/allowing-changes-to-a-pull-request-branch-created-from-a-fork
-[suggested changes]: https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/incorporating-feedback-in-your-pull-request
-[mark each conversation as resolved]: https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/commenting-on-a-pull-request#resolving-conversations
-[git tutorial]: https://lab.github.com/githubtraining/managing-merge-conflicts

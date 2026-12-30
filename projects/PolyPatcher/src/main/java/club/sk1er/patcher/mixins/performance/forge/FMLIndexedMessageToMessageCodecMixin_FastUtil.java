@@ -39,7 +39,6 @@ public abstract class FMLIndexedMessageToMessageCodecMixin_FastUtil<A> extends M
     private final Object2ByteMap<Class<? extends A>> patcher$types = new Object2ByteOpenHashMap<>();
 
     /**
-     * @author Microcontrollers
      * @reason Use FastUtil
      */
     @Overwrite
@@ -50,7 +49,6 @@ public abstract class FMLIndexedMessageToMessageCodecMixin_FastUtil<A> extends M
     }
 
     /**
-     * @author Microcontrollers
      * @reason Use FastUtil
      */
     @Overwrite
@@ -72,7 +70,6 @@ public abstract class FMLIndexedMessageToMessageCodecMixin_FastUtil<A> extends M
     }
 
     /**
-     * @author Microcontrollers
      * @reason Use FastUtil
      */
     @Overwrite

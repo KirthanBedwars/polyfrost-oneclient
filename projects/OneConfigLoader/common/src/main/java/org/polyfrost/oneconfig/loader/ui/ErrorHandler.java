@@ -16,7 +16,6 @@ import java.net.URL;
 import java.nio.file.Path;
 
 /**
- * @author xtrm
  */
 //@Log4j2
 public class ErrorHandler {

@@ -8,7 +8,7 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
-// Ported from awruff's FPS mod with permission
+// Ported from a legacy FPS mod.
 @Pseudo
 @Mixin(targets = "dev.rdh.argentum.impl.render.gui.hud.item.GuiItemIcons", remap = false)
 public abstract class GuiItemIconsMixin {

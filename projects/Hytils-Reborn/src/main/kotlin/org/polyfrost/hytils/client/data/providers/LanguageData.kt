@@ -215,7 +215,7 @@ object LanguageData : DataProvider {
         prefix = "(?:⁎ )?(?<title>", suffix = ") (?<time>\\d{1,3}) (?<unit>(seconds?!))(?: .\\d+.|)"
     )
 
-    // game end regexes from AutoGG by Sk1er LLC
+    // game end regexes
     val GAME_END by regex(
         " +1st Killer - ?\\[?\\w*\\+*]? \\w+ - \\d+(?: Kills?)?",
         " *1st (?:Place ?)?[-:]? ?\\[?\\w*\\+*]? \\w+(?: : \\d+| - \\d+(?: Points?)?| - \\d+(?: x .)?| \\(\\w+ .{1,6}\\) - \\d+ Kills?|: \\d+:\\d+| - \\d+ (?:Zombie )?(?:Kills?|Blocks? Destroyed)| - \\[LINK])?",
@@ -279,10 +279,10 @@ object LanguageData : DataProvider {
 
     val GG_MESSAGES by regex(
         "❤", "gg", "GG", "gf", "Good Game", "Good Fight", "Good Round! :D", "Have a good day!", "<3",
-        "AutoGG By Sk1er!", "AutoGG By Hytils Reborn!", "Good Round", ":D", "Well Played!", "wp",
+        "AutoGG By Hytils Reborn!", "Good Round", ":D", "Well Played!", "wp",
         prefix = "(?:.* )?(?:\\[.+] )?\\w{1,16}(?: .+)?: (?:", suffix = ")"
     )
-    val GL_MESSAGES by regex("(?i)(?!.+: )(gl|glhf|good luck|have a good game|autogl by sk1er)")
+    val GL_MESSAGES by regex("(?i)(?!.+: )(gl|glhf|good luck|have a good game)")
 
     val GAME_BOSSBAR_ADVERTISEMENT by regex("§e§lPlaying §f§l.+ §e§lon §\\S§lMC\\.HYPIXEL\\.NET")
     //endregion

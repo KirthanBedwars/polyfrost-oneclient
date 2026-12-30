@@ -25,7 +25,6 @@ import org.polyfrost.oneconfig.loader.utils.XDG;
  * This class is loaded via the platform-dependant entrypoint (e.g. the LaunchWrapper tweaker),
  * and is responsible for lookup and loading of the stage1 loader.
  *
- * @author xtrm
  * @since 1.1.0
  */
 public class Stage0Loader extends LoaderBase {

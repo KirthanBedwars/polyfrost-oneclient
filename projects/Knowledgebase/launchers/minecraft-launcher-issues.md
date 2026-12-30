@@ -67,4 +67,4 @@ A list of fixes that don't have easy or known fixes. See the section below for h
 
 ## If all else fails, use Prism Launcher
 
-The official launcher is messy and some issues cannot be fixed. We suggest switching to [Prism Launcher](https://prismlauncher.org/), an open-sourced launcher alternative. Microcontrollers has an [advanced guide](https://microcontrollersdev.github.io/Alternatives/launcher/home/) to setting up Prism which may be a bit complicated for regular users.
+The official launcher is messy and some issues cannot be fixed. We suggest switching to [Prism Launcher](https://prismlauncher.org/), an open-sourced launcher alternative. Community guides for setting up Prism are available, though they may be a bit complicated for regular users.

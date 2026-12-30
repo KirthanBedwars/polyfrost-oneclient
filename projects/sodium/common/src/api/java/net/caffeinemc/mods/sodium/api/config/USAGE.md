@@ -85,19 +85,19 @@ Make sure you have our Maven repository declared:
 
 ```groovy
 maven {
-    name "CaffeineMC"
-    url "https://maven.caffeinemc.net/releases" // or /snapshots
+    name "Sodium"
+    url "https://maven.example.invalid/releases" // or /snapshots
 }
 ```
 Kotlin:
 ```kotlin
 maven {
-    name = "CaffeineMC"
-    url = uri("https://maven.caffeinemc.net/releases") // or /snapshots
+    name = "Sodium"
+    url = uri("https://maven.example.invalid/releases") // or /snapshots
 }
 ```
 
-The Maven Repository has a web frontend that you can use to view the list of available versions: https://maven.caffeinemc.net
+The Maven Repository has a web frontend that you can use to view the list of available versions: https://maven.example.invalid/releases
 
 ### Creating an Entrypoint
 

@@ -6,7 +6,6 @@ import org.polyfrost.polyio.util.OperatingSystem;
 import org.jetbrains.annotations.NotNull;
 
 /**
- * @author xtrm
  * @since 0.0.1
  */
 public final class PlatformMetadata {

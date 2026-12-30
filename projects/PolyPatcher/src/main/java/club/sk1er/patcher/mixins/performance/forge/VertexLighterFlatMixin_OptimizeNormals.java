@@ -31,7 +31,6 @@ public abstract class VertexLighterFlatMixin_OptimizeNormals extends QuadGatheri
     protected int lightmapIndex;
 
     /**
-     * @author MicrocontrollersDev
      * @reason Optimize normals
      */
     @Overwrite

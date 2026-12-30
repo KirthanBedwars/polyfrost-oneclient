@@ -48,7 +48,7 @@ const midnight: ThemeFile = {
     format: 1,
     id: "midnight",
     name: "Midnight",
-    author: "Deftu",
+    author: "",
     style: "polyfrost",
     mode: "dark",
     seeds: { background: "#0E1116", surface: "#171B22", text: "#E6E9EF", accent: "#4C8DFF" },

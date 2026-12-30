@@ -37,4 +37,4 @@ At the time of writing, OneConfig is not 100% compatible with Pojav Launcher. Ho
 
 Most other launchers should work normally as long as they are using the correct Forge/Fabric loaders and that they don't inject unnecessary/breaking changes into the game. That being said, we usually only provide support for Prism, Modrinth, and default launcher, and even with the default launcher we still recommend switching to Prism or Modrinth.
 
-If you need help switching, you can follow Microcontrollers' guide on [switching to Prism or Modrinth](https://microcontrollersdev.github.io/Alternatives/launcher/home/)
+If you need help switching, there are community guides available for switching to Prism or Modrinth.

@@ -65,7 +65,3 @@ Once your PR is merged, your changes will be included in the next release of the
 ### Common Errors
 
 to be added
-
-### Credits
-
-This CONTRIBUTING.md file was inspired by the [github/docs CONTRIBUTING.md](https://github.com/github/docs/blob/main/CONTRIBUTING.md) file, and we extend our gratitude to the original authors.

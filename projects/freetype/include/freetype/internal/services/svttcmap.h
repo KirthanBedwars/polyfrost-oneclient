@@ -1,20 +1,4 @@
-/****************************************************************************
- *
- * svttcmap.h
- *
- *   The FreeType TrueType/sfnt cmap extra information service.
- *
- * Copyright (C) 2003-2026 by
- * Masatake YAMATO, Redhat K.K.,
- * David Turner, Robert Wilhelm, and Werner Lemberg.
- *
- * This file is part of the FreeType project, and may only be used,
- * modified, and distributed under the terms of the FreeType project
- * license, LICENSE.TXT.  By continuing to use, modify, or distribute
- * this file you indicate that you have read the license and
- * understand and accept it fully.
- *
- */
+
 
 /* Development of this service is support of
    Information-technology Promotion Agency, Japan. */

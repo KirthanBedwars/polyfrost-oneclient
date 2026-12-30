@@ -9,7 +9,7 @@ type = "advanced"
 [overrides]
 name = "Smooth Scrolling Refurbished"
 description = "Changes most scrollbars in the game to scroll smoothly."
-authors = ["JustAlittleWolf"]
+authors = []
 icon = "https://raw.githubusercontent.com/awruff/SmoothScrollingRefurbished/main/src/main/resources/assets/smoothscrollingrefurbished/icon.png"
 
 [download]

@@ -4,10 +4,8 @@
  *
  *   Adobe's code for error handling (specification).
  *
- * Copyright 2006-2013 Adobe Systems Incorporated.
  *
  * This software, and all works of authorship, whether in source or
- * object code form as indicated by the copyright notice(s) included
  * herein (collectively, the "Work") is made available, and may only be
  * used, modified, and distributed under the FreeType Project License,
  * LICENSE.TXT.  Additionally, subject to the terms and conditions of the

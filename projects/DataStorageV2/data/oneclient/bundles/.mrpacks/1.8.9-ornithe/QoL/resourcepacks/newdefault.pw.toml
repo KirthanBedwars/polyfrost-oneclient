@@ -9,7 +9,7 @@ type = "normal"
 [overrides]
 name = "NewDefault"
 description = "The eventual look of Minecraft."
-authors = ["awruff"]
+authors = []
 icon = "https://raw.githubusercontent.com/awruff/NewDefault/main/pack.png"
 
 [download]

@@ -25,7 +25,6 @@ abstract class WorldCollisionMixin {
 	@Shadow public abstract BlockState getBlockState(BlockPos pos);
 
 	/**
-	 * @author rdh
 	 * @reason faster collision detection
 	 */
 	@Overwrite

@@ -4,9 +4,6 @@
   "version": "${mod_version}",
   "name": "${mod_name}",
   "description": "${mod_description}",
-  "authors": [
-    "Polyfrost"
-  ],
   "icon": "assets/glintcolorizer/glintcolorizer_dark.svg",
   "contact": {
     "issues": "https://github.com/Polyfrost/${mod_name}/issues",

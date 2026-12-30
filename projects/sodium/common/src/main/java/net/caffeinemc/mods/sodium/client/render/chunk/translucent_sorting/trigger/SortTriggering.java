@@ -20,7 +20,6 @@ import java.util.function.BiConsumer;
  * TODO:
  * - investigate why there's a similar number of STA and DYN sections. This might be normal, the counters might be broken or the heuristic is actually wrong.
  *
- * @author douira (the translucent_sorting package)
  */
 public class SortTriggering {
     /**

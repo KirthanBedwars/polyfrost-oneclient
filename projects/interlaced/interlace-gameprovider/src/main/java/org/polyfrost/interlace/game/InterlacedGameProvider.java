@@ -31,7 +31,6 @@ import java.util.function.Function;
  * A wrapper around Fabric's regular {@link MinecraftGameProvider} that allows
  * hooking into the game provider's lifecycle.
  *
- * @author xtrm
  * @since 0.1.0
  */
 public class InterlacedGameProvider extends MinecraftGameProvider {

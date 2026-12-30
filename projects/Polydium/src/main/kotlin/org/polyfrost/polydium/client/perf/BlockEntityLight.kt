@@ -9,7 +9,7 @@ import net.minecraft.world.level.block.state.BlockState
 
 import java.util.Arrays
 
-// Ported from Argentum with permission from rdh
+// Ported from another rendering mod.
 object BlockEntityLight {
     interface Access {
         fun `polydium$cachedLight`(generation: Int, state: BlockState): Int

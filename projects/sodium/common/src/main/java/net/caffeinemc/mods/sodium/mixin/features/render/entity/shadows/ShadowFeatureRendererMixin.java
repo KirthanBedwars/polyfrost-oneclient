@@ -29,7 +29,6 @@ public class ShadowFeatureRendererMixin {
     private static final int SHADOW_COLOR = ColorABGR.pack(1.0f, 1.0f, 1.0f);
 
     /**
-     * @author JellySquid
      * @reason Reduce vertex assembly overhead for shadow rendering
      */
     @Inject(method = "prepare", at = @At("HEAD"), cancellable = true)

@@ -26,13 +26,6 @@
 		"type": "git",
 		"url": "git+https://github.com/bs-community/skinview3d.git"
 	},
-	"author": "Haowei Wen <yushijinhun@gmail.com> (https://github.com/yushijinhun)",
-	"contributors": [
-		"Sean Boult <sean@boult.me> (https://github.com/Hacksore)",
-		"Pig Fang <g-plane@hotmail.com> (https://github.com/g-plane)",
-		"printempw <h@prinzeugen.net> (https://github.com/printempw)",
-		"Kent Rasmussen <hyprkookeez@gmail.com> (https://github.com/earthiverse)"
-	],
 	"license": "MIT",
 	"bugs": {
 		"url": "https://github.com/bs-community/skinview3d/issues"

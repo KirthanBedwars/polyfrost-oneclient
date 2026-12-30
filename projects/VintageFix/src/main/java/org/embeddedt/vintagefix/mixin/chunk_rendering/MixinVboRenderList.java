@@ -22,7 +22,6 @@ public abstract class MixinVboRenderList extends ChunkRenderContainer {
     abstract void setupArrayPointers();
 
     /**
-     * @author embeddedt
      * @reason improve efficiency
      */
     @Overwrite

@@ -72,6 +72,3 @@ Note: it is an explicit goal to **not** tie Shaping or its results to Canvas2D. 
 
 We are also proposing a lower level interface, one that just addresses exposing [unicode properties](/docs/dev/design/uni_characterize).
 
-
-## Contributors:
- [mikerreed](https://github.com/mikerreed),

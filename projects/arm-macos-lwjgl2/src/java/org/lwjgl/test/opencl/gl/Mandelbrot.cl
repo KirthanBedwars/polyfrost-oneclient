@@ -22,7 +22,6 @@
 /**
  * For a description of this algorithm please refer to
  * http://en.wikipedia.org/wiki/Mandelbrot_set
- * @author Michael Bien
  */
 kernel void mandelbrot(
         const int width,                const int height,

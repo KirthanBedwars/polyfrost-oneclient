@@ -51,7 +51,6 @@ public class FaceDataMixin {
     }
 
     /**
-     * @author embeddedt
      * @reason use our backing store
      */
     @Overwrite
@@ -61,7 +60,6 @@ public class FaceDataMixin {
     }
 
     /**
-     * @author embeddedt
      * @reason use our backing store
      */
     @Overwrite

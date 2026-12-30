@@ -16,7 +16,6 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 @ClientOnlyMixin
 public class MixinRenderChunk {
     /**
-     * @author embeddedt
      * @reason replace complex iterator with simpler one
      */
     @Redirect(method = "rebuildChunk", at = @At(value = "INVOKE", target = "Lnet/minecraft/util/math/BlockPos;getAllInBoxMutable(Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/util/math/BlockPos;)Ljava/lang/Iterable;"))
@@ -25,7 +24,6 @@ public class MixinRenderChunk {
     }
 
     /**
-     * @author embeddedt
      * @reason reduce number of calls to thread local
      */
     @Redirect(method = "rebuildChunk", at = @At(value = "INVOKE", target = "Lnet/minecraftforge/client/ForgeHooksClient;setRenderLayer(Lnet/minecraft/util/BlockRenderLayer;)V", ordinal = 1))
@@ -34,7 +32,6 @@ public class MixinRenderChunk {
     }
 
     /**
-     * @author embeddedt
      * @reason reset layer
      */
     @Inject(method = "rebuildChunk", at = @At(value = "INVOKE", target = "Lnet/minecraft/client/renderer/chunk/CompiledChunk;setVisibility(Lnet/minecraft/client/renderer/chunk/SetVisibility;)V"))

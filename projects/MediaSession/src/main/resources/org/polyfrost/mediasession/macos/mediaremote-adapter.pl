@@ -1,6 +1,4 @@
 #!/usr/bin/perl
-# Copyright (c) 2025 Jonas van den Berg
-# This file is licensed under the BSD 3-Clause License.
 
 # For usage information read below or run the script without arguments.
 

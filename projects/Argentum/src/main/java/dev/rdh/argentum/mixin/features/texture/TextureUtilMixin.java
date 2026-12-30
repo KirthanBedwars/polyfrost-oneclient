@@ -20,7 +20,6 @@ public class TextureUtilMixin {
 
     /**
      * @reason better texture blending
-     * @author rdh, embeddedt
      */
     @Overwrite
     private static int blendPixels(int one, int two, int three, int four, boolean checkAlpha) {

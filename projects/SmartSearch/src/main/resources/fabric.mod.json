@@ -11,10 +11,6 @@
     "fabricloader": ">=${loader_version}",
     "oneconfigv1": ">=${oneconfig_version}"
   },
-  "authors": [
-    "Polyfrost",
-    "DeDiamondPro"
-  ],
   "entrypoints": {
     "client": [
       "org.polyfrost.smartsearch.entry.FabricEntryPoint"

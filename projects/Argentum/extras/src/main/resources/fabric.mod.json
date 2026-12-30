@@ -9,12 +9,17 @@
   "contact": {
     "sources": "https://github.com/QuicksilverMC/argentum/tree/main/extras"
   },
-  "authors": ["rdh"],
   "entrypoints": {
-    "client": ["dev.rdh.argentum.extras.ArgentumExtras"],
-    "preLaunch": ["dev.rdh.argentum.extras.ArgentumExtras"]
+    "client": [
+      "dev.rdh.argentum.extras.ArgentumExtras"
+    ],
+    "preLaunch": [
+      "dev.rdh.argentum.extras.ArgentumExtras"
+    ]
   },
-  "mixins": ["mixins.argentum-extras.json"],
+  "mixins": [
+    "mixins.argentum-extras.json"
+  ],
   "depends": {
     "argentum": "*"
   }

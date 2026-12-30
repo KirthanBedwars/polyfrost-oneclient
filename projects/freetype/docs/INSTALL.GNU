@@ -166,16 +166,4 @@ instructions in the file `INSTALL.UNIX' instead.
     everything else,  you are on  your own,  and you might  follow the
     instructions in `INSTALL.ANY' to create your own Makefiles.
 
-----------------------------------------------------------------------
-
-Copyright (C) 2003-2026 by
-David Turner, Robert Wilhelm, and Werner Lemberg.
-
-This  file is  part of  the FreeType  project, and  may only  be used,
-modified,  and distributed  under the  terms of  the  FreeType project
-license,  LICENSE.TXT.  By  continuing to  use, modify,  or distribute
-this file you  indicate that you have read  the license and understand
-and accept it fully.
-
-
 --- end of INSTALL.GNU ---

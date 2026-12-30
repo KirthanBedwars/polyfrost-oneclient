@@ -10,7 +10,6 @@ import org.spongepowered.asm.mixin.Overwrite;
 @Mixin(CustomResourcePack.class)
 abstract class CustomResourcePackMixin {
 	/**
-	 * @author embeddedt
 	 * @reason reduce method size & possibly allocation rate
 	 */
 	@Overwrite

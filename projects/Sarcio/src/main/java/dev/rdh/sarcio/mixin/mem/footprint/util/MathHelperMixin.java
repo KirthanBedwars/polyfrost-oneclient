@@ -24,7 +24,6 @@ abstract class MathHelperMixin {
 	}
 
 	/**
-	 * @author rdh
 	 * @reason use the compact table
 	 */
 	@Overwrite
@@ -33,7 +32,6 @@ abstract class MathHelperMixin {
 	}
 
 	/**
-	 * @author rdh
 	 * @reason use the compact table
 	 */
 	@Overwrite

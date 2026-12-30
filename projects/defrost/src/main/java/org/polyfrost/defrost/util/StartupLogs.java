@@ -12,7 +12,6 @@ import java.util.function.Supplier;
 import java.util.stream.Collectors;
 
 /**
- * @author xtrm
  * @since 0.0.1
  */
 @UtilityClass

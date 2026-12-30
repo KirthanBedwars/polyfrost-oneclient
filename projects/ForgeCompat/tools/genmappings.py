@@ -1,4 +1,4 @@
-"""Joins MCP joined.srg (notch -> srg) with Calamus gen2 (notch -> intermediary).
+"""Joins MCP joined.srg (notch -> srg) with intermediary mappings.
 
 usage: python3 genmappings.py <joined.srg> <calamus mappings.tiny> <out.gz>
 

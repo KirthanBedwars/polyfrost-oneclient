@@ -17,7 +17,6 @@ import org.jetbrains.annotations.NotNull;
 import org.polyfrost.oneconfig.loader.utils.RequestHelper;
 
 /**
- * @author xtrm
  * @since 1.1.0
  */
 @Getter

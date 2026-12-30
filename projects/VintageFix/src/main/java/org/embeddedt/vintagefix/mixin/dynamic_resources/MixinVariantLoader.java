@@ -69,7 +69,6 @@ public class MixinVariantLoader {
     }
 
     /**
-     * @author embeddedt, Runemoro
      * @reason use our model system
      */
     @Overwrite(remap = false)

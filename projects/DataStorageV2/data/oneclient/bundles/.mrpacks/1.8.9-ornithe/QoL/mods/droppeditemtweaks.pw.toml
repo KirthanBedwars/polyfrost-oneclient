@@ -9,7 +9,7 @@ type = "advanced"
 [overrides]
 icon = "https://cdn.modrinth.com/data/8sg2XRWF/d10f121360c2c77387b8a1f1f50db86d23ddeba6_96.webp"
 name = "Dropped Item Tweaks"
-authors = ["Microcontrollers"]
+authors = []
 description = "Small changes to the way dropped items render (includes UHC Overlay)"
 
 [download]

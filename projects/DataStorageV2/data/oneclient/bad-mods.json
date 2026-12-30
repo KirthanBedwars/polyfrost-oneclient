@@ -6,7 +6,6 @@
                 "curseforge": "60089"
             },
             "name": "Mouse Tweaks",
-            "author": "YaLTeR",
             "explanation": "/oneclient/bad_mods_mds/mouse-tweaks.md"
         },
         {
@@ -15,7 +14,6 @@
                 "curseforge": "630104"
             },
             "name": "More Culling",
-            "author": "FX",
             "explanation": "/oneclient/bad_mods_mds/moreculling.md"
         },
         {
@@ -24,7 +22,6 @@
                 "curseforge": "1570586"
             },
             "name": "Combat Hitboxes",
-            "author": "sootysplash",
             "explanation": "/oneclient/bad_mods_mds/combat-hitboxes.md",
             "alternatives": [
                 {
@@ -40,7 +37,6 @@
                 "curseforge": "904356"
             },
             "name": "Fast IP Ping",
-            "author": "fallen-breath",
             "explanation": "/oneclient/bad_mods_mds/fast-ip-ping.md",
             "alternatives": [
                 {
@@ -56,7 +52,6 @@
                 "curseforge": "407206"
             },
             "name": "Chat Heads",
-            "author": "dzwdz",
             "explanation": "/oneclient/bad_mods_mds/chat-heads.md",
             "alternatives": [
                 {
@@ -72,7 +67,6 @@
                 "curseforge": "357540"
             },
             "name": "Inventory HUD+",
-            "author": "dmitrylovin",
             "explanation": "/oneclient/bad_mods_mds/inventory-hud.md",
             "alternatives": [
                 {
@@ -88,7 +82,6 @@
                 "curseforge": "1434533"
             },
             "name": "Better Block Entities",
-            "author": "cseden",
             "explanation": "/oneclient/bad_mods_mds/better-block-entities.md",
             "alternatives": [
                 {
@@ -104,7 +97,6 @@
                 "curseforge": "518319"
             },
             "name": "More Chat History",
-            "author": "JackFred",
             "explanation": "/oneclient/bad_mods_mds/morechathistory.md",
             "alternatives": [
                 {
@@ -120,7 +112,6 @@
                 "curseforge": "440228"
             },
             "name": "FPS - Display",
-            "author": "Grayray75",
             "explanation": "/oneclient/bad_mods_mds/fpsdisplay.md",
             "alternatives": [
                 {
@@ -136,7 +127,6 @@
                 "curseforge": "892086"
             },
             "name": "Chat Animation [Smooth Chat]",
-            "author": "Ezzenix",
             "explanation": "/oneclient/bad_mods_mds/chatanimation.md",
             "alternatives": [
                 {
@@ -152,7 +142,6 @@
                 "curseforge": "406343"
             },
             "name": "Better Ping Display [Fabric]",
-            "author": "vladmarica",
             "explanation": "/oneclient/bad_mods_mds/better-ping-display.md",
             "alternatives": [
                 {
@@ -167,7 +156,6 @@
                 "modrinth": "lpiIRiAZ"
             },
             "name": "legacy-lwjgl3",
-            "author": "moehreag",
             "explanation": "/oneclient/bad_mods_mds/legacy-lwjgl3.md"
         },
         {
@@ -175,7 +163,6 @@
                 "modrinth": "FCvC00y3"
             },
             "name": "Legacy OptiFabric",
-            "author": "tildejustin",
             "explanation": "/oneclient/bad_mods_mds/optifabric.md"
         },
         {
@@ -183,7 +170,6 @@
                 "curseforge": "400308"
             },
             "name": "OptiLegacy",
-            "author": "hydo_s",
             "explanation": "/oneclient/bad_mods_mds/optifabric.md"
         },
         {
@@ -191,7 +177,6 @@
                 "modrinth": "cHtd43CF"
             },
             "name": "Raw Mouse Input",
-            "author": "awruff",
             "explanation": "/oneclient/bad_mods_mds/raw-input.md"
         },
         {
@@ -199,7 +184,6 @@
                 "curseforge": "388707"
             },
             "name": "Raw Input",
-            "author": "zkqri0",
             "explanation": "/oneclient/bad_mods_mds/raw-input.md"
         },
         {
@@ -207,7 +191,6 @@
                 "modrinth": "jtbWrw3s"
             },
             "name": "Raw Input Buffer",
-            "author": "Walksy",
             "explanation": "/oneclient/bad_mods_mds/raw-input-buffer.md"
         },
         {
@@ -216,7 +199,6 @@
                 "curseforge": "833233"
             },
             "name": "Remove Reloading Screen (RRLS)",
-            "author": "dima_dencep",
             "explanation": "/oneclient/bad_mods_mds/rrls.md",
             "alternatives": [
                 {
@@ -238,7 +220,6 @@
                 "curseforge": "635429"
             },
             "name": "VulkanMod",
-            "author": "xCollateral",
             "explanation": "/oneclient/bad_mods_mds/vulkanmod.md",
             "alternatives": [
                 {
@@ -252,13 +233,11 @@
         {
             "hash": "f55301d84e25a06c33b08af7d4e954a1f8dbf28e",
             "name": "AppleSkin Lunge Fix",
-            "author": "SirCool145",
             "explanation": "/oneclient/bad_mods_mds/apple-skin-lunge-fix.md"
         },
         {
             "hash": "4535f7b2d81efd1683961468d47236595b066043",
             "name": "Vitrail Shaders",
-            "author": "avpbynf",
             "explanation": "/oneclient/bad_mods_mds/vitrail-shaders.md",
             "alternatives": [
                 {
@@ -271,7 +250,6 @@
         {
             "hash": "27e2db40e478cfd1bcf7f29478ba5105386c0e74",
             "name": "Vitrail Shaders",
-            "author": "avpbynf",
             "explanation": "/oneclient/bad_mods_mds/vitrail-shaders.md",
             "alternatives": [
                 {
@@ -284,13 +262,11 @@
         {
             "hash": "0011dbc63720e3bb82559ee5125696bc7f33390c",
             "name": "Alternate Current",
-            "author": "Space Walker",
             "explanation": "/oneclient/bad_mods_mds/alternate-current.md"
         },
         {
             "hash": "1214ed32b1e3705d9eee5ea6157ee72ae54d39f4",
             "name": "Alternate Current",
-            "author": "Space Walker",
             "explanation": "/oneclient/bad_mods_mds/alternate-current.md"
         },
         {
@@ -298,13 +274,11 @@
                 "modrinth": "hCyJxgEF"
             },
             "name": "netfix",
-            "author": "Lunasa",
             "explanation": "/oneclient/bad_mods_mds/netfix-lomka.md"
         },
         {
             "hash": "cff92a3512b31e2ec5928072426277d349b0e8d7",
             "name": "Lomka",
-            "author": "Starlev",
             "explanation": "/oneclient/bad_mods_mds/netfix-lomka.md"
         },
         {
@@ -313,7 +287,6 @@
                 "curseforge": "681953"
             },
             "name": "Exordium",
-            "author": "tr7zw",
             "explanation": "/oneclient/bad_mods_mds/exordium.md"
         },
         {
@@ -322,7 +295,6 @@
                 "curseforge": "930207"
             },
             "name": "Noisium",
-            "author": "Steveplayers",
             "explanation": "/oneclient/bad_mods_mds/noisium.md"
         },
         {
@@ -331,7 +303,6 @@
                 "curseforge": "1357563"
             },
             "name": "NoisiumForked",
-            "author": "Coredex",
             "explanation": "/oneclient/bad_mods_mds/noisium.md"
         },
         {
@@ -340,7 +311,6 @@
                 "curseforge": "657481"
             },
             "name": "Hold That Chunk",
-            "author": "dlee13 / The_TermiGator",
             "explanation": "/oneclient/bad_mods_mds/hold-that-chunk.md",
             "alternatives": [
                 {
@@ -354,13 +324,11 @@
         {
             "hash": "1840cb6fd0ddb8f23133d1067860ff02ca3f0ba0",
             "name": "Cpvp Hud",
-            "author": "MeqxsDev",
             "explanation": "/oneclient/bad_mods_mds/cpvp-hud.md"
         },
         {
             "hash": "de4f5f6e5444a90f9b762a02d3233c227262be8a",
             "name": "Simple Voice Chat Group Player Names",
-            "author": "hennyc",
             "explanation": "/oneclient/bad_mods_mds/voicechat-names.md"
         },
         {
@@ -368,7 +336,6 @@
                 "modrinth": "aT8BzaOj"
             },
             "name": "ItemPhysic",
-            "author": "CreativeMD",
             "explanation": "/oneclient/bad_mods_mds/itemphysic.md",
             "alternatives": [
                 {
@@ -380,7 +347,6 @@
         },
         {
             "name": "Better X-Ray",
-            "author": "realrbn",
             "explanation": "/oneclient/bad_mods_mds/betterxray.md"
         },
         {
@@ -389,7 +355,6 @@
                 "curseforge": "1512037"
             },
             "name": "HitColor X",
-            "author": "Contt",
             "explanation": "/oneclient/bad_mods_mds/hitcolorx.md",
             "alternatives": [
                 {
@@ -404,7 +369,6 @@
                 "modrinth": "weAHXUvw"
             },
             "name": "Kind's Crystal Optimizer",
-            "author": "KinditMc",
             "explanation": "/oneclient/bad_mods_mds/kinds-crystal-optimizer.md"
         },
         {
@@ -412,7 +376,6 @@
                 "modrinth": "fFPOjWlN"
             },
             "name": "Loot Beams Up",
-            "author": "EnsoX",
             "explanation": "/oneclient/bad_mods_mds/loot-beams-up.md"
         }
     ]

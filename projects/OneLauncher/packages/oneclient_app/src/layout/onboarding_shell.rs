@@ -108,8 +108,7 @@ impl Component for OnboardingShell {
                             .width(Size::fill())
                             .height(Size::flex(1.0))
                             .overflow(Overflow::Clip)
-                            .child(Outlet::<Route>::new())
-                            .child(copyright(chrome)),
+                            .child(Outlet::<Route>::new()),
                     ),
             )
     }
@@ -130,15 +129,3 @@ fn progress_bar(step_index: usize, total: usize) -> impl IntoElement {
         )
 }
 
-fn copyright(opacity: f32) -> impl IntoElement {
-    rect()
-        .position(Position::new_absolute().bottom(16.).left(24.))
-        .interactive(false)
-        .opacity(opacity)
-        .child(
-            label()
-                .text(t("oneclient.layout.onboarding.copyright"))
-                .font_size(text_size(11.))
-                .color(colors::fg_secondary()),
-        )
-}

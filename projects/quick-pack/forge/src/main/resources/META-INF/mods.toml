@@ -6,7 +6,7 @@ license="GPLv3"
 modId="quick_pack"
 version="${modVersion}"
 displayName="quick-pack"
-authors="Drex"
+authors=""
 logoFile = "assets/quick-pack/icon.png"
 logoBlur = false
 

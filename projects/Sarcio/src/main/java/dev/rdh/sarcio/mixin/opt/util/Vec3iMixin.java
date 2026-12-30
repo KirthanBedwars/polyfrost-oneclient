@@ -15,7 +15,6 @@ abstract class Vec3iMixin {
 	@Shadow public abstract int getZ();
 
 	/**
-	 * @author ZZZank
 	 * @reason use another algorithm with much less hash collision in general
 	 */
 	@Overwrite

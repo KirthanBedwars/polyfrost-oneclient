@@ -9,7 +9,7 @@ type = "advanced"
 [overrides]
 icon = "https://cdn.modrinth.com/data/1je3wJFn/1e317638c9ff971d3fc4b04c1b9b184d0764ce1f_96.webp"
 name = "Render Tweaks"
-authors = ["Microcontrollers"]
+authors = []
 description = "Allows modifying the rendering of some in world things"
 
 [download]

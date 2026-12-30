@@ -13,7 +13,7 @@ description: Issues with Prism Launcher. Most of these are user error.
 
 ## The Java binary couldn't be found
 
-For a far more detailed & advanced version, refer to Step 1 in [Microcontroller's guide](https://microcontrollersdev.github.io/Alternatives/launcher/prism\_win/#step-1-installing-java)
+For a far more detailed & advanced version, refer to community setup guides for installing Java.
 
 ### Ensure Java is correctly installed
 
@@ -70,7 +70,7 @@ There are several reasons we've come across so far.
 
 ### Forgot to install Forge
 
-For a more detailed version, refer to Step 4 in [Microcontroller's guide](https://microcontrollersdev.github.io/Alternatives/launcher/prism\_win/#step-4-creating-an-instance)
+For a more detailed version, refer to community setup guides for creating an instance.
 
 * Open `Instance Settings` by right-clicking the instance and pressing `Edit`
 * Take a screenshot of the `Versions` tab and upload it to your ticket, if applicable
@@ -79,7 +79,7 @@ For a more detailed version, refer to Step 4 in [Microcontroller's guide](https:
 
 ### Incorrectly moved mods to the mods folder
 
-For a more detailed version, refer to Step 5 in [Microcontroller's guide](https://microcontrollersdev.github.io/Alternatives/launcher/prism\_win/#step-5-installing-our-mods-skyclient)
+For a more detailed version, refer to community setup guides for installing mods.
 
 * Open `Instance Settings` by right-clicking the instance and pressing `Edit`
 * Take a screenshot of the `Mods` tab and upload it to your ticket, if applicable

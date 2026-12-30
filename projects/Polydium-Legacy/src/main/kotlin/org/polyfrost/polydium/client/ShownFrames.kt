@@ -4,7 +4,7 @@ import net.minecraft.client.Minecraft
 import org.lwjgl.opengl.Display
 import org.polyfrost.polydium.PolydiumConfig
 
-// Ported from awruff's FPS mod with permission
+// Ported from a legacy FPS mod.
 object ShownFrames {
     private const val MIN_FPS = 5
 

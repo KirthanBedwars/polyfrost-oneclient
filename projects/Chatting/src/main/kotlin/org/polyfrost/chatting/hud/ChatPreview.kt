@@ -20,7 +20,7 @@ object ChatPreview {
     private val MESSAGES = listOf(
         "§e§lChatting",
         "§7This is a preview of your chat window.",
-        "§b<Wyvest>§r OneClient is the best!",
+        "§b<Player>§r OneClient is the best!",
         "§b<Steve>§r Yeah!",
         "§b<Alex>§r Let's go!",
     )

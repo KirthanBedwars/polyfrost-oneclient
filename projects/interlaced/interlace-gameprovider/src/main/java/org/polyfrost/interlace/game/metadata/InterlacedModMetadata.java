@@ -10,7 +10,6 @@ import java.util.Collections;
 import java.util.Map;
 
 /**
- * @author xtrm
  * @since 0.1.0
  */
 public class InterlacedModMetadata extends ModMetadataDelegate {

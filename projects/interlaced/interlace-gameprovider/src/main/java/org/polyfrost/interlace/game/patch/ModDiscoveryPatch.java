@@ -8,7 +8,6 @@ import java.util.function.Consumer;
 import java.util.function.Function;
 
 /**
- * @author xtrm
  * @since 0.1.0
  */
 public class ModDiscoveryPatch extends GamePatch {

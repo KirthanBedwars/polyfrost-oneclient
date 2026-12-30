@@ -14,7 +14,6 @@ public abstract class BlockPosMixin_ReduceAllocations extends Vec3i {
     }
 
     /**
-     * @author asbyth
      * @reason Inline method to reduce allocations
      */
     @Overwrite
@@ -23,7 +22,6 @@ public abstract class BlockPosMixin_ReduceAllocations extends Vec3i {
     }
 
     /**
-     * @author asbyth
      * @reason Inline method to reduce allocations
      */
     @Overwrite
@@ -32,7 +30,6 @@ public abstract class BlockPosMixin_ReduceAllocations extends Vec3i {
     }
 
     /**
-     * @author asbyth
      * @reason Inline method to reduce allocations
      */
     @Overwrite
@@ -41,7 +38,6 @@ public abstract class BlockPosMixin_ReduceAllocations extends Vec3i {
     }
 
     /**
-     * @author asbyth
      * @reason Inline method to reduce allocations
      */
     @Overwrite
@@ -50,7 +46,6 @@ public abstract class BlockPosMixin_ReduceAllocations extends Vec3i {
     }
 
     /**
-     * @author asbyth
      * @reason Inline method to reduce allocations
      */
     @Overwrite
@@ -59,7 +54,6 @@ public abstract class BlockPosMixin_ReduceAllocations extends Vec3i {
     }
 
     /**
-     * @author asbyth
      * @reason Inline method to reduce allocations
      */
     @Overwrite
@@ -68,7 +62,6 @@ public abstract class BlockPosMixin_ReduceAllocations extends Vec3i {
     }
 
     /**
-     * @author asbyth
      * @reason Inline method to reduce allocations
      */
     @Overwrite
@@ -77,7 +70,6 @@ public abstract class BlockPosMixin_ReduceAllocations extends Vec3i {
     }
 
     /**
-     * @author asbyth
      * @reason Inline method to reduce allocations
      */
     @Overwrite
@@ -86,7 +78,6 @@ public abstract class BlockPosMixin_ReduceAllocations extends Vec3i {
     }
 
     /**
-     * @author asbyth
      * @reason Inline method to reduce allocations
      */
     @Overwrite
@@ -95,7 +86,6 @@ public abstract class BlockPosMixin_ReduceAllocations extends Vec3i {
     }
 
     /**
-     * @author asbyth
      * @reason Inline method to reduce allocations
      */
     @Overwrite
@@ -104,7 +94,6 @@ public abstract class BlockPosMixin_ReduceAllocations extends Vec3i {
     }
 
     /**
-     * @author asbyth
      * @reason Inline method to reduce allocations
      */
     @Overwrite
@@ -113,7 +102,6 @@ public abstract class BlockPosMixin_ReduceAllocations extends Vec3i {
     }
 
     /**
-     * @author asbyth
      * @reason Inline method to reduce allocations
      */
     @Overwrite
@@ -122,7 +110,6 @@ public abstract class BlockPosMixin_ReduceAllocations extends Vec3i {
     }
 
     /**
-     * @author asbyth
      * @reason Inline method to reduce allocations
      */
     @Overwrite

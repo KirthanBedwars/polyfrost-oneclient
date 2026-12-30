@@ -23,7 +23,6 @@ public interface VertexSortingMixin {
     }
 
     /**
-     * @author JellySquid
      * @reason Optimize vertex sorting
      */
     @Overwrite
@@ -32,7 +31,6 @@ public interface VertexSortingMixin {
     }
 
     /**
-     * @author JellySquid
      * @reason Optimize vertex sorting
      */
     @Overwrite

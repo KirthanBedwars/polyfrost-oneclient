@@ -15,7 +15,6 @@ public class FluidRegistryMixin_Optimization {
     @Shadow(remap = false) static Set<Fluid> bucketFluids;
 
     /**
-     * @author LlamaLad7
      * @reason Avoid making a copy of the set.
      */
     @Overwrite(remap = false)

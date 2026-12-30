@@ -8,7 +8,7 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
-// Ported from awruff's FPS mod with permission
+// Ported from a legacy FPS mod.
 @Mixin(GameRenderer.class)
 public abstract class GameRendererMixin {
     // Uploading a texture resets its filter.

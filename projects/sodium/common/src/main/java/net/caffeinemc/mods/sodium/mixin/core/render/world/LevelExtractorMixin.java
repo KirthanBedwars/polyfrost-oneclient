@@ -76,7 +76,6 @@ public class LevelExtractorMixin {
 
     /**
      * @reason Replace the debug string
-     * @author JellySquid
      */
     @VisibleForDebug
     @Overwrite
@@ -87,7 +86,6 @@ public class LevelExtractorMixin {
 
     /**
      * @reason Redirect chunk updates to our renderer
-     * @author JellySquid
      */
     @Overwrite
     public void setBlocksDirty(int minX, int minY, int minZ, int maxX, int maxY, int maxZ) {
@@ -97,7 +95,6 @@ public class LevelExtractorMixin {
 
     /**
      * @reason Redirect chunk updates to our renderer
-     * @author JellySquid
      */
     @Overwrite
     public void setSectionDirtyWithNeighbors(int x, int y, int z) {
@@ -107,7 +104,6 @@ public class LevelExtractorMixin {
 
     /**
      * @reason Redirect chunk updates to our renderer
-     * @author JellySquid
      */
     @Overwrite
     private void setBlockDirty(BlockPos pos, boolean important) {
@@ -123,7 +119,6 @@ public class LevelExtractorMixin {
 
     /**
      * @reason Redirect chunk updates to our renderer
-     * @author JellySquid
      */
     @Overwrite
     private void setSectionDirty(int x, int y, int z, boolean important) {
@@ -132,7 +127,6 @@ public class LevelExtractorMixin {
     }
     /**
      * @reason Redirect the terrain setup phase to our renderer
-     * @author JellySquid
      */
     @Inject(method = "extract", at = @At(value = "INVOKE", target = "Lnet/minecraft/client/renderer/SectionOcclusionGraph;consumeFrustumUpdate()Z"))
     private void cullTerrain(DeltaTracker deltaTracker,
@@ -163,7 +157,6 @@ public class LevelExtractorMixin {
 
     /**
      * @reason Redirect to our renderer
-     * @author JellySquid
      */
     @Overwrite
     public int countRenderedSections() {

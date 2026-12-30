@@ -20,7 +20,6 @@ abstract class BlockStateImplMixin {
 	@Unique private BlockState[] sarcio$transitions;
 
 	/**
-	 * @author rdh
 	 * @reason more compact state transition table
 	 */
 	@Overwrite
@@ -49,7 +48,6 @@ abstract class BlockStateImplMixin {
 	}
 
 	/**
-	 * @author rdh
 	 * @reason more compact state transition table
 	 */
 	@Overwrite

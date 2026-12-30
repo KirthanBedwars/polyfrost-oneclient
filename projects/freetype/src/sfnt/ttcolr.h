@@ -1,21 +1,4 @@
-/****************************************************************************
- *
- * ttcolr.h
- *
- *   TrueType and OpenType colored glyph layer support (specification).
- *
- * Copyright (C) 2018-2026 by
- * David Turner, Robert Wilhelm, and Werner Lemberg.
- *
- * Originally written by Shao Yu Zhang <shaozhang@fb.com>.
- *
- * This file is part of the FreeType project, and may only be used,
- * modified, and distributed under the terms of the FreeType project
- * license, LICENSE.TXT.  By continuing to use, modify, or distribute
- * this file you indicate that you have read the license and
- * understand and accept it fully.
- *
- */
+
 
 
 #ifndef __TTCOLR_H__

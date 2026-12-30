@@ -441,15 +441,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Added a NoHurtCam feature
 - Added an "Old Lunar Block-Hit" animation, which recreates Lunar's old block-hit animation
 - Resource packs can now edit item transformations
-- Added detection for Sk1er OAM
+- Added detection for a legacy animation mod
 
 ### Changed
 
-- Rewrote the mod from Sk1er's OAM, which was relicensed to LGPL 3.0, so Sk1er OAM is no longer needed
-- The new animations are much more accurate, don't need the old "Mixces Animations" toggle, and work with other mods and resource packs that change the position of items, such as DulkirMod
+- Rewrote the mod from a legacy animation mod, so the legacy mod is no longer needed
+- The new animations are much more accurate, don't need the old animations toggle, and work with other mods and resource packs that change the position of items
 - Overhauled the settings menu, so old configs may not migrate over properly
 - Changed the enchantment glint rendering
-- Made Mixces Animations not apply on non-players
+- Made the old animations not apply on non-players
 
 ### Removed
 
@@ -461,4 +461,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Fixed toggling the mod not doing anything
 - Fixed glitches with the block punch setting
 - Fixed the tab overlay not working
-- Fixed Sk1er OAM detection
+- Fixed legacy animation mod detection

@@ -11,7 +11,6 @@ import java.util.concurrent.TimeUnit;
 import java.util.concurrent.TimeoutException;
 
 /**
- * @author xtrm
  */
 class DownloadImpl implements Downloader.Download<URL> {
 

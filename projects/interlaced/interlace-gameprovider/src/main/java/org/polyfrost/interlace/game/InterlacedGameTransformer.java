@@ -3,7 +3,6 @@ package org.polyfrost.interlace.game;
 import net.fabricmc.loader.impl.game.patch.GameTransformer;
 
 /**
- * @author xtrm
  * @since 0.1.0
  */
 class InterlacedGameTransformer extends DelegatedGameTransformer {

@@ -14,7 +14,7 @@ import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Unique;
 import org.spongepowered.asm.mixin.injection.At;
 
-// Ported from awruff's FPS mod with permission
+// Ported from a legacy FPS mod.
 @Mixin(Gui.class)
 public abstract class GuiMixin {
     @Unique

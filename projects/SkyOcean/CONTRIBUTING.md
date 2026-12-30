@@ -33,14 +33,14 @@ To learn how to use Stonecutter, please reference the [Docs](https://stonecutter
 
 ## Dependencies
 
-Meowdding mainly uses these custom libraries:
+This project mainly uses these custom libraries:
 
 ### [SkyBlockAPI](https://github.com/SkyBlockAPI/SkyblockAPI)
 Handles SkyBlock features:
 - API's like BazaarAPI, CurrencyAPI, SlayerAPI, etc.
 - Other SkyBlock utilities
 
-### [MeowddingLib](https://github.com/meowdding/meowdding-lib)
+### Internal library
 Provides:
 - Rendering systems (Displays, Layouts)
 - Common utilities

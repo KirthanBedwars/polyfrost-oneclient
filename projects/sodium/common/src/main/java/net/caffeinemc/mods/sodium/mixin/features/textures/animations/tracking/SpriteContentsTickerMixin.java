@@ -32,7 +32,6 @@ public class SpriteContentsTickerMixin {
     private boolean wasActiveThisTick = false;
 
     /**
-     * @author IMS
      * @reason Replace fragile Shadow
      */
     @Inject(method = "<init>", at = @At("RETURN"))

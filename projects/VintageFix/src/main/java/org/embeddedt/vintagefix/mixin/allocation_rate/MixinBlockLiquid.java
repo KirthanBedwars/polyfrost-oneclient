@@ -20,7 +20,6 @@ public abstract class MixinBlockLiquid extends Block {
     }
 
     /**
-     * @author embeddedt
      * @reason avoid BlockPos allocation
      */
     @Redirect(method = "shouldSideBeRendered", at = @At(value = "INVOKE", target = "Lnet/minecraft/util/math/BlockPos;offset(Lnet/minecraft/util/EnumFacing;)Lnet/minecraft/util/math/BlockPos;"), require = 0)
@@ -32,7 +31,6 @@ public abstract class MixinBlockLiquid extends Block {
     }
 
     /**
-     * @author embeddedt
      * @reason avoid BlockPos allocation
      */
     @Redirect(method = "getPackedLightmapCoords", at = @At(value = "INVOKE", target = "Lnet/minecraft/util/math/BlockPos;up()Lnet/minecraft/util/math/BlockPos;"), require = 0)

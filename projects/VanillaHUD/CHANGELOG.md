@@ -634,7 +634,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Added hotbar customization, including repositioning any part of the hotbar (including health and hunger status) and making the hotbar vertical instead of horizontal
 - Added tab list customization, essentially a port of the Tabulous mod, with new tab animations, toggle or key-press display, text shadow, ping text and colour, and more
-- Added scrollable tooltips, which are significantly smoother than Sk1er's equivalent and can start at the top instead of in the middle
+- Added scrollable tooltips
 - Added Smart Score for the scoreboard, which keeps the score numbers if they are not consecutive, since some servers use them for legitimate purposes
 
 ### Changed

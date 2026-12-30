@@ -1,5 +1,5 @@
 # Argentum
-Argentum is a client performance mod for Ornithe 1.8.9, based on the [Celeritas](https://git.taumc.org/embeddedt/celeritas) rendering engine.
+Argentum is a client performance mod for Ornithe 1.8.9, based on the Celeritas rendering engine.
 
 ## Features
 A non-exhaustive list of features that currently exist:

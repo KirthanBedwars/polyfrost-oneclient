@@ -2,7 +2,6 @@
   "name": "PolyHelper",
   "version": "2.0.0",
   "description": "Discord bot designed to help out the Polyfrost community",
-  "author": "Polyfrost",
   "module": "index.ts",
   "type": "module",
   "engines": {

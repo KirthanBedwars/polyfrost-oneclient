@@ -1,7 +1,6 @@
 {
   "name": "polyhelper",
   "main": "src/index.ts",
-  "author": "Polyfrost",
   "type": "module",
   "dependencies": {
     "@octokit/core": "^7.0.8",

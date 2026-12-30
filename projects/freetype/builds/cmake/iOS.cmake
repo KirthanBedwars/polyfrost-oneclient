@@ -1,20 +1,3 @@
-# iOS.cmake
-#
-# Copyright (C) 2014-2026 by
-# David Turner, Robert Wilhelm, and Werner Lemberg.
-#
-# Written by David Wimsey <david@wimsey.us>
-#
-# This file is part of the FreeType project, and may only be used, modified,
-# and distributed under the terms of the FreeType project license,
-# LICENSE.TXT.  By continuing to use, modify, or distribute this file you
-# indicate that you have read the license and understand and accept it
-# fully.
-#
-#
-# This file is derived from the files `Platform/Darwin.cmake' and
-# `Platform/UnixPaths.cmake', which are part of CMake 2.8.4.  It has been
-# altered for iOS development.
 
 
 # Options

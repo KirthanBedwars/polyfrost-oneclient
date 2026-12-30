@@ -8,7 +8,7 @@ If you need to indicate that a class or method is only intended to be used on a 
 
 ## OmniClipboard
 The `OmniClipboard` utility class has been removed, as it's functionality was very, very limited and didn't work on some operating systems.
-Should you need to interact with the system clipboard, take a look at [Copycat](https://github.com/Deftu/Copycat), which uses JNI to provide a more robust and cross-platform solution.
+Should you need to interact with the system clipboard, a platform-specific clipboard implementation can provide a more robust and cross-platform solution.
 
 ## OmniTessellator
 This API has already been deprecated for way, way too long, and has finally been removed.

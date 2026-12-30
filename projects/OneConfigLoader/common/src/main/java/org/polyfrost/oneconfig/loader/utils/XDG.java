@@ -14,7 +14,6 @@ import java.util.Map;
 /**
  * Utility around the base directories for each operating-system to standardize storage.
  *
- * @author xtrm
  * @since 1.1.0
  */
 public class XDG {

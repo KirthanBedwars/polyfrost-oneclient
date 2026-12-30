@@ -1,21 +1,4 @@
-/****************************************************************************
- *
- * pshints.h
- *
- *   Interface to Postscript-specific (Type 1 and Type 2) hints
- *   recorders (specification only).  These are used to support native
- *   T1/T2 hints in the 'type1', 'cid', and 'cff' font drivers.
- *
- * Copyright (C) 2001-2026 by
- * David Turner, Robert Wilhelm, and Werner Lemberg.
- *
- * This file is part of the FreeType project, and may only be used,
- * modified, and distributed under the terms of the FreeType project
- * license, LICENSE.TXT.  By continuing to use, modify, or distribute
- * this file you indicate that you have read the license and
- * understand and accept it fully.
- *
- */
+
 
 
 #ifndef PSHINTS_H_

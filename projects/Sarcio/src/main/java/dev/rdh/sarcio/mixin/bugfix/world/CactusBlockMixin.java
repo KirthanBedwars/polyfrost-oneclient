@@ -19,7 +19,6 @@ public abstract class CactusBlockMixin extends Block {
     }
 
     /**
-     * @author rdh
      * @reason vanilla's float inset loses precision; build the outline with doubles
      */
     @Overwrite

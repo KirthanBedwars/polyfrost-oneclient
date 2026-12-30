@@ -9,7 +9,7 @@ type = "advanced"
 [overrides]
 name = "Confirm Disconnect"
 description = "Adds a confirmation dialogue before exiting your world/server"
-authors = ["Microcontrollers"]
+authors = []
 icon = "https://cdn.modrinth.com/data/qyu2y7wG/fff605f9be44ef263f074e88606c260f80159f4c_96.webp"
 
 [download]

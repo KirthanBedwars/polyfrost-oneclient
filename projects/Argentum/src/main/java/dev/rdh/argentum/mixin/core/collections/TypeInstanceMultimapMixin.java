@@ -19,7 +19,6 @@ public abstract class TypeInstanceMultimapMixin<T> extends AbstractSet<T> {
 
 
     /**
-     * @author embeddedt
      * @reason avoid iterator allocation when forEach is called
      */
     @Override

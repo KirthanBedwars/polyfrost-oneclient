@@ -3,7 +3,7 @@
 
 PolyPatcher is a Forge mod for 1.8.9 & 1.12.2 created to improve your all-around Minecraft experience, bringing tons of Quality of Life additions, performance improvements, and tons of Vanilla bug fixes.
 
-This is a fork of Sk1erLLC's original [Patcher](https://sk1er.club/mods/patcher), adapted by Polyfrost, adding various changes and improvements as well as using OneConfig instead of Essential. For the original, please go [here](https://sk1er.club/mods/patcher) to download the mod.
+This is a fork of an original Patcher mod, adapted with various changes and improvements and using OneConfig.
 
 ## Feature List
 
@@ -289,7 +289,7 @@ PolyPatcher 1.9.1:
 - Try-catch sound menu to prevent crashes
 
 PolyPatcher 1.9.0:
-- Replace Essential with OneConfig
+- Replace the old config library with OneConfig
 - Boost performance by batch-drawing tile entities
 - Boost performance by reducing quad counts in item models
 - Fix Forge held item lighting to match vanilla
@@ -329,7 +329,7 @@ PolyPatcher 1.9.0:
 
 PolyPatcher reproduces the functionality of these mods and as such, they are no longer needed.
 
-This list may not always be up-to-date. To view an updated list, click [here](https://static.sk1er.club/patcher/duplicate_mods.json)
+This list may not always be up-to-date.
 - **Case Commands**
 - **Command Patcher**
 - **Compact Chat**
@@ -337,7 +337,7 @@ This list may not always be up-to-date. To view an updated list, click [here](ht
 - **Item Optimizations**
 - **MouseBindFix**
 - **Resource Exploit Fix**
-- **Windowed Fullscreen** (sk1er_fullscreen)
+- **Windowed Fullscreen**
 - ~~**Clean View**~~ Replaced by [OverflowParticles](https://modrinth.com/mod/overflowparticles) instead
 - **MemoryFix**
 - **MouseDelayFix**

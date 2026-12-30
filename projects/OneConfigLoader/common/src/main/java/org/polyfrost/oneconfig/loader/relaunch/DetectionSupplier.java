@@ -10,7 +10,6 @@ public interface DetectionSupplier {
 	/**
 	 * Will try to get an instance of {@link DetectionSupplier} using a service loader, otherwise will return a no-op instance.
 	 *
-	 * @author Deftu
 	 * @since 1.1.0-alpha.x
 	 */
 	static DetectionSupplier maybeCreate() {

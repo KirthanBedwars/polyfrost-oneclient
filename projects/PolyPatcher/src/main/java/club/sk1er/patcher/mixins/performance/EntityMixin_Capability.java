@@ -15,7 +15,6 @@ public class EntityMixin_Capability {
     @Shadow(remap = false) private CapabilityDispatcher capabilities;
 
     /**
-     * @author asbyth
      * @reason Faster capability check
      */
     @Overwrite(remap = false)

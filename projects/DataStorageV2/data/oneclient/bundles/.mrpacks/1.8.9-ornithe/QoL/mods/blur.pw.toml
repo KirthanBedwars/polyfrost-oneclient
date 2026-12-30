@@ -9,7 +9,7 @@ type = "normal"
 [overrides]
 icon = "https://raw.githubusercontent.com/Polyfrost/Blur/ornithe-1.8.9/src/main/resources/assets/blur/icon.png"
 name = "Legacy GUI Blur"
-authors = ["Motschen", "amiralimollaei", "tterrag1098", "Pyrofab"]
+authors = []
 description = "Configurable blur, gradients, and fade animations behind Minecraft GUIs."
 
 [download]

@@ -5,10 +5,6 @@
     "icon": "icon.png",
     "version": "${mod_version}",
     "description": "Look behind you with ease!",
-    "authors": [
-        "Polyfrost",
-        "isXander"
-    ],
     "contact": {
         "homepage": "https://github.com/Polyfrost/BehindYouV3",
         "sources": "https://github.com/Polyfrost/BehindYouV3",

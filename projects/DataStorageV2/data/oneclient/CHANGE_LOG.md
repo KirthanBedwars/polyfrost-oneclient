@@ -419,7 +419,7 @@
 - feat: added warning on downloading an already bundled mod
 - feat: factory reset switch
 - feat: opengl/vulkan switch
-- feat: opengl/vulkan switch in cluster settings by --graphicBackend (Lynith)
+- feat: opengl/vulkan switch in cluster settings by --graphicBackend
 - fix: disabled ability to search curseforge for mods on orinthe clusters
 - feat: added syncing dedicated cluster with shared directory
 - feat: added syncing dedicated clusters with shared dir

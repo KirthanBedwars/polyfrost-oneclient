@@ -18,7 +18,6 @@ import java.util.regex.Pattern;
 /**
  * Utility class for IO operations.
  *
- * @author xtrm
  * @since 1.1.0
  */
 public class IOUtils {

@@ -9,7 +9,7 @@ type = "advanced"
 [overrides]
 icon = "https://raw.githubusercontent.com/Polyfrost/AutoText/main/src/main/resources/icon.png"
 name = "Auto Text"
-authors = ["Polyfrost", "anolithme"]
+authors = []
 description = "Send a saved chat message or command with one key press."
 
 [download]

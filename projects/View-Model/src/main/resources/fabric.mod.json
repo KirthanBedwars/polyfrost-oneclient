@@ -4,9 +4,6 @@
   "version": "${version}",
   "name": "View Model",
   "description": "A view model mod by I-No-oNe",
-  "authors": [
-    "I-No-oNe"
-  ],
   "contact": {
     "homepage": "https://github.com/I-No-oNe",
     "sources": "https://github.com/I-No-oNe/view-model"
@@ -23,7 +20,7 @@
     "viewmodel.mixins.json"
   ],
   "depends": {
-    "midnightlib" : ">=${midnightlib_version}",
+    "midnightlib": ">=${midnightlib_version}",
     "fabricloader": ">=${loader_version}",
     "fabric-api": "*",
     "minecraft": ">=${minecraft_version}"

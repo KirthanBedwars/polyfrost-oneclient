@@ -4,10 +4,11 @@
     "version": "${version}",
     "name": "ColoredBedsData",
     "description": "Cycles through every Hypixel Bed Wars map with the map selector and records bed colors per side for colored beds.",
-    "authors": ["Polyfrost"],
     "environment": "client",
     "entrypoints": {
-        "client": ["org.polyfrost.coloredbedsdata.ColoredBedsData"]
+        "client": [
+            "org.polyfrost.coloredbedsdata.ColoredBedsData"
+        ]
     },
     "depends": {
         "minecraft": "~26.3",

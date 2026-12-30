@@ -9,7 +9,7 @@ type = "advanced"
 [overrides]
 name = "Overlay Tweaks"
 description = "Small tweaks to Minecraft's overlays"
-authors = ["Microcontrollers"]
+authors = []
 icon = "https://cdn.modrinth.com/data/wql2D9Gj/fd4ad564069f870023c9e3e85598532cc60a2d02.png"
 
 [download]

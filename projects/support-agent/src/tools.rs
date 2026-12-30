@@ -265,7 +265,7 @@ pub fn definitions() -> Value {
 			 against the source.",
 			object(
 				&json!({
-					"repo": {"type": "string", "description": "owner/name, such as Polyfrost/OneConfig or CaffeineMC/sodium."},
+					"repo": {"type": "string", "description": "owner/name, such as example/repo."},
 					"q": {"type": "string", "description": "Text or a symbol to find."},
 					"path": {"type": "string", "description": "Only search under this path or glob, such as src/main or *.java."}
 				}),

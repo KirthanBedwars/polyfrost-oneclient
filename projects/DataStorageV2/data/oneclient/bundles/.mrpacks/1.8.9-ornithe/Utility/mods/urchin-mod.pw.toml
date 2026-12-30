@@ -9,7 +9,7 @@ type = "normal"
 [overrides]
 icon = "https://raw.githubusercontent.com/Hexze/urchin-mod/master/src/main/resources/assets/urchin/icon.png"
 name = "Urchin"
-authors = ["Hexze"]
+authors = []
 description = "Urchin blacklist tags for Hypixel."
 
 [download]

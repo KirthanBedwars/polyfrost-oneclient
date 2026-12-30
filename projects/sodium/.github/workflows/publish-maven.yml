@@ -1,6 +1,6 @@
-# Used when a developer decides to publish a release to the caffeinemc maven
+# Used when a developer decides to publish a release to a maven repository
 # This is primarily for when we manually need to publish a release because for some reason publishing broke
-name: Release CaffeineMC Maven
+name: Release Project Maven
 
 on: [ workflow_dispatch ]
 
@@ -39,7 +39,7 @@ jobs:
           name: sodium-artifacts-${{ steps.ref.outputs.ref }}
           path: build/mods/*.jar
 
-      - name: Publish Tag Release to CaffeineMC Maven
+      - name: Publish Tag Release to Project Maven
         env:
           ORG_GRADLE_PROJECT_caffeineMCMavenUsername: ${{ secrets.CAFFEINEMC_MAVEN_USERNAME }}
           ORG_GRADLE_PROJECT_caffeineMCMavenPassword: ${{ secrets.CAFFEINEMC_MAVEN_PASSWORD }}

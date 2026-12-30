@@ -21,7 +21,6 @@ public abstract class ServerListMixin_ResolveNpe {
     @Shadow public abstract void saveServerList();
 
     /**
-     * @author LlamaLad7
      * @reason resolve NPE
      */
     @Overwrite
@@ -35,7 +34,6 @@ public abstract class ServerListMixin_ResolveNpe {
     }
 
     /**
-     * @author LlamaLad7
      * @reason resolve NPE
      */
     @Overwrite
@@ -48,7 +46,6 @@ public abstract class ServerListMixin_ResolveNpe {
     }
 
     /**
-     * @author LlamaLad7
      * @reason resolve NPE
      */
     @Overwrite
@@ -61,7 +58,6 @@ public abstract class ServerListMixin_ResolveNpe {
     }
 
     /**
-     * @author LlamaLad7
      * @reason resolve NPE
      */
     @Overwrite
@@ -77,7 +73,6 @@ public abstract class ServerListMixin_ResolveNpe {
     }
 
     /**
-     * @author LlamaLad7
      * @reason resolve NPE
      */
     @Overwrite

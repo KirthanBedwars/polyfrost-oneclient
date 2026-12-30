@@ -1,4 +1,3 @@
-# Files that don't get a copyright, or which are taken from elsewhere.
 #
 # All lines in this file are patterns (relative to the top-level directory),
 # including the comment lines; this means that e.g. `FTL.TXT' matches all

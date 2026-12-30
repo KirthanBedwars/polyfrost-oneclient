@@ -21,7 +21,6 @@ public class TileEntityBannerRendererMixin_ChestDisplay {
     @Shadow @Final private static ResourceLocation BANNERTEXTURES;
 
     /**
-     * @author asbyth
      * @reason Resolve banners in chests not displaying once cache is full
      */
     @Overwrite

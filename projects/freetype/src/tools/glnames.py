@@ -1,16 +1,5 @@
 #!/usr/bin/env python3
 
-#
-# FreeType 2 glyph name builder
-#
-# Copyright (C) 1996-2026 by
-# David Turner, Robert Wilhelm, and Werner Lemberg.
-#
-# This file is part of the FreeType project, and may only be used, modified,
-# and distributed under the terms of the FreeType project license,
-# LICENSE.TXT.  By continuing to use, modify, or distribute this file you
-# indicate that you have read the license and understand and accept it
-# fully.
 
 
 """
@@ -5301,25 +5290,7 @@ def main():
     mac_extras_count = len(mac_extras)
     base_list = mac_extras + sid_standard_names
 
-    write("/*\n")
-    write(" *\n")
-    write(" * %-71s\n" % os.path.basename(sys.argv[1]))
-    write(" *\n")
-    write(" *   PostScript glyph names.\n")
-    write(" *\n")
-    write(" * Copyright 2005-2022 by\n")
-    write(" * David Turner, Robert Wilhelm, and Werner Lemberg.\n")
-    write(" *\n")
-    write(" * This file is part of the FreeType project, and may only be "
-          "used,\n")
-    write(" * modified, and distributed under the terms of the FreeType "
-          "project\n")
-    write(" * license, LICENSE.TXT.  By continuing to use, modify, or "
-          "distribute\n")
-    write(" * this file you indicate that you have read the license and\n")
-    write(" * understand and accept it fully.\n")
-    write(" *\n")
-    write(" */\n")
+    write("\n")
     write("\n")
     write("\n")
     write("  /* This file has been generated automatically -- do not edit! */"

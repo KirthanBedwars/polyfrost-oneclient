@@ -17,7 +17,7 @@ All of the explanations should go to the `bad_modpacks_mds` folder inside `/onec
                 "curseforge": "396246"
             },
             "name": "Fabulously Optimized",
-            "author": "robotkoer",
+            "author": "",
             "explanation": "/oneclient/bad_modpacks_mds/test.md"
         }
     ]

@@ -3,9 +3,6 @@
   "id": "${mod_id}",
   "version": "${mod_version}",
   "name": "${mod_name}",
-  "authors": [
-    "Polyfrost"
-  ],
   "environment": "client",
   "entrypoints": {
     "main": [

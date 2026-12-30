@@ -52,7 +52,6 @@ public class BakedGlyphMixin {
 
     /**
      * @reason Use intrinsics
-     * @author JellySquid
      */
     @Inject(method = "render", at = @At("HEAD"), cancellable = true)
     private void drawFast(boolean italic,
@@ -105,7 +104,6 @@ public class BakedGlyphMixin {
 
     /**
      * @reason Use intrinsics
-     * @author JellySquid
      */
     @Inject(method = "buildEffect", at = @At("HEAD"), cancellable = true)
     private void drawEffectFast(BakedSheetGlyph.EffectInstance effect,

@@ -14,9 +14,9 @@ Since Minecraft is in Java, most of its mods are as well. You may also find mods
 
 ### Step 1: Installing IntelliJ IDEA
 
-For this tutorial, we are going to use the OneConfig Example which can be found [here](https://github.com/Polyfrost/OneConfigExampleMod). In this guide, we are going to use [JetBrains IntelliJ IDEA](https://www.jetbrains.com/idea/) as our **integrated development environment (IDE)**, as this is the preferred choice for most Minecraft mod developers.
+For this tutorial, we are going to use the OneConfig Example which can be found [here](https://github.com/Polyfrost/OneConfigExampleMod). In this guide, we are going to use IntelliJ IDEA as our **integrated development environment (IDE)**, as this is a common choice for Minecraft mod developers.
 
-Firstly, head to their [**downloads page**](https://www.jetbrains.com/idea/download/) and download IntelliJ IDEA for your operating system or platform. We recommend the 'Community Edition' for casual developers. It's free and probably has all the features you'll need. After downloading it, follow the prompts to get it installed.
+Install a recent version of IntelliJ IDEA for your operating system. The Community Edition is free and has all the features you need. After downloading it, follow the prompts to get it installed.
 
 Once that has been downloaded, you may want to open up your files browser and create yourself a directory for all your mods (e.g `C:/Users/Bob/Developer/`). This is just a quality of life step, so if you wish, you can ignore it and do as you wish.
 

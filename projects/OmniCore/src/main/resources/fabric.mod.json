@@ -5,9 +5,6 @@
     "version": "${mod_version}",
     "description": "Universal Minecraft utility.",
     "icon": "icon.png",
-    "authors": [
-        "Deftu"
-    ],
     "environment": "*",
     "entrypoints": {
         "main": [

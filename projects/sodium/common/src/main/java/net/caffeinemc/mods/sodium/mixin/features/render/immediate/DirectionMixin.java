@@ -24,7 +24,6 @@ public class DirectionMixin {
      *     <li>Raycasts, when creating the {@link BlockHitResult}</li>
      * </ul>
      *
-     * @author <a href="mailto:skaggsm333@gmail.com">Mitchell Skaggs</a>
      * @reason Avoid looping over all directions and computing the dot product
      */
     @SuppressWarnings({ "StatementWithEmptyBody", "JavadocReference" })

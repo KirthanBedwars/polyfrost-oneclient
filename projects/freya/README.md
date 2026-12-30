@@ -771,17 +771,6 @@ Thanks to my sponsors for supporting this project! 😄
 
 [![CI powered by Blacksmith](website/public/blacksmith-ci-powered.png)](https://www.blacksmith.sh/)
 
-### Special thanks 💪
-
-- [Jonathan Kelley](https://github.com/jkelleyrtp) and [Evan Almloff](https://github.com/ealmloff) for making [Dioxus](https://dioxuslabs.com/) and all their help, specially when I was still creating Freya.
-- [Armin](https://github.com/pragmatrix) for making [rust-skia](https://github.com/rust-skia/rust-skia/) and all his help and making the favor of hosting prebuilt binaries of skia for the combo of features use by Freya.
-- [geom3trik](https://github.com/geom3trik) for helping me figure out how to add incremental rendering.
-- [Tropical](https://github.com/Tropix126) for this contributions to improving accessibility and rendering.
-- [Aiving](https://github.com/Aiving) for having made heavy contributions to [rust-skia](https://github.com/rust-skia/rust-skia/) for better SVG support, and helped optimizing images rendering in Freya.
-- [RobertasJ](https://github.com/RobertasJ) for having added nested parenthesis to the `calc()` function and also pushed for improvements in the animation APIs.
-- And to the rest of contributors and anybody who gave me any kind of feedback!
-- [SparkyTD](https://github.com/SparkyTD) for contributing support for Android.
-
 ### History with Dioxus
 Freya 0.1, 0.2 and 0.3 were based on the core crates of Dioxus. Starting 0.4 Freya does no longer use Dioxus, instead it uses its own reactive core, partially inspired by Dioxus but yet with lots of differences.
 

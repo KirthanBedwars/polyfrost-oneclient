@@ -1,9 +1,4 @@
-/**
- * THE FOLLOWING CODE IS LICENSED UNDER THE GNU Lesser General Public License v3.0
- * This work, "PolyPatcher", uses code from CaffeineMC's "lithium-fabric", licensed under the LGPL-3.0 license. The original license is included in the repository.
- * https://github.com/CaffeineMC/lithium-fabric/tree/develop
- * https://github.com/CaffeineMC/lithium-fabric/blob/develop/LICENSE.txt
- */
+
 package club.sk1er.patcher.mixins.performance;
 
 import net.minecraft.util.EnumFacing;
@@ -39,7 +34,6 @@ public class EnumFacingMixin_ReduceAllocations {
     }
 
     /**
-     * @author jellysquid
      * @reason The cached front offset X
      */
     @Overwrite
@@ -48,7 +42,6 @@ public class EnumFacingMixin_ReduceAllocations {
     }
 
     /**
-     * @author jellysquid
      * @reason The cached front offset Y
      */
     @Overwrite
@@ -57,7 +50,6 @@ public class EnumFacingMixin_ReduceAllocations {
     }
 
     /**
-     * @author jellysquid
      * @reason The cached front offset Z
      */
     @Overwrite
@@ -67,7 +59,6 @@ public class EnumFacingMixin_ReduceAllocations {
 
     /**
      * @reason Avoid the modulo/abs operations
-     * @author JellySquid
      */
     @Overwrite
     public EnumFacing getOpposite() {
@@ -76,7 +67,6 @@ public class EnumFacingMixin_ReduceAllocations {
 
     /**
      * @reason Do not allocate an excessive number of Direction arrays
-     * @author JellySquid
      */
     @Overwrite
     public static EnumFacing random(Random rand) {

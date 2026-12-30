@@ -71,7 +71,6 @@ public interface IModGuiFactory {
     /**
      * Represents an option category and entry in the runtime gui options list.
      *
-     * @author cpw
      *
      */
     public static class RuntimeOptionCategoryElement {
@@ -88,7 +87,6 @@ public interface IModGuiFactory {
     /**
      * Responsible for painting the mod specific section of runtime options GUI for a particular category
      *
-     * @author cpw
      *
      */
     public interface RuntimeOptionGuiHandler {

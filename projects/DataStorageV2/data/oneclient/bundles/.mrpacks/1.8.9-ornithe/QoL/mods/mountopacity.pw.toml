@@ -9,7 +9,7 @@ type = "advanced"
 [overrides]
 icon = "https://cdn.modrinth.com/data/ranjG9Zq/eeece904b3a6bf203bd95f2ce8f699092c52d4d9_96.webp"
 name = "Mount Opacity"
-authors = ["Microcontrollers"]
+authors = []
 description = "Allows setting custom opacity (transparency) for entities that you are riding, making it easier to see what's in front or below you!"
 
 [download]

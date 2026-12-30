@@ -46,7 +46,6 @@ public abstract class LightUtilMixin_OptimizeNormals {
 //    }
 
     /**
-     * @author MicrocontrollersDev
      * @reason the above inject doesnt work
      */
     @Overwrite

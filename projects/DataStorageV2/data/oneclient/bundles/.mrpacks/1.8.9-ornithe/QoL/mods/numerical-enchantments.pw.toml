@@ -9,7 +9,7 @@ type = "advanced"
 [overrides]
 name = "Numerical Enchantments"
 description = "Converts roman numerals to arabic numbers."
-authors = ["Microcontrollers"]
+authors = []
 icon = "https://cdn.modrinth.com/data/HeyHGg62/60a4b88605f1b36c9cdd195c107b64c97a88e719.png"
 
 [download]

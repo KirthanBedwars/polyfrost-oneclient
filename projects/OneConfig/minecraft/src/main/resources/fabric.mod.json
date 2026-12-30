@@ -8,9 +8,6 @@
   "name": "OneConfig",
   "version": "${mod_version}",
   "description": "Access all your mod settings in one place, with a sleek and intuitive interface.",
-  "authors": [
-    "Polyfrost"
-  ],
   "contact": {
     "homepage": "https://polyfrost.org",
     "sources": "https://github.com/Polyfrost/OneConfig",
@@ -58,7 +55,9 @@
   },
   "custom": {
     "modmenu": {
-      "badges": ["library"],
+      "badges": [
+        "library"
+      ],
       "links": {
         "modmenu.discord": "https://discord.gg/polyfrost"
       }

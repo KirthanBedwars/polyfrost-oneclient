@@ -29,7 +29,6 @@ abstract class ProtoChunkMixin {
 	}
 
 	/**
-	 * @author rdh
 	 * @reason store states directly instead of round-tripping every access through the id registry
 	 */
 	@Overwrite
@@ -39,7 +38,6 @@ abstract class ProtoChunkMixin {
 	}
 
 	/**
-	 * @author rdh
 	 * @reason store states directly instead of round-tripping every access through the id registry
 	 */
 	@Overwrite

@@ -4,9 +4,6 @@
     "version": "${mod_version}",
     "name": "${mod_name}",
     "description": "${mod_description}",
-    "authors": [
-        "Polyfrost"
-    ],
     "contact": {
         "homepage": "https://polyfrost.org",
         "sources": "https://github.com/Polyfrost/Chatting",

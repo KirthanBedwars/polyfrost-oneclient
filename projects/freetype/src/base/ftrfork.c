@@ -1,22 +1,4 @@
-/****************************************************************************
- *
- * ftrfork.c
- *
- *   Embedded resource forks accessor (body).
- *
- * Copyright (C) 2004-2026 by
- * Masatake YAMATO and Redhat K.K.
- *
- * FT_Raccess_Get_HeaderInfo() and raccess_guess_darwin_hfsplus() are
- * derived from ftobjs.c.
- *
- * This file is part of the FreeType project, and may only be used,
- * modified, and distributed under the terms of the FreeType project
- * license, LICENSE.TXT.  By continuing to use, modify, or distribute
- * this file you indicate that you have read the license and
- * understand and accept it fully.
- *
- */
+
 
 /****************************************************************************
  * Development of the code in this file is support of

@@ -4,7 +4,6 @@ package dev.rdh.sarcio.util;
  * originates from lithium somewhere; costs a few integer ops
  * but fits in the cache which helps a lot
  *
- * @author coderbot16, jellysquid3
  */
 public final class CompactSineLUT {
 	private static final int[] TABLE = new int[16384 + 1];

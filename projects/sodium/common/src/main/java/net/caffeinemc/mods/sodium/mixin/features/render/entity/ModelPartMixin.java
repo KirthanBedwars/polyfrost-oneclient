@@ -31,7 +31,6 @@ public class ModelPartMixin {
     public float zRot;
 
     /**
-     * @author JellySquid
      * @reason Apply transform more quickly
      */
     @Overwrite

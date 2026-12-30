@@ -15,13 +15,12 @@ Note: This document does not cover the `State` API (in part because State V2 is 
       for V2, still to be decided).
       For something more detailed, take a look at the public members of the main file (and potentially other files) of
       State V2 [1].
-      V1 is similar but more messy, see [2] for an overview of differences.
+      V1 is similar but more messy.
       Though you will still need to look at various existing uses (outside of Elementa where backwards-compatibility
       complicates everything; would recommend the Wardrobe as it's the most recently written one and also uses the
       Layout DSL) to see something real.
 
 [1]: https://github.com/Polyfrost/Elementa/blob/feature/state-v2/src/main/kotlin/org/polyfrost/elementa/state/v2/state.kt
-[2]: https://github.com/EssentialGG/Elementa/pull/88#issue-1347835067
 
 ## Motivation
 

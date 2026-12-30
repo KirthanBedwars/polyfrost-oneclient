@@ -11,7 +11,6 @@ import java.nio.file.Path;
 import java.security.MessageDigest;
 
 /**
- * @author xtrm
  */
 public interface Store {
 
@@ -36,7 +35,6 @@ public interface Store {
     }
 
     /**
-     * @author xtrm
      */
     @FunctionalInterface
     interface ObjectSchema {

@@ -4,7 +4,6 @@
   "version": "${version}",
   "name": "BetterHurtCam",
   "description": "nohurtcam but better",
-  "authors": ["uku", "thecount"],
   "contact": {
     "homepage": "https://modrinth.com/mod/betterhurtcam",
     "sources": "https://github.com/uku3lig/betterhurtcam"
@@ -13,10 +12,16 @@
   "icon": "assets/betterhurtcam/icon.png",
   "environment": "client",
   "entrypoints": {
-    "client-init": ["net.uku3lig.betterhurtcam.BetterHurtCam"],
-    "modmenu": ["net.uku3lig.betterhurtcam.BetterHurtCamModMenu"]
+    "client-init": [
+      "net.uku3lig.betterhurtcam.BetterHurtCam"
+    ],
+    "modmenu": [
+      "net.uku3lig.betterhurtcam.BetterHurtCamModMenu"
+    ]
   },
-  "mixins": ["betterhurtcam.mixins.json"],
+  "mixins": [
+    "betterhurtcam.mixins.json"
+  ],
   "depends": {
     "minecraft": "1.8.9",
     "fabricloader": ">=0.19.3",

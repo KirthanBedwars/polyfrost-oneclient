@@ -12,7 +12,6 @@ import java.util.List;
 /**
  * Entry point for legacy stage0 wrappers that target the wrong class.
  *
- * @author xtrm
  * @since 1.1.0
  *
  * @see LegacyCapabilities

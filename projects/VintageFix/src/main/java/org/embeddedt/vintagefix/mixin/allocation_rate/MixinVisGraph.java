@@ -27,7 +27,6 @@ public abstract class MixinVisGraph {
     protected abstract int getNeighborIndexAtFace(int pos, EnumFacing facing);
 
     /**
-     * @author embeddedt
      * @reason use Fastutil objects to avoid integer boxing/unboxing, cache queue to avoid repeated capacity increase
      */
     @Overwrite

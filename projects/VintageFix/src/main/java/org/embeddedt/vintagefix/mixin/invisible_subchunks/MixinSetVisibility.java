@@ -17,7 +17,6 @@ public class MixinSetVisibility implements IPathingSetVisibility {
     private long bitField = 0;
 
     /**
-     * @author Michael Kreitzer
      * @reason This class is everything that is wrong with Java
      */
     @Overwrite
@@ -33,7 +32,6 @@ public class MixinSetVisibility implements IPathingSetVisibility {
     }
 
     /**
-     * @author Michael Kreitzer
      * @reason This class is everything that is wrong with Java
      */
     @Overwrite
@@ -43,7 +41,6 @@ public class MixinSetVisibility implements IPathingSetVisibility {
     }
 
     /**
-     * @author Michael Kreitzer
      * @reason This class is everything that is wrong with Java
      */
     @Overwrite

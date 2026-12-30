@@ -14,7 +14,6 @@ public class MixinBlock {
     private static final ThreadLocal<BlockPos.MutableBlockPos> VFIX$CURSOR = ThreadLocal.withInitial(BlockPos.MutableBlockPos::new);
 
     /**
-     * @author embeddedt
      * @reason avoid BlockPos allocation
      */
     @Redirect(method = "shouldSideBeRendered", at = @At(value = "INVOKE", target = "Lnet/minecraft/util/math/BlockPos;offset(Lnet/minecraft/util/EnumFacing;)Lnet/minecraft/util/math/BlockPos;"), require = 0)

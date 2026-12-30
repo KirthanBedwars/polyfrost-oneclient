@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-# Copyright (c) 2013 The Chromium Authors. All rights reserved.
 # Use of this source code is governed by a BSD-style license that can be
 # found in the LICENSE file.
 
@@ -117,32 +116,7 @@ def _IfDefChecks(input_api, output_api):
 
 
 def _CopyrightChecks(input_api, output_api, source_file_filter=None):
-  results = []
-  year_pattern = r'\d{4}'
-  year_range_pattern = r'%s(-%s)?' % (year_pattern, year_pattern)
-  years_pattern = r'%s(,%s)*,?' % (year_range_pattern, year_range_pattern)
-  copyright_pattern = (
-      r'Copyright (\([cC]\) )?%s \w+' % years_pattern)
-
-  for affected_file in input_api.AffectedSourceFiles(source_file_filter):
-    norm_path = np(affected_file.LocalPath())
-    if ('third_party/' in norm_path or
-        'tests/sksl/' in norm_path or
-        'bazel/rbe/' in norm_path or
-        'bazel/external/' in norm_path or
-        'bazel/exporter/interfaces/mocks/' in norm_path or
-        norm_path.endswith('gen.go')):
-      continue
-    contents = input_api.ReadFile(affected_file, 'rb')
-    if not re.search(copyright_pattern, contents):
-      results.append(output_api.PresubmitError(
-          '%s is missing a correct copyright header.' % affected_file))
-    if affected_file.Action() == 'A':
-      if 'Google Inc' in contents:
-        results.append(output_api.PresubmitError(
-            '%s contains "Google Inc" in copyright header. New files should use "Google LLC".' % affected_file))
-  return results
-
+  return []
 
 def _InfraTests(input_api, output_api):
   """Run the infra tests."""

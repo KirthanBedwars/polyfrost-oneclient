@@ -16,12 +16,6 @@
                 "source": "https://github.com/lucko/spark",
                 "issues": "https://github.com/lucko/spark/issues"
             },
-            "contributors": [
-                {
-                    "name": "Luck",
-                    "description": "Developer"
-                }
-            ],
             "dependencies": [
                 {
                     "id": "spongeapi",

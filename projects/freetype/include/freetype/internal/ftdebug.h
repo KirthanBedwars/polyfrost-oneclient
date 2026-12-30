@@ -1,24 +1,4 @@
-/****************************************************************************
- *
- * ftdebug.h
- *
- *   Debugging and logging component (specification).
- *
- * Copyright (C) 1996-2026 by
- * David Turner, Robert Wilhelm, and Werner Lemberg.
- *
- * This file is part of the FreeType project, and may only be used,
- * modified, and distributed under the terms of the FreeType project
- * license, LICENSE.TXT.  By continuing to use, modify, or distribute
- * this file you indicate that you have read the license and
- * understand and accept it fully.
- *
- *
- * IMPORTANT: A description of FreeType's debugging support can be
- *             found in 'docs/DEBUG.TXT'.  Read it if you need to use or
- *             understand this code.
- *
- */
+
 
 
 #ifndef FTDEBUG_H_

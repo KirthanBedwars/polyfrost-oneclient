@@ -7,7 +7,7 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
-// Ported from awruff's FPS mod with permission
+// Ported from a legacy FPS mod.
 @Mixin(TextureUtil.class)
 public abstract class TextureUtilMixin {
     @Inject(method = "setTextureFilter", at = @At("HEAD"))

@@ -9,7 +9,7 @@ type = "advanced"
 [overrides]
 name = "Smooth Skies"
 description = "Smooths out the skybox colors on far render distances and fixes some other skybox visual issues."
-authors = ["Microcontrollers"]
+authors = []
 icon = "https://cdn.modrinth.com/data/uvlgIwBD/ef58264c2e41ce607da6de486a86570eda9c74ab.png"
 
 [download]

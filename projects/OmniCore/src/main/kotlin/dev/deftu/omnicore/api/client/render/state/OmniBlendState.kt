@@ -15,7 +15,7 @@ import dev.deftu.omnicore.internal.client.render.state.BlendStateInternals
 //#endif
 
 /**
- * Adapted from EssentialGG UniversalCraft under LGPL-3.0
+ * Blend state helpers.
  * https://github.com/EssentialGG/UniversalCraft/blob/f4917e139b5f6e5346c3bafb6f56ce8877854bf1/LICENSE
  */
 public data class OmniBlendState(

@@ -5,7 +5,6 @@
  *   Generate feature registry data for gxv `feat' validator.
  *   This program is derived from gxfeatreg.c in gxlayout.
  *
- * Copyright (C) 2004-2026 by
  * Masatake YAMATO and Redhat K.K.
  *
  * This file may only be used,
@@ -24,7 +23,6 @@
  *   https://developer.apple.com/fonts/TrueType-Reference-Manual/RM09/AppendixF.html
  *   (body).
  *
- * Copyright 2003 by
  * Masatake YAMATO and Redhat K.K.
  *
  * This file may only be used,

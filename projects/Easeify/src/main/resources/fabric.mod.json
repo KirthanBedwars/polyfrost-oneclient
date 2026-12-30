@@ -4,12 +4,6 @@
   "version": "${version}",
   "name": "${name}",
   "description": "Ease your client-side Fabric experience!",
-  "authors": [
-    "W-OVERFLOW"
-  ],
-  "contributors": [
-    "Sk1er LLC for Patcher, which inspired many features of this mod."
-  ],
   "contact": {
     "homepage": "https://woverflow.cc",
     "issues": "https://github.com/W-OVERFLOW/Easeify/issues",

@@ -37,7 +37,6 @@ public abstract class ItemModelGeneratorMixin {
     }
 
     /**
-     * @author rdh
      * @reason vanilla's side spans leave gaps; replace them with one face per run of edge pixels
      */
     @Feature("bugfix.render.item_model_side_faces")

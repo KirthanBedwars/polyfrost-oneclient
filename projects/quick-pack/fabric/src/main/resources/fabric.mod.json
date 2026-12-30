@@ -4,9 +4,6 @@
 	"version": "${modVersion}",
 	"name": "quick-pack",
 	"description": "Improve datapack / resourcepack zip file loading times",
-	"authors": [
-		"Drex"
-	],
 	"license": "GPLv3",
 	"icon": "assets/quick-pack/icon.png",
 	"environment": "*",

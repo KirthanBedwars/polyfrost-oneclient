@@ -83,7 +83,6 @@ public class Lwjgl3Manager {
      * @param <T> The type of the class
      * @return An instance of the class
      *
-     * @author Deftu
      * @since 0.2.0
      */
     public static <T> T getIsolated(Class<T> clazz, String implementationName, Object... args) {

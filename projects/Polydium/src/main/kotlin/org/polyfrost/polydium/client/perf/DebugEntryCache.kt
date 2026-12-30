@@ -16,7 +16,7 @@ import net.minecraft.client.gui.components.debug.DebugScreenEntry
 //? if < 26.4
 //import net.minecraft.resources.Identifier
 
-// Ported from Argentum with permission from rdh
+// Ported from another rendering mod.
 object DebugEntryCache {
     private val INTERVAL_NANOS = Integer.getInteger("polydium.debugEntryCacheMs", 250) * 1_000_000L
 

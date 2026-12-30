@@ -9,7 +9,7 @@ type = "advanced"
 [overrides]
 name = "Sciophobia"
 description = "Customize Minecraft's text shadow rendering globally"
-authors = ["Microcontrollers"]
+authors = []
 icon = "https://cdn.modrinth.com/data/UlfKEvQE/49028eeb8085be1b8c8774dcef3025082c8d693f_96.webp"
 
 [download]

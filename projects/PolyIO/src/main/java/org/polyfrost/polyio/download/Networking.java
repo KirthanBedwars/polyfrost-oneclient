@@ -7,7 +7,6 @@ import java.net.URL;
 import java.net.URLConnection;
 
 /**
- * @author xtrm
  */
 class Networking {
 

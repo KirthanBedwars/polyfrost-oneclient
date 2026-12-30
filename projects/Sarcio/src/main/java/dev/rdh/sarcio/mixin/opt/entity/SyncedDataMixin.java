@@ -41,7 +41,6 @@ abstract class SyncedDataMixin {
 	}
 
 	/**
-	 * @author rdh
 	 * @reason ids are 0-31, so look entries up in an array instead of the boxed map
 	 */
 	@Feature("opt.synced_data_array")

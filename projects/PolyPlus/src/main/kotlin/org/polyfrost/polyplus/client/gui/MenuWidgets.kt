@@ -267,7 +267,7 @@ internal fun FooterBrandText(platform: String, fontSize: TextUnit = 13.sp, prima
     )
 }
 
-private const val COPYRIGHT_TEXT = "Copyright Mojang AB. Do not distribute!"
+private const val COPYRIGHT_TEXT = ""
 
 @Composable
 internal fun CopyrightText(

@@ -38,7 +38,6 @@ public abstract class PropertyEnumMixin<T extends Enum<T> & IStringSerializable>
     }
 
     /**
-     * @author asiekierka
      * @reason If the value classes are equal, we can skip checking all the entries in the maps.
      */
     @Redirect(method = "equals", at = @At(value = "INVOKE", target = "Ljava/util/Map;equals(Ljava/lang/Object;)Z", ordinal = 0), remap = false)
@@ -47,7 +46,6 @@ public abstract class PropertyEnumMixin<T extends Enum<T> & IStringSerializable>
     }
 
     /**
-     * @author embeddedt
      * @reason cache
      */
     @Overwrite(remap = false)

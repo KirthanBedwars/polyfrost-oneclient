@@ -2,7 +2,6 @@ package dev.deftu.omnicore.api.annotations
 
 /**
  * @since 0.14.0
- * @author Deftu
  */
 @MustBeDocumented
 @Retention(AnnotationRetention.SOURCE)
@@ -20,7 +19,6 @@ public annotation class VersionedOn(public val version: String)
 
 /**
  * @since 0.14.0
- * @author Deftu
  */
 @MustBeDocumented
 @Retention(AnnotationRetention.SOURCE)
@@ -38,7 +36,6 @@ public annotation class VersionedAbove(public val version: String)
 
 /**
  * @since 0.14.0
- * @author Deftu
  */
 @MustBeDocumented
 @Retention(AnnotationRetention.SOURCE)
@@ -56,7 +53,6 @@ public annotation class VersionedBelow(public val version: String)
 
 /**
  * @since 0.14.0
- * @author Deftu
  */
 @MustBeDocumented
 @Repeatable

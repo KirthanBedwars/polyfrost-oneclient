@@ -35,7 +35,6 @@ public abstract class MixinBlockModelShapes implements IBlockModelShapes {
     private static StateMapperHandler stateMapperHandler;
 
     /**
-     * @author embeddedt, Runemoro
      * @reason Don't get all models during init (with dynamic loading, that would
      * generate them all). Just store location instead.
      **/
@@ -61,7 +60,6 @@ public abstract class MixinBlockModelShapes implements IBlockModelShapes {
     }
 
     /**
-     * @author embeddedt, Runemoro
      * @reason Get the stored location for that state, and get the model from
      * that location from the model manager.
      **/

@@ -20,7 +20,6 @@ public interface VertexConsumerMixin {
 
     /**
      * @reason Avoid allocations
-     * @author JellySquid
      */
     @Overwrite
     default VertexConsumer addVertex(Matrix4fc matrix, float x, float y, float z) {
@@ -33,7 +32,6 @@ public interface VertexConsumerMixin {
 
     /**
      * @reason Avoid allocations
-     * @author JellySquid
      */
     @Overwrite
     default VertexConsumer setNormal(PoseStack.Pose pose, float x, float y, float z) {

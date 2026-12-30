@@ -18,7 +18,7 @@
           "desc": [
             "SkyOcean может изменять внешний вид предметов (или компонентов), например изменяя описание.",
             "",
-            "Если такое изменение присутствует в префиксе будет <color #355AA0>\uD83C\uDF0A</color> (или другой выбранный символ), это сделано для различения причин изменений, поэтому мы рекомендуем не выключать это."
+            "Если такое изменение присутствует в префиксе будет <color #355AA0>🌊</color> (или другой выбранный символ), это сделано для различения причин изменений, поэтому мы рекомендуем не выключать это."
           ]
         },
         "text_shadow": {
@@ -36,7 +36,7 @@
         "modify_indicator": {
           "@value": "Индикатор Изменений SkyOcean",
           "desc": [
-            "Предметы измененные или добавленные SkyOcean будут иметь индикатор (по стандарту <color #355AA0>\uD83C\uDF0A</color>) в имени.",
+            "Предметы измененные или добавленные SkyOcean будут иметь индикатор (по стандарту <color #355AA0>🌊</color>) в имени.",
             "Индикатор может быть изменен здесь."
           ],
           "prefix": "Префикс в имени",
@@ -477,10 +477,6 @@
                 }
               }
             }
-          },
-          "credits": {
-            "@value": "Автор Музыки",
-            "desc": "Фоновая музыка взята из <hover 'Нажмите чтобы посетить их сайт'><url 'https://noteblock.world'><color #6294FD>noteblock.world:</color></url></hover> <hover 'Нажмите чтобы посетить сайт песни'><url 'https://noteblock.world/song/bGGNXKGUKP'><color #4AE84A>Invincibility Theme - Super Mario Bros. by Sandriix701</color></url></hover>"
           }
         }
       },
@@ -1414,7 +1410,7 @@
           "desc": [
             "Сжимает установленные детали дрели в одну строку.",
             "",
-            "Пример: <green><hover show_text '<color #355AA0>\uD83C\uDF0A</color><aqua> Heated Divans Drill</aqua>",
+            "Пример: <green><hover show_text '<color #355AA0>🌊</color><aqua> Heated Divans Drill</aqua>",
             "<dark_gray>Breaking Power 10</dark_gray>",
             "",
             "<gray>Damage: <red>+75</red></gray>",
@@ -1492,7 +1488,7 @@
           "desc": [
             "Добавляет качество данжа в описании.",
             "",
-            "Пример: <green><hover '<color #355AA0>\uD83C\uDF0A</color> <gold>Smart Skeleton Master Leggings</gold>",
+            "Пример: <green><hover '<color #355AA0>🌊</color> <gold>Smart Skeleton Master Leggings</gold>",
             "<gray>Item Quality: <red>50<gray>/</gray>50</red></gray>",
             "<gray>Tier: <light_purple>8<gray>/</gray>10</light_purple></gray>",
             "<gray>Gear Score: <light_purple>555</light_purple> <dark_gray>(2543)</dark_gray></gray>",
@@ -1538,7 +1534,7 @@
           "desc": [
             "Сжимает шкалу меню SkyBlock уровня в одну строку, позволяя им вмещаться на маленький экран.",
             "",
-            "Пример: <green><hover '<color #355AA0>\uD83C\uDF0A</color> <dark_aqua>Dungeon Tasks</dark_aqua>",
+            "Пример: <green><hover '<color #355AA0>🌊</color> <dark_aqua>Dungeon Tasks</dark_aqua>",
             "<dark_gray>3 Tasks</dark_gray>",
             "",
             "<gray>All Dungeon related XP Tasks</gray>",
@@ -1682,14 +1678,6 @@
             "@value": "Время Анимации",
             "desc": "Изменяет время которое занимает анимация. (в секундах)"
           }
-        },
-        "credits": {
-          "@value": "Авторы",
-          "desc": [
-            "Гэмблинг Данжеон Сундуков воссоздан из 1.8 мода <hover 'Нажмите чтобы посетить их GitHub'><url 'https://github.com/Ev-Hoang/Bedrock-Chest-Case-Opening'><blue>Bedrock Chest Case Opening</blue></url></hover>.",
-            "",
-            "Текстуры слот машины созданы <hover 'Нажмите чтобы посетить её BlueSky'><url 'https://bsky.app/profile/vrachel.bsky.social'><color:#4FB1FF>rachel</color></url></hover>."
-          ]
         }
       },
       "hotkeys": {

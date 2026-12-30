@@ -69,7 +69,3 @@ These metrics include:
 As well as providing tick rate averages, spark can also **monitor individual ticks** - sending a report whenever a single tick's duration exceeds a certain threshold. This can be used to identify trends and the nature of performance issues, relative to other system or game events.
 
 For a comparison between spark, WarmRoast, Minecraft timings and other profiles, see this [page](https://spark.lucko.me/docs/misc/spark-vs-others) in the spark docs.
-
-## Credits
-
-spark is a fork of [WarmRoast](https://github.com/sk89q/WarmRoast).

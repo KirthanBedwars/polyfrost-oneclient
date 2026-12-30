@@ -15,7 +15,6 @@ import java.util.Scanner;
 import java.util.zip.GZIPInputStream;
 
 /**
- * @author xtrm
  * @since 0.0.1
  */
 public final class ArtifactMetadata {

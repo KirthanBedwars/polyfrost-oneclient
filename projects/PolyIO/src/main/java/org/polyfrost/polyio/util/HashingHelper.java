@@ -8,7 +8,6 @@ import java.nio.file.Path;
 import java.security.MessageDigest;
 
 /**
- * @author xtrm
  */
 public class HashingHelper {
 

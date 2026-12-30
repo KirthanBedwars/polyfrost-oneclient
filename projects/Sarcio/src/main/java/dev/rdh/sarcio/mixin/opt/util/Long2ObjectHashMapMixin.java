@@ -9,7 +9,6 @@ import org.spongepowered.asm.mixin.Overwrite;
 @Mixin(Long2ObjectHashMap.class)
 abstract class Long2ObjectHashMapMixin {
 	/**
-	 * @author embeddedt
 	 * @reason Use a better hash (from TMCW) that avoids collisions.
 	 */
 	@Overwrite

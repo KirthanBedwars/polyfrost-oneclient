@@ -9,7 +9,7 @@ type = "advanced"
 [overrides]
 name = "Better Night Vision"
 description = "Allows slight customization of the night vision effect, such as disabling it entirely and changing the warning flashing to be a smooth fade out."
-authors = ["Microcontrollers"]
+authors = []
 icon = "https://cdn.modrinth.com/data/CaQ3SZNi/9c1c8a46235aae5ca352a2ec9d945e762dfbb9bc_96.webp"
 
 [download]

@@ -203,7 +203,7 @@ async function verbalizeCrash(log: string): Promise<APIEmbedField[]> {
     return [
       {
         name: "Failed to parse crashes.json",
-        value: "Blame Wyvest",
+        value: "Blame a developer",
       },
     ];
   }

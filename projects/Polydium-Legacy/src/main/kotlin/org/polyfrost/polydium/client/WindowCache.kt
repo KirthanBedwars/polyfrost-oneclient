@@ -5,7 +5,7 @@ import net.minecraft.client.Minecraft
 import net.minecraft.client.gui.screens.Screen
 import net.minecraft.client.render.Window
 
-// Ported from awruff's FPS mod with permission
+// Ported from a legacy FPS mod.
 object WindowCache {
     private var window: Window? = null
     private var width = 0

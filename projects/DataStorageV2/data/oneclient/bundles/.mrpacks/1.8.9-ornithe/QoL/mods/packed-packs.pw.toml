@@ -9,7 +9,7 @@ type = "normal"
 [overrides]
 name = "Packed Packs"
 description = "Pack packs into profiles with multiple selection, drag and drop, and extended mouse and keyboard controls."
-authors = ["fishstiz"]
+authors = []
 icon = "https://raw.githubusercontent.com/awruff/packed_packs/mc/1.8.9/mod/common/src/main/resources/icon.png"
 
 [download]

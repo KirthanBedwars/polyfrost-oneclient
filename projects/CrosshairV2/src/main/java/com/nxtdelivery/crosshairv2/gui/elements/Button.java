@@ -17,7 +17,6 @@ import java.util.List;
  * Button API with support for custom textures, and checkbox-style GUI elements with text.
  * Part of my unreleased GUI library I have done some work on, quickGUI.
  *
- * @author nxtdaydelivery
  */
 @SuppressWarnings("unused")
 public class Button {

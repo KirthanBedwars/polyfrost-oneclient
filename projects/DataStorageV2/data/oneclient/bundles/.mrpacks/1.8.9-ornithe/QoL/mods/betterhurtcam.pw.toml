@@ -9,7 +9,7 @@ type = "normal"
 [overrides]
 icon = "https://raw.githubusercontent.com/Polyfrost/betterhurtcam/ornithe-1.8.9/src/main/resources/assets/betterhurtcam/icon.png"
 name = "BetterHurtCam"
-authors = ["uku", "thecount"]
+authors = []
 description = "Removes or reduces the screen shake when you take damage."
 
 [download]

@@ -93,7 +93,7 @@ object HypixelPackLoader {
         }.start()
     }
 
-    // Idek what the fuck mona wrote here
+    // Check this logic
     private fun InputStream.removeFirstDirectoryLayer(): InputStream {
         val input = Files.createTempFile("sbapi_", "_pack_in.zip")
         val output = Files.createTempFile("sbapi_", "_pack_out.zip")

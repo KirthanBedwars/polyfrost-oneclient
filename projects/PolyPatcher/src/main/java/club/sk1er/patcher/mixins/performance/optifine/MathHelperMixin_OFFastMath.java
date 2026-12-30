@@ -20,7 +20,6 @@ public class MathHelperMixin_OFFastMath {
     public static boolean fastMath;
 
     /**
-     * @author Wyvest
      * @reason Use a compact LUT for sine calculations
      */
     @Overwrite
@@ -29,7 +28,6 @@ public class MathHelperMixin_OFFastMath {
     }
 
     /**
-     * @author Wyvest
      * @reason Use a compact LUT for cosine calculations
      */
     @Overwrite

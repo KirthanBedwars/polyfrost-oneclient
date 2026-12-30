@@ -30,7 +30,6 @@ public class ItemModelMesherForgeMixin_FastUtil extends ItemModelMesher {
     final Map<Item, Int2ObjectMap<IBakedModel>> patcher$models = Maps.newIdentityHashMap();
 
     /**
-     * @author MicrocontrollersDev
      * @reason FastUtil
      */
     @Overwrite
@@ -40,7 +39,6 @@ public class ItemModelMesherForgeMixin_FastUtil extends ItemModelMesher {
     }
 
     /**
-     * @author MicrocontrollersDev
      * @reason FastUtil
      */
     @Overwrite
@@ -60,7 +58,6 @@ public class ItemModelMesherForgeMixin_FastUtil extends ItemModelMesher {
     }
 
     /**
-     * @author MicrocontrollersDev
      * @reason FastUtil
      */
     @Overwrite

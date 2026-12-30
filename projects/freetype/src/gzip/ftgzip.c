@@ -1,23 +1,4 @@
-/****************************************************************************
- *
- * ftgzip.c
- *
- *   FreeType support for .gz compressed files.
- *
- * This optional component relies on zlib.  It should mainly be used to
- * parse compressed PCF fonts, as found with many X11 server
- * distributions.
- *
- * Copyright (C) 2002-2026 by
- * David Turner, Robert Wilhelm, and Werner Lemberg.
- *
- * This file is part of the FreeType project, and may only be used,
- * modified, and distributed under the terms of the FreeType project
- * license, LICENSE.TXT.  By continuing to use, modify, or distribute
- * this file you indicate that you have read the license and
- * understand and accept it fully.
- *
- */
+
 
 
 #include <freetype/internal/ftmemory.h>

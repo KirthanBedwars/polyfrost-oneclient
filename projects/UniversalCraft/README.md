@@ -1,6 +1,6 @@
 Fork of UniversalCraft to add Legacy Fabric support.
 
-NOTE: We generally use [OmniCore](https://github.com/Deftu/OmniCore) instead of UC; this fork is mainly for maintaining mods still using EssentialGG's Elementa library. Please use OmniCore / PolyUI / OneConfig when possible!
+NOTE: This fork is mainly for maintaining mods still using the Elementa library. Please use a maintained library when possible!
 
 # UniversalCraft
 
@@ -11,13 +11,13 @@ It also features a "standalone" edition, which can run GUIs without Minecraft so
 UniversalCraft and not Minecraft directly.
 This can allow for a faster development loop (no need to wait a minute for Minecraft to start),
 automated testing without having to bootstrap a full Minecraft environment,
-and even development of completely standalone applications using the same toolkit (e.g. [Elementa]) as one is already
+and even development of completely standalone applications using the same toolkit as one is already
 familiar with from Minecraft development.
 See the `standalone/example/` folder for a fully functional example.
 
 ## Dependency
 
-It's recommended that you include [Essential](link eventually) instead of adding it yourself.
+It's recommended that you include a maintained library instead of adding it yourself.
 
 In your repository block, add:
 
@@ -142,4 +142,3 @@ tasks.reobfJar { dependsOn(tasks.shadowJar) }
 
 </details>
 
-[Elementa]: https://github.com/EssentialGG/Elementa

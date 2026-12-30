@@ -1,6 +1,6 @@
 package org.polyfrost.polydium.client
 
-// Ported from awruff's FPS mod with permission
+// Ported from a legacy FPS mod.
 object SentState {
     // Bumped when TextureUtil changes a filter behind AbstractTexture's back.
     @JvmField

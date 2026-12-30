@@ -39,7 +39,6 @@ import org.polyfrost.oneconfig.loader.utils.IOUtils;
 import org.polyfrost.oneconfig.loader.utils.XDG;
 
 /**
- * @author xtrm
  * @since 1.1.0
  */
 @Log4j2

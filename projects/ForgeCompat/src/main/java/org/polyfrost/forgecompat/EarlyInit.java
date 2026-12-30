@@ -53,7 +53,7 @@ public final class EarlyInit implements LanguageAdapter {
             "io.dogboy.serializationisbad.legacyforge.SerializationIsBadCoreMod", "serverlistbufferfixer", "simpletogglesprint", "sk1er_fullscreen",
             "text_overflow_scroll", "skyblocktweaks", "sbaunofficial", "skycofl", "skyguide", "skyhanni", "smooththirdpersoncamera",
             "stella", "titaniumrewrite", "toggle_perspective_fixed", "veloxcaelo", "viaforge", "waveycapes",
-            // Polyfrost, microcontrollers, SkyClient, Chromatic and OneClient mods with Fabric versions
+            // Polyfrost, SkyClient, Chromatic and OneClient mods with Fabric versions
             "20_20_20", "overflowanimations", "autorespawn", "autoskyblockrejoin", "behindyouv3", "betternightvision", "chatting",
             "colorsaturation", "crashpatch", "polycrosshair", "damagetint", "entityglow", "evergreenhud", "freelook",
             "glintcolorizer", "polyhitbox", "hybedwars", "hybridge", "hychatter", "hyinfo", "hylobby", "hytils-reborn",

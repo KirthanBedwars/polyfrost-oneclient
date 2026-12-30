@@ -11,10 +11,7 @@ import com.sun.jna.ptr.PointerByReference;
 import com.sun.jna.*;
 import com.sun.jna.ptr.LongByReference;
 
-/**
- * Taken from owo-lib under MIT License.
- * Source: <a href="https://github.com/wisp-forest/owo-lib/blob/f84ff73af2b5ce87525d5d0c9db46a91ff429aee/src/main/java/io/wispforest/owo/renderdoc/RenderdocLibrary.java">RenderdocLibrary.java</a>
- */
+
 interface RenderdocLibrary extends Library {
 
     int RENDERDOC_GetAPI(int version, PointerByReference out);

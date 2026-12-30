@@ -8,7 +8,6 @@ import java.io.IOException;
 import java.lang.reflect.Method;
 
 /**
- * @author xtrm
  * @since 0.1.0
  */
 public class CustomValueAccessor {

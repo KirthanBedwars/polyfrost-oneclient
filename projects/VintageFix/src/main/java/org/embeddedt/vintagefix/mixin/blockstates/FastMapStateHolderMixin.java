@@ -54,7 +54,6 @@ public abstract class FastMapStateHolderMixin implements FastMapStateHolder<IBlo
     /**
      * @reason This Mixin completely replaces the data structures initialized by this method, as the original ones waste
      * a lot of memory
-     * @author malte0811
      */
     @Overwrite
     public void buildPropertyValueTable(Map<Map<IProperty<?>, Comparable<?>>, IBlockState> states) {
@@ -102,7 +101,6 @@ public abstract class FastMapStateHolderMixin implements FastMapStateHolder<IBlo
     }
 
     /**
-     * @author embeddedt
      * @reason states are unique, no need to waste time hashing the map
      */
     @Overwrite(remap = false)

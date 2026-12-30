@@ -5,9 +5,6 @@
     "version": "${mod_version}",
     "description": "Adds in a load of customization to a few native UI elements such as the bossbar, scoreboard, etc.",
     "icon": "assets/vanillahud/icon.png",
-    "authors": [
-        "Polyfrost"
-    ],
     "contact": {
         "homepage": "https://polyfrost.org",
         "sources": "https://github.com/Polyfrost/VanillaHUD",

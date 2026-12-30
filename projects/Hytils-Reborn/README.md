@@ -17,7 +17,7 @@
 
 Hytils Reborn is a quality of life mod for [Hypixel](https://hypixel.net). It doesn't do anything on other servers.
 
-Hytils Reborn started as a fork of [Hytilities](https://github.com/Sk1erLLC/Hytilities) by Sk1er LLC.
+Hytils Reborn started as a fork of an earlier utility mod.
 
 ### Automatic messages
 

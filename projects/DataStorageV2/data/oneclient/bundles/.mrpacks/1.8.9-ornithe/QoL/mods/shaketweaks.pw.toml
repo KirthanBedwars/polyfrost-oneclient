@@ -9,7 +9,7 @@ type = "advanced"
 [overrides]
 name = "Shake Tweaks"
 description = "Small tweaks to the shake effect of the screen and hand!"
-authors = ["Microcontrollers"]
+authors = []
 icon = "https://cdn.modrinth.com/data/plzVz20Z/eb805bf9cd46ebf3a7c860120e50c923240a3530.png"
 
 [download]

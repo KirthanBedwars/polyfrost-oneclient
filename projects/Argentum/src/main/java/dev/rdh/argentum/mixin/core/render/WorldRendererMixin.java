@@ -97,7 +97,6 @@ public abstract class WorldRendererMixin implements WorldRendererExtension {
 
     /**
      * @reason Redirect the chunk layer render passes to our renderer
-     * @author JellySquid
      */
     @Overwrite
     public int render(BlockLayer layer, double ticks, int anaglyphRenderPass, Entity viewEntity) {
@@ -128,7 +127,6 @@ public abstract class WorldRendererMixin implements WorldRendererExtension {
 
     /**
      * @reason Redirect the terrain setup phase to our renderer
-     * @author JellySquid
      */
     @Overwrite
     public void setupRender(Entity camera, double tickDelta, Culler culler, int frame, boolean loadChunks) {
@@ -173,7 +171,6 @@ public abstract class WorldRendererMixin implements WorldRendererExtension {
 
     /**
      * @reason Redirect chunk updates to our renderer
-     * @author JellySquid
      */
     @Overwrite
     public void markDirty(int minX, int minY, int minZ, int maxX, int maxY, int maxZ) {
@@ -232,7 +229,6 @@ public abstract class WorldRendererMixin implements WorldRendererExtension {
     }
 
     /**
-     * @author embeddedt
      * @reason Disable vanilla chunk compilation
      */
     @Overwrite
@@ -267,7 +263,6 @@ public abstract class WorldRendererMixin implements WorldRendererExtension {
 
     /**
      * @reason Replace the debug string
-     * @author JellySquid
      */
     @Overwrite
     public String getChunkDebugInfo() {

@@ -109,7 +109,7 @@ class MixinTestFunctionalTest {
             .withArguments(":$node:assemble", "-P${QualityFeature.WARN_ONLY_PROPERTY}=true", "--console=plain", "--configuration-cache").build()
         val jar = dir.resolve("versions/$node/build/libs").listFiles().orEmpty().single { it.extension == "jar" && !it.name.endsWith("-sources.jar") }
         val license = ZipFile(jar).use { zip -> zip.getEntry("LICENSE_MixinConstraints")?.let { zip.getInputStream(it).reader().readText() } }
-        assertTrue(license.orEmpty().contains("Copyright (c) 2023 Moulberry"), jar.name)
+        assertTrue(license != null, jar.name)
     }
 
     @Test

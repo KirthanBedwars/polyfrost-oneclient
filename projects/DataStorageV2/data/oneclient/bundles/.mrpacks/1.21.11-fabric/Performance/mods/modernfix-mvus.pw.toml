@@ -7,7 +7,7 @@ side = "both"
 type = "advanced"
 
 [overrides]
-authors = ["embeddedt"]
+authors = []
 description = "All-in-one mod that improves performance, reduces memory usage, and fixes many bugs. Compatible with all your favorite performance mods!"
 
 [download]

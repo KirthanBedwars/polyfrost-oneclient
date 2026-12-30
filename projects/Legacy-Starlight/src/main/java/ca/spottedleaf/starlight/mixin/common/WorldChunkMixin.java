@@ -162,7 +162,6 @@ public abstract class WorldChunkMixin implements ExtendedChunk {
 
     /**
      * @reason Only the height map half of this is still needed, the sky light is handled by starlight
-     * @author Spottedleaf
      */
     @Overwrite
     public void populateHeightMap() {
@@ -190,7 +189,6 @@ public abstract class WorldChunkMixin implements ExtendedChunk {
 
     /**
      * @reason Only the height map half of this is still needed, the sky light is handled by starlight
-     * @author Spottedleaf
      */
     @Overwrite
     private void updateHeightMap(final int localX, final int y, final int localZ) {
@@ -212,14 +210,12 @@ public abstract class WorldChunkMixin implements ExtendedChunk {
 
     /**
      * @reason Vanilla sky light gap checks are replaced by starlight
-     * @author Spottedleaf
      */
     @Overwrite
     private void recheckGap(final int localX, final int localZ) {}
 
     /**
      * @reason Read light from starlight
-     * @author Spottedleaf
      */
     @Overwrite
     public int getLight(final LightType type, final BlockPos pos) {
@@ -231,7 +227,6 @@ public abstract class WorldChunkMixin implements ExtendedChunk {
 
     /**
      * @reason Read light from starlight
-     * @author Spottedleaf
      */
     @Overwrite
     public int getLight(final BlockPos pos, final int ambientDarkness) {
@@ -245,14 +240,12 @@ public abstract class WorldChunkMixin implements ExtendedChunk {
 
     /**
      * @reason Only starlight writes light. Vanilla would also create an empty section here
-     * @author Spottedleaf
      */
     @Overwrite
     public void setLight(final LightType type, final BlockPos pos, final int light) {}
 
     /**
      * @reason Chunks are lit by starlight when they load
-     * @author Spottedleaf
      */
     @Overwrite
     public void populateLight() {
@@ -262,7 +255,6 @@ public abstract class WorldChunkMixin implements ExtendedChunk {
 
     /**
      * @reason Chunk edges are checked by starlight when a chunk is lit
-     * @author Spottedleaf
      */
     @Overwrite
     public void checkBorderLight() {}

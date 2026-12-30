@@ -1,23 +1,4 @@
-/****************************************************************************
- *
- * ftmac.c
- *
- *   Mac FOND support.  Written by just@letterror.com.
- * Heavily modified by mpsuzuki, George Williams, and Sean McBride.
- *
- * This file is for Mac OS X only; see builds/mac/ftoldmac.c for
- * classic platforms built by MPW.
- *
- * Copyright (C) 1996-2026 by
- * Just van Rossum, David Turner, Robert Wilhelm, and Werner Lemberg.
- *
- * This file is part of the FreeType project, and may only be used,
- * modified, and distributed under the terms of the FreeType project
- * license, LICENSE.TXT.  By continuing to use, modify, or distribute
- * this file you indicate that you have read the license and
- * understand and accept it fully.
- *
- */
+
 
 
   /*

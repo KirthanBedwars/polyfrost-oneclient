@@ -8,7 +8,7 @@ type = "normal"
 
 [overrides]
 name = "SoundFix"
-authors = ["moehreag"]
+authors = []
 description = "Backports the entire new Sound System"
 icon = "https://raw.githubusercontent.com/saadndm/soundfix/ornithe/1.8.9/src/main/resources/assets/soundfix/icon.png"
 

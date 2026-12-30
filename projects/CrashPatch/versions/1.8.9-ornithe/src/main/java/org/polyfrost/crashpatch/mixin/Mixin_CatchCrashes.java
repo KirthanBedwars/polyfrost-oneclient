@@ -47,7 +47,6 @@ import java.util.concurrent.FutureTask;
 /**
  * Runs the game loop itself so that crashes show CrashPatch's screen and the game keeps going.
  *
- * @author Runemoro
  */
 @Mixin(value = Minecraft.class, priority = -9000)
 public abstract class Mixin_CatchCrashes {

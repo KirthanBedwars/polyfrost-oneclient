@@ -8,7 +8,7 @@ type = "normal"
 
 [overrides]
 name = "Better Cloaks"
-authors = ["Deftu"]
+authors = []
 description = "Makes capes move like cloth, shows capes from other cape services, and adds an in-game cape editor."
 icon = "https://raw.githubusercontent.com/Deftu/BetterCloaks/main/src/main/resources/assets/bettercloaks/logo.png"
 

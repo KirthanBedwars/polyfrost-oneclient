@@ -5,12 +5,6 @@
 Sodium is a powerful rendering engine and optimization mod for the Minecraft client which improves frame rates and reduces
 micro-stutter, while fixing many graphical issues in Minecraft.
 
-**This mod is the result of thousands of hours of development, and is made possible thanks to players like you.** If you
-would like to show a token of your appreciation for my work, and help support the development of Sodium in the process,
-then consider [buying me a coffee](https://caffeinemc.net/donate).
-
-<a href="https://caffeinemc.net/donate"><img src="https://storage.ko-fi.com/cdn/kofi2.png?v=3" width="180"/></a>
-
 ---
 
 ### 📥 Downloads
@@ -26,25 +20,25 @@ We also provide bleeding-edge builds ("nightlies") which are useful for testing 
 packaged into a release. These builds are primarily intended for other mod developers and users with expert skills, and do
 not come with any support or warranty.
 
-For a complete listing of available nightly builds, please see [the wiki page](https://github.com/CaffeineMC/sodium/wiki/Nightly-Builds). We also have a Maven repository for including Sodium in your development workspace or build process, for which you can also find [documentation on our wiki](https://github.com/CaffeineMC/sodium/wiki/CaffeineMC-Maven-&-Config-API).
+For a complete listing of available nightly builds, please see the project wiki. We also have a Maven repository for including Sodium in your development workspace or build process, for which you can also find the project wiki.
 
 ### 🖥️ Installation
 
 Since the release of Sodium 0.6.0, both the _Fabric_ and _NeoForge_ mod loaders are supported. We generally recommend
 that new users prefer to use the _Fabric_ mod loader, since it is more lightweight and stable (for the time being.)
 
-For more information about downloading and installing the mod, please refer to our [Installation Guide](https://github.com/CaffeineMC/sodium/wiki/Installation).
+For more information about downloading and installing the mod, please refer to our installation guide.
 
 ### 🙇 Getting Help
 
 For technical support (including help with mod installation problems and game crashes), please use our
-[official Discord server](https://caffeinemc.net/discord).
+community Discord.
 
 ### 📬 Reporting Issues
 
 If you do not need technical support and would like to report an issue (bug, crash, etc.) or otherwise request changes
 (for mod compatibility, new features, etc.), then we encourage you to open an issue on the
-[project issue tracker](https://github.com/CaffeineMC/sodium/issues).
+project issue tracker.
 
 Please note that while the issue tracker is open to feature requests, development is primarily focused on
 improving compatibility, performance, and finishing any unimplemented features necessary for parity with
@@ -52,7 +46,7 @@ the vanilla renderer.
 
 ### 💬 Join the Community
 
-We have an [official Discord community](https://caffeinemc.net/discord) for all of our projects. By joining, you can:
+We have an community Discord for all of our projects. By joining, you can:
 - Get installation help and technical support for all of our mods
 - Get the latest updates about development and community events
 - Talk with and collaborate with the rest of our team

@@ -4,10 +4,6 @@
   "version": "${version}",
   "name": "Spice",
   "description": "optimization & qol mod for minecraft 1.8 and 1.12",
-  "authors": [
-    "Polyfrost",
-    "zani"
-  ],
   "contact": {
     "homepage": "https://github.com/Polyfrost/Spice#readme",
     "sources": "https://github.com/Polyfrost/Spice"

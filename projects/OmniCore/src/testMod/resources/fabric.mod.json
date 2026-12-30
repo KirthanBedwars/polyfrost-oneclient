@@ -5,9 +5,6 @@
     "version": "1.0.0",
     "description": "A test mod for testing purposes.",
     "environment": "*",
-    "authors": [
-        "Deftu"
-    ],
     "depends": {
         "fabricloader": "*"
     },

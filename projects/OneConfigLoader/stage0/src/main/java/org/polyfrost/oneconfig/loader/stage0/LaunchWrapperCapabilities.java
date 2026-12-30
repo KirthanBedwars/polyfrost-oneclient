@@ -13,7 +13,6 @@ import org.polyfrost.oneconfig.loader.base.Capabilities;
  * @see LaunchWrapperRuntimeAccess
  * @see LaunchWrapperGameMetadata
  *
- * @author xtrm
  * @since 1.1.0
  */
 @Getter

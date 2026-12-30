@@ -37,7 +37,6 @@ public abstract class MixinChunkCache {
     protected Chunk[][] chunkArray;
 
     /**
-     * @author embeddedt
      * @reason reduce BlockPos allocations when checking neighbor brightness
      */
     @Overwrite

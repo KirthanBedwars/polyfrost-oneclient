@@ -11,7 +11,6 @@ import org.spongepowered.asm.mixin.Overwrite;
 @ClientOnlyMixin
 public class MixinBiomeColorHelper {
     /**
-     * @author embeddedt
      * @reason reduce object allocation spam
      */
     @Overwrite

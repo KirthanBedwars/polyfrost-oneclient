@@ -20,33 +20,22 @@ export const EmbedStyles = {
 } satisfies Record<string, EmbedStyleData>;
 
 export const CommonDevs = {
-  Amber: {
-    displayName: 'Amber',
-    githubUsername: 'kathund',
+  Maintainer: {
+    displayName: 'Maintainer',
+    githubUsername: '',
     type: 'Maintainer',
-    avatarURL: 'https://kathund.dev/kathund.png',
-    discord: { username: 'amber.rip', id: '1276524855445164098' },
-    note: ':purple_heart:'
+    avatarURL: '',
+    discord: { username: '', id: '' },
+    note: ''
   },
-  Wyvest: {
-    displayName: 'Wyvest',
-    githubUsername: 'Wyvest',
-    type: 'Contributor',
-    avatarURL: 'https://cdn.discordapp.com/avatars/647041687541121044/f8c7038ccdac490b676281bba2793670.png?size=4096',
-    discord: { username: 'wyvest', id: '647041687541121044' }
-  },
-  Deftu: {
-    displayName: 'Deftu',
-    githubUsername: 'Deftu',
-    type: 'Contributor',
-    avatarURL: 'https://cdn.discordapp.com/avatars/982012892285128845/46eebaf733b7074ef0324bfb94f9e3e5.png?size=4096',
-    discord: { username: 'deftu', id: '982012892285128845' }
+  Contributor: {
+    displayName: 'Contributor',
+    githubUsername: '',
+    type: 'Contributor'
   }
 } satisfies Record<string, DevData>;
 
-export const MiscCredits: CreditData[] = [
-  { name: 'discord.js', description: 'Handles the discord part of this project', link: 'discord.js.org' }
-];
+export const MiscCredits: CreditData[] = [];
 
 export function parseMiscCredit({ name, description, link }: CreditData): string {
   return `- **[${name}](<https://${link}>):** ${description}`;

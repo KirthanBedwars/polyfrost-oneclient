@@ -11,7 +11,7 @@ memory usage optimizations, bugfixes, and general tweaks, driven by real profili
 - **Bugfixes**: fixes for long-standing vanilla bugs in rendering, entities, sounds, GUIs, and more
 - **Tweaks**: faster server list pinging, and the option to hide the Realms button
 - **Full list**: every change is described in [FEATURES.md](FEATURES.md)
-- **Config**: Options are under `config/sarcio.json`, and with [Argentum](https://github.com/QuicksilverMC/Argentum), they're also in the video settings menu.
+- **Config**: Options are under `config/sarcio.json`, and compatible rendering mods can also surface them in the video settings menu.
 
 ## Disabling features from another mod
 

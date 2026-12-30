@@ -5,10 +5,6 @@
   "icon": "icon.png",
   "version": "${mod_version}",
   "description": "",
-  "authors": [
-    "PolyFrost",
-    "DeDiamondPro"
-  ],
   "contact": {
     "homepage": "https://github.com/Polyfrost/PolyWeather",
     "sources": "https://github.com/Polyfrost/PolyWeather",

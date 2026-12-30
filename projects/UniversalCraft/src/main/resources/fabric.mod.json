@@ -4,16 +4,15 @@
   "name": "UniversalCraft",
   "version": "${version}",
   "environment": "*",
-  "authors": [
-    "Sk1erLLC"
-  ],
   "depends": {
     "fabricloader": "*"
   },
   "description": "UniversalCraft",
   "custom": {
     "modmenu": {
-      "badges": [ "library" ]
+      "badges": [
+        "library"
+      ]
     }
   }
 }

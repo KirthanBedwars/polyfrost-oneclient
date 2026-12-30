@@ -1061,7 +1061,7 @@ mod tests {
 				"id": "sodium",
 				"name": "Sodium",
 				"description": "A modern\n  rendering engine",
-				"authors": ["JellySquid", {"name": "Someone", "contact": {}}],
+				"authors": [{"name": "Someone", "contact": {}}],
 				"icon": "assets/sodium/icon.png"
 			}"#,
         )

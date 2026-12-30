@@ -687,7 +687,7 @@
     },
     {
       "fixtype": 2,
-      "fix": "Sk1er API appears to be down.\nWith all due respect, please try again in five minutes.",
+      "fix": "The mod API appears to be down.\nWith all due respect, please try again in five minutes.",
       "causes": [
         {
           "method": "contains",

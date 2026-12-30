@@ -1,23 +1,3 @@
-# FindBrotliDec.cmake
-#
-# Copyright (C) 2019-2026 by
-# David Turner, Robert Wilhelm, and Werner Lemberg.
-#
-# Written by Werner Lemberg <wl@gnu.org>
-#
-# This file is part of the FreeType project, and may only be used, modified,
-# and distributed under the terms of the FreeType project license,
-# LICENSE.TXT.  By continuing to use, modify, or distribute this file you
-# indicate that you have read the license and understand and accept it
-# fully.
-#
-#
-# Try to find libbrotlidec include and library directories.
-#
-# If found, the following variables are set.
-#
-#   BROTLIDEC_INCLUDE_DIRS
-#   BROTLIDEC_LIBRARIES
 
 find_package(PkgConfig QUIET)
 

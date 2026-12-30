@@ -1,22 +1,4 @@
-/****************************************************************************
- *
- * ttsbit.c
- *
- *   TrueType and OpenType embedded bitmap support (body).
- *
- * Copyright (C) 2005-2026 by
- * David Turner, Robert Wilhelm, and Werner Lemberg.
- *
- * Copyright 2013 by Google, Inc.
- * Google Author(s): Behdad Esfahbod.
- *
- * This file is part of the FreeType project, and may only be used,
- * modified, and distributed under the terms of the FreeType project
- * license, LICENSE.TXT.  By continuing to use, modify, or distribute
- * this file you indicate that you have read the license and
- * understand and accept it fully.
- *
- */
+
 
 
 #include <freetype/internal/ftdebug.h>

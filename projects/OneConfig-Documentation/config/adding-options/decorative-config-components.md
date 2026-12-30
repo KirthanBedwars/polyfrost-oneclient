@@ -63,7 +63,7 @@ public static boolean ignored2; // Useless. Java limitations with @annotation.
 
 ### Descriptions
 
-TBD. [nextdaydelivery](https://app.gitbook.com/u/1x0TONidc5SHDNY3bD4rdAznn0P2 "mention")
+TBD.
 
 ### When to use an info line over a description
 

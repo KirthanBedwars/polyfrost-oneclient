@@ -5,7 +5,6 @@ import lombok.experimental.Delegate;
 import net.fabricmc.loader.api.metadata.ModMetadata;
 
 /**
- * @author xtrm
  * @since 0.1.0
  */
 @RequiredArgsConstructor

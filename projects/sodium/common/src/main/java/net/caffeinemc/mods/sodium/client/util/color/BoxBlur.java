@@ -70,7 +70,6 @@ public class BoxBlur {
      * Pre-computes a multiplier that can be used to avoid costly division when averaging the color data in the
      * sliding window.
      * @param size The size of the rolling window
-     * @author 2No2Name
      */
     private static int getAveragingMultiplier(int size) {
         return Mth.ceil((1L << 24) / (double) size);
@@ -80,7 +79,6 @@ public class BoxBlur {
      * Calculates the average color within the sliding window using the pre-computed constant.
      * @param multiplier The pre-computed constant provided by {@link BoxBlur#getAveragingMultiplier(int)} for a window
      *                   of the given size
-     * @author 2No2Name
      */
     public static int averageRGB(int red, int green, int blue, int multiplier) {
         int value = 0xFF << 24; // Alpha is constant (fully opaque)

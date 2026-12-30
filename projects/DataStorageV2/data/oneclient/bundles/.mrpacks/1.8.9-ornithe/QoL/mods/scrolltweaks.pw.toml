@@ -9,7 +9,7 @@ type = "advanced"
 [overrides]
 name = "Scroll Tweaks"
 description = "Customizable hotbar scrolling"
-authors = ["Microcontrollers"]
+authors = []
 icon = "https://cdn.modrinth.com/data/8MEn1Qsz/2f09ac8558458d122825a20edc33dcdc9d60abd0_96.webp"
 
 [download]

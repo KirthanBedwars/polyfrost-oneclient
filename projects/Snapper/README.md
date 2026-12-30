@@ -34,9 +34,6 @@ With Snapper, you can:
 
 ## ➕ Details
 
-Special thanks to our quality assurance team:
-- [Blurryface](https://blurry.gay)
-- [ThinkSeal](https://github.com/thinkseal)
 
 ---
 

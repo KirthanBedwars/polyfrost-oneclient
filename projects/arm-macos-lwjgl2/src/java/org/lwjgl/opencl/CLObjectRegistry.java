@@ -5,7 +5,6 @@ import org.lwjgl.LWJGLUtil;
 /**
  * A CLObjectChild container.
  *
- * @author Spasi
  */
 class CLObjectRegistry<T extends CLObjectChild> {
 

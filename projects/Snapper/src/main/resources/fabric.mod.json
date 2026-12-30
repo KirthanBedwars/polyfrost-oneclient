@@ -4,11 +4,6 @@
 	"version": "${mod_version}",
 	"name": "Snapper",
 	"description": "Screenshots, made simple.",
-	"authors": [
-		"WorldWidePixel",
-		"CallMeEcho",
-		"hama"
-	],
 	"contact": {
 		"homepage": "https://spiritstudios.dev",
 		"sources": "https://github.com/SpiritGameStudios/Snapper",

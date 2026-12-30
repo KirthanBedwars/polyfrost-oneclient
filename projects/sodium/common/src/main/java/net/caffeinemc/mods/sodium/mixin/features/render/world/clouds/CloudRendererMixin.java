@@ -44,7 +44,6 @@ public abstract class CloudRendererMixin {
     }
 
     /**
-     * @author IMS
      * @reason Optimize cloud meshing
      */
     @Overwrite

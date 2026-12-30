@@ -5,7 +5,6 @@ description = "Animation APIs for Freya"
 edition = "2024"
 readme = "../../README.md"
 license = "MIT"
-authors = ["Marc Espín <mespinsanz@gmail.com>"]
 homepage = "https://github.com/freya-rs/freya"
 repository = "https://github.com/freya-rs/freya"
 keywords = ["freya"]

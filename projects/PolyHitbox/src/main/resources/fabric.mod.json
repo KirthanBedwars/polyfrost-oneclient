@@ -4,9 +4,6 @@
     "name": "${mod_name}",
     "version": "${mod_version}",
     "description": "Highly customizable entity hitbox visualization for PvP.",
-    "authors": [
-        "Polyfrost"
-    ],
     "contact": {
         "homepage": "https://polyfrost.org",
         "sources": "https://github.com/Polyfrost/PolyHitbox",

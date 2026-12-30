@@ -22,7 +22,6 @@ public class MathHelperMixin_CompactLUT {
     }
 
     /**
-     * @author Wyvest
      * @reason Use a compact LUT for sine calculations
      */
     @Overwrite
@@ -31,7 +30,6 @@ public class MathHelperMixin_CompactLUT {
     }
 
     /**
-     * @author Wyvest
      * @reason Use a compact LUT for cosine calculations
      */
     @Overwrite

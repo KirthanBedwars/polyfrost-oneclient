@@ -22,7 +22,6 @@ import java.util.function.Consumer;
 @Mixin(ScreenshotRecorder.class)
 public abstract class ScreenshotRecorderMixin {
     /**
-     * @author hama
      * @reason check if panorama file exists before writing to it
      */
     @SuppressWarnings("ResultOfMethodCallIgnored")

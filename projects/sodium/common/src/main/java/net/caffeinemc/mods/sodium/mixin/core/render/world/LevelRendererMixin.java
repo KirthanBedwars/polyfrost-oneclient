@@ -112,7 +112,6 @@ public abstract class LevelRendererMixin implements LevelRendererExtension {
 
     /**
      * @reason Redirect the check to our renderer
-     * @author JellySquid
      */
     @Overwrite
     public boolean hasRenderedAllSections() {
@@ -131,7 +130,6 @@ public abstract class LevelRendererMixin implements LevelRendererExtension {
 
     /**
      * @reason Redirect to our renderer
-     * @author IMS
      */
     @Overwrite
     public ChunkSectionsToRender prepareChunkRenders(Matrix4fc matrix4fc) {
@@ -171,7 +169,6 @@ public abstract class LevelRendererMixin implements LevelRendererExtension {
 
     /**
      * @reason Redirect chunk updates to our renderer
-     * @author JellySquid
      */
     @Overwrite
     public boolean isSectionCompiledAndVisible(BlockPos pos) {
@@ -203,7 +200,6 @@ public abstract class LevelRendererMixin implements LevelRendererExtension {
 
     /**
      * @reason Allow control of the texture filtering mode
-     * @author pajic
      */
     @Redirect(
             method = "lambda$addMainPass$0",

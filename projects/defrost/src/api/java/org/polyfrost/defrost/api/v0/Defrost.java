@@ -9,7 +9,6 @@ import java.util.ServiceLoader;
 /**
  * API Package marker.
  *
- * @author xtrm
  * @since 0.0.1
  */
 public interface Defrost {
@@ -23,7 +22,6 @@ public interface Defrost {
 }
 
 /**
- * @author xtrm
  * @since 0.0.1
  */
 class InstanceProvider {

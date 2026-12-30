@@ -4,9 +4,6 @@
     "version": "${mod_version}",
     "name": "${mod_name}",
     "description": "${mod_description}",
-    "authors": [
-        "Polyfrost"
-    ],
     "license": "PolyForm-Shield-1.0.0",
     "contact": {
         "sources": "https://github.com/Polyfrost/Polydium",

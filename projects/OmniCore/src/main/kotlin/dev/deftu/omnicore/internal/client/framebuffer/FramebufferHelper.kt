@@ -13,7 +13,6 @@ import org.lwjgl.opengl.GL30
  * Calls [FramebufferInternals] functions internally where appropriate.
  *
  * @since 1.0.0
- * @author Deftu
  */
 @ApiStatus.Internal
 public object FramebufferHelper {

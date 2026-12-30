@@ -7,7 +7,7 @@ import org.polyfrost.polydium.client.perf.ParticleSectionVisibility;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Unique;
 
-// Ported from Argentum (ParticleMixin) with permission from rdh
+// Ported from another rendering mod.
 @AllowInjector.DuckInterface(reason = "Mixin can stand down at runtime; callers check instanceof, which injection makes always true")
 @Mixin(SingleQuadParticle.class)
 public class MixinParticleSectionTick implements ParticleSectionVisibility.Access {

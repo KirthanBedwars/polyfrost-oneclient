@@ -21,7 +21,6 @@ public abstract class ChatStyleMixin_ModifyHoverEvent {
     @Shadow private ClickEvent chatClickEvent;
 
     /**
-     * @author asbyth
      * @reason Modify hover components with a click action to append what will happen on click
      */
     @Overwrite

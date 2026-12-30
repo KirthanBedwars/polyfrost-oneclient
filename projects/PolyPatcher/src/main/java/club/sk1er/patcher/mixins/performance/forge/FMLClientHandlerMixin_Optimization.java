@@ -21,7 +21,6 @@ public class FMLClientHandlerMixin_Optimization {
     private static final CharMatcher patcher$DISALLOWED_CHAR_MATCHER = CharMatcher.anyOf(FontRendererHook.characterDictionary).negate();
 
     /**
-     * @author LlamaLad7
      * @reason Performance improvement
      */
     @Overwrite(remap = false)

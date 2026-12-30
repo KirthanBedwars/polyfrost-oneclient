@@ -13,7 +13,6 @@ import org.spongepowered.asm.mixin.Overwrite;
 public abstract class MixinModelLoaderRegistry {
 
     /**
-     * @author embeddedt, Runemoro
      * @reason Model loading and caching code has been moved to DynamicModelProvider.
      */
     @Overwrite(remap = false)

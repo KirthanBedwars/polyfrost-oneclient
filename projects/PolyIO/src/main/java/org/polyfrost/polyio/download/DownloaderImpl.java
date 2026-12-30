@@ -23,7 +23,6 @@ import java.util.function.Supplier;
 /**
  * A lightweight and simple download management implementation.
  *
- * @author xtrm
  */
 public class DownloaderImpl implements Downloader {
 

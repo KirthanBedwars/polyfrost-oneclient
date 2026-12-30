@@ -1,7 +1,3 @@
-<a href="https://ko-fi.com/imtoggle" target="_blank">
-  <img alt="kofi-singular-alt" height="56" src="https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/donate/kofi-singular-alt_vector.svg">
-</a>
-
 <a href="https://modrinth.com/mod/oneconfig" target="_blank">
   <img alt="oneconfig" height="56" src="https://polyfrost.org/media/branding/badges/badge_1.svg">
 </a>
@@ -22,25 +18,25 @@ This client-side mod changes hitbox and nametag background color based on entity
 
 ## Compatible Mods
 
-- [PolyHitbox](https://modrinth.com/mod/hitbox) by the Polyfrost Team
-- [PolyNametag](https://modrinth.com/mod/polynametag) by the Polyfrost Team
+- [PolyHitbox](https://modrinth.com/mod/hitbox)
+- [PolyNametag](https://modrinth.com/mod/polynametag)
 
-[**Create issues here for more version/mod support!**](https://github.com/ImToggle/TeamColors/issues)
+issues page
 
 ## Screenshots
 
 Global Settings
 
-![Config Menu](https://github.com/ImToggle/TeamColors/blob/main/gallery/menu-global.png?raw=true)
+!issues page
 
 Individual Settings
 
-![Individual Menu](https://github.com/ImToggle/TeamColors/blob/main/gallery/menu-individual.png?raw=true)
+!issues page
 
 Vanilla Hitbox & Nametag
 
-![Colored Hitbox & Nametag](https://github.com/ImToggle/TeamColors/blob/main/gallery/vanilla.png?raw=true)
+!issues page
 
 With PolyHitbox & PolyNametag
 
-![With PolyHitbox & PolyNametag](https://github.com/ImToggle/TeamColors/blob/main/gallery/polymods.png?raw=true)
+!issues page

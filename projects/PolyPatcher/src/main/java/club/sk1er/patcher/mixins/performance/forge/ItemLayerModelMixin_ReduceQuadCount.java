@@ -38,7 +38,6 @@ public abstract class ItemLayerModelMixin_ReduceQuadCount {
     }
 
     /**
-     * @author Mixces
      * @reason Reduce quad count
      */
     @Overwrite
@@ -179,7 +178,6 @@ public abstract class ItemLayerModelMixin_ReduceQuadCount {
 
 
     /**
-     * @author Mixces
      * @reason Reduce quad count
      */
     @Overwrite

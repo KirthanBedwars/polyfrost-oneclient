@@ -25,7 +25,6 @@ public class ExtendedBlockStateMixin_FasterCreateState
     }
 
     /**
-     * @author MicrocontrollersDev
      * @reason Faster createState
      */
     @Overwrite

@@ -443,8 +443,6 @@ public class DisplaySdl {
 
         checkSdlError(SDL_SetAppMetadata("Minecraft", null, "com.mojang.minecraft"));
         checkSdlError(SDL_SetAppMetadataProperty(SDL_PROP_APP_METADATA_URL_STRING, "https://minecraft.net"));
-        checkSdlError(SDL_SetAppMetadataProperty(SDL_PROP_APP_METADATA_CREATOR_STRING, "Mojang AB"));
-        checkSdlError(SDL_SetAppMetadataProperty(SDL_PROP_APP_METADATA_COPYRIGHT_STRING, "Minecraft EULA: https://minecraft.net/eula"));
         checkSdlError(SDL_SetAppMetadataProperty(SDL_PROP_APP_METADATA_TYPE_STRING, "game"));
 
         if (!SDL_Init(SDL_INIT_VIDEO)) {

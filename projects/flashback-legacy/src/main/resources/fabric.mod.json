@@ -4,13 +4,16 @@
   "name": "${mod_name}",
   "version": "${mod_version}",
   "description": "Effective Flashback port for 1.8.9 Fabric / Ornithe.",
-  "authors": ["Polyfrost"],
   "license": "All-Rights-Reserved",
   "environment": "client",
   "entrypoints": {
-    "client": ["org.polyfrost.flashbacklegacy.FlashbackLegacyClient"]
+    "client": [
+      "org.polyfrost.flashbacklegacy.FlashbackLegacyClient"
+    ]
   },
-  "mixins": ["flashback_legacy.mixins.json"],
+  "mixins": [
+    "flashback_legacy.mixins.json"
+  ],
   "depends": {
     "minecraft": "1.8.9",
     "fabricloader": ">=${loader_version}",

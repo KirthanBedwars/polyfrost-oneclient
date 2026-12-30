@@ -4,7 +4,6 @@ description = "Fully-typed, async, reusable cached data management for Freya ðŸ§
 version.workspace = true
 edition = "2024"
 license = "MIT"
-authors = ["Marc EspÃ­n <mespinsanz@gmail.com>"]
 readme = "../../README.md"
 homepage = "https://freyaui.dev/"
 repository = "https://github.com/freya-rs/freya"

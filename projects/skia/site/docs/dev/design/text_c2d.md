@@ -92,6 +92,3 @@ interface GlyphImage {
 ```
 
 [Overview document](/docs/dev/design/text_overview)
-
-## Contributors:
- [mikerreed](https://github.com/mikerreed),

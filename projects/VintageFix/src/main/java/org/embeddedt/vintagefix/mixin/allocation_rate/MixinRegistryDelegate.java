@@ -11,7 +11,6 @@ public class MixinRegistryDelegate {
     private ResourceLocation name;
 
     /**
-     * @author embeddedt
      * @reason avoid allocation spam from calling Objects.hash
      */
     @Overwrite

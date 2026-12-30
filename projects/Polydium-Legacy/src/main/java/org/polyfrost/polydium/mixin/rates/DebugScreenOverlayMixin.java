@@ -12,7 +12,7 @@ import org.polyfrost.polydium.client.RateLimit;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Unique;
 
-// Ported from awruff's FPS mod with permission
+// Ported from a legacy FPS mod.
 @Mixin(DebugScreenOverlay.class)
 public abstract class DebugScreenOverlayMixin {
     @Unique

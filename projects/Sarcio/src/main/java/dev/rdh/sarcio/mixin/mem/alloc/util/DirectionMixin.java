@@ -17,7 +17,6 @@ abstract class DirectionMixin {
 	@Shadow @Final private int opposite;
 
 	/**
-	 * @author rdh
 	 * @reason reuse direction vector's offsets
 	 */
 	@Overwrite
@@ -26,7 +25,6 @@ abstract class DirectionMixin {
 	}
 
 	/**
-	 * @author rdh
 	 * @reason reuse direction vector's offsets
 	 */
 	@Overwrite
@@ -35,7 +33,6 @@ abstract class DirectionMixin {
 	}
 
 	/**
-	 * @author rdh
 	 * @reason reuse direction vector's offsets
 	 */
 	@Overwrite
@@ -44,7 +41,6 @@ abstract class DirectionMixin {
 	}
 
 	/**
-	 * @author rdh
 	 * @reason skip a modulo
 	 */
 	@Overwrite
@@ -53,7 +49,6 @@ abstract class DirectionMixin {
 	}
 
 	/**
-	 * @author rdh
 	 * @reason save some allocations
 	 */
 	@Overwrite

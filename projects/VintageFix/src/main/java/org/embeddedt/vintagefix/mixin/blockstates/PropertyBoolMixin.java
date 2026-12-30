@@ -24,7 +24,6 @@ public class PropertyBoolMixin {
     }
 
     /**
-     * @author embeddedt
      * @reason use static version of collection
      */
     @Overwrite
@@ -33,7 +32,6 @@ public class PropertyBoolMixin {
     }
 
     /**
-     * @author embeddedt
      * @reason remove allowedValues comparison (Mojank...)
      */
     @Overwrite(remap = false)
@@ -44,7 +42,6 @@ public class PropertyBoolMixin {
     }
 
     /**
-     * @author embeddedt
      * @reason do not waste time hashing a map that is always the same
      */
     @Overwrite(remap = false)

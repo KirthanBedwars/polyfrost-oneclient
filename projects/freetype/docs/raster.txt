@@ -1,7 +1,7 @@
 
                    How FreeType's rasterizer work
 
-                          by David Turner
+                          by the FreeType project
 
                         Revised 2007-Feb-01
 
@@ -618,8 +618,7 @@ II. Rendering Technology
 
 ------------------------------------------------------------------------
 
-Copyright (C) 2003-2026 by
-David Turner, Robert Wilhelm, and Werner Lemberg.
+the FreeType contributors.
 
 This  file  is  part  of the  FreeType  project, and may  only be  used,
 modified,  and  distributed  under  the  terms of  the FreeType  project

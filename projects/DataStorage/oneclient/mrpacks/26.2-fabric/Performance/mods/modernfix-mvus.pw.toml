@@ -6,7 +6,7 @@ filename = "modernfix-5.27.19-build.1.jar"
 side = "both"
 
 [overrides]
-authors = ["embeddedt"]
+authors = []
 description = "All-in-one mod that improves performance, reduces memory usage, and fixes many bugs. Compatible with all your favorite performance mods!"
 
 [download]

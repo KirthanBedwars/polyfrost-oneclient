@@ -8,5 +8,5 @@ modId="mymod" #mandatory
 version="1.0" #mandatory
 # A display name for the mod
 displayName="My Mod" #mandatory
-authors="MDG" #optional
+authors="" #optional
 description='''Hi.'''

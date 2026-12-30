@@ -6,7 +6,6 @@ import java.util.Arrays;
 
 /**
  * Originally authored <a href="https://github.com/CaffeineMC/sodium/blob/ddfb9f21a54bfb30aa876678204371e94d8001db/src/main/java/net/caffeinemc/sodium/util/collections/BitArray.java">here</a>
- * @author burgerindividual
  */
 public class BitArray {
     private static final int ADDRESS_BITS_PER_WORD = 6;

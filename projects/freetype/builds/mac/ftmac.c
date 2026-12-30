@@ -5,10 +5,10 @@
 /*    Mac FOND support.  Written by just@letterror.com.                    */
 /*  Heavily Fixed by mpsuzuki, George Williams and Sean McBride            */
 /*                                                                         */
-/*  Copyright (C) 1996-2026 by                                             */
-/*  Just van Rossum, David Turner, Robert Wilhelm, and Werner Lemberg.     */
+/* */
+/* */
 /*                                                                         */
-/*  This file is part of the FreeType project, and may only be used,       */
+
 /*  modified, and distributed under the terms of the FreeType project      */
 /*  license, LICENSE.TXT.  By continuing to use, modify, or distribute     */
 /*  this file you indicate that you have read the license and              */

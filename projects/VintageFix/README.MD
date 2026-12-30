@@ -4,6 +4,6 @@ Experimental performance mod for 1.12, intended to expand upon and replace FoamF
 
 Requires MixinBooter.
 
-Download: https://nightly.link/embeddedt/VintageFix/workflows/gradle/main/Package.zip
+Download: see the releases page.
 
 Discord: https://discord.gg/rN9Y7caguP (#vintagefix-discussion channel)

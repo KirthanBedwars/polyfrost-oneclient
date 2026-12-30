@@ -3,14 +3,6 @@
 #
 
 
-# Copyright (C) 1996-2026 by
-# David Turner, Robert Wilhelm, and Werner Lemberg.
-#
-# This file is part of the FreeType project, and may only be used, modified,
-# and distributed under the terms of the FreeType project license,
-# LICENSE.TXT.  By continuing to use, modify, or distribute this file you
-# indicate that you have read the license and understand and accept it
-# fully.
 
 
 # DO NOT INVOKE THIS MAKEFILE DIRECTLY!  IT IS MEANT TO BE INCLUDED BY
@@ -245,7 +237,6 @@ $(FTINIT_OBJ): $(FTINIT_SRC) $(FREETYPE_H)
 
 # ftver component
 #
-#  The VERSIONINFO resource `ftver.rc' contains version and copyright
 #  to be compiled by windres and tagged into DLL usually.
 #
 ifneq ($(RC),)

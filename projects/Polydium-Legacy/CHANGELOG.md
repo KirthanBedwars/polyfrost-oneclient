@@ -11,7 +11,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
-- New options from awruff's FPS mod, all off by default. They are in the video settings:
+- New options from a legacy FPS mod, all off by default. They are in the video settings:
   - Display Decoupler, with shown frames, input polls and ten "on shown frames" options
   - No Pause Between Frames, Read the Clock Once and Only Send Changes
   - Rates for lighting setup, debug screen updates, tab list sorting and sidebar sorting

@@ -8,7 +8,7 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
-// Ported from awruff's FPS mod with permission
+// Ported from a legacy FPS mod.
 @Pseudo
 @Mixin(targets = "org.polyfrost.compose.minecraft.render.gl.GlHost", remap = false)
 public abstract class GlHostMixin {

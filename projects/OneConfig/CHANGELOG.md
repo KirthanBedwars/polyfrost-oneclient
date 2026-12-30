@@ -206,7 +206,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - API: Deprecated the old UI kit in `org.polyfrost.oneconfig.api.ui.v1`. Mods built against it still work, but it will be removed in a later release
 
 ### Removed
-- Dropped compatibility with Hypixel SkyBlock mods (Meowdding mods, Odin, Skyblocker, SkyHanni, Stella, and other MoulConfig-based mods) on Minecraft 26.1, which can no longer be used to play SkyBlock
+- Dropped compatibility with various Hypixel SkyBlock mods on Minecraft 26.1, which can no longer be used to play SkyBlock
 - Dropped Firmament compatibility, as Firmament has no release for Minecraft 26.2 or above
 - OneConfig no longer adds an on/off toggle for Crosshair Tweaks, Presence Footsteps, Screenshot Message Enhancer, and Simple Block Overlay
 
@@ -844,12 +844,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [1.2.8] - 2026-09-29
 
 ### Added
-- Added proper compatibility for Meowdding HUDs rather than detecting them all as SkyCubed HUDs
+- Added proper compatibility for SkyBlock HUDs rather than detecting them all as SkyCubed HUDs
 - Add support for a lot more options in config compat layers
 - Add parity to Java API for KtConfig / Kt DSL config API
 
 ### Changed
-- Dropped 1.21.11 support and added 26.2 support for Meowdding HUDs
+- Dropped 1.21.11 support and added 26.2 support for SkyBlock HUDs
 - The HUD editor now suggests installing EvergreenHUD when no mods providing HUDs are installed
 - Improved HUD rendering performance alongside legacy and compat HUDs (such as VanillaHUD), which no longer make every other HUD redraw whenever they change size
 - Bump Compose

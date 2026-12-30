@@ -1,14 +1,4 @@
-/*******************************************************************************
- * Copyright (c) 2011 LWJGL Project and others
- * All rights reserved. This program and the accompanying materials
- * are made available under the terms of the Eclipse Public License v1.0
- * which accompanies this distribution, and is available at
- * http://www.eclipse.org/legal/epl-v10.html, and under the terms of the 
- * BSD license, see http://lwjgl.org/license.php for details.
- *
- * Contributors:
- *    Jens von Pilgrim - initial implementation
- ******************************************************************************/
+
 package org.lwjgl;
 
 import java.io.File;
@@ -23,7 +13,6 @@ import org.osgi.framework.BundleContext;
  * Helper class for retrieving plugin relative path of native LWJGL
  * libraries and setting the path in the system properties. 
  *
- * @author 	Jens von Pilgrim
  * @since 	Jan 30, 2011
  */
 public class LibraryPathUtil {

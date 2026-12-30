@@ -7,7 +7,7 @@ import org.polyfrost.polydium.client.SentState;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
 
-// Ported from awruff's FPS mod with permission
+// Ported from a legacy FPS mod.
 @Mixin(GlStateManager.class)
 public abstract class GlStateManagerMixin {
     @WrapWithCondition(method = "viewport", at = @At(value = "INVOKE", target = "Lorg/lwjgl/opengl/GL11;glViewport(IIII)V", remap = false))

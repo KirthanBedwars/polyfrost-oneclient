@@ -5,9 +5,6 @@
 	"icon": "icon.png",
 	"version": "${mod_version}",
 	"description": "",
-	"authors": [
-		"Polyfrost"
-	],
 	"contact": {
 		"homepage": "https://github.com/Polyfrost/PolyNametag",
 		"sources": "https://github.com/Polyfrost/PolyNametag",

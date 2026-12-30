@@ -123,12 +123,7 @@ fn init_openapi_spec<'a>(
 			 versions are documented separately.",
 			version.label()
 		))
-		.license(License {
-			name: "GNU Affero General Public License v3.0".to_string(),
-			url: Some("https://www.gnu.org/licenses/agpl-3.0.html".to_string()),
-			..Default::default()
-		})
-		.tos("https://polyfrost.org/legal/terms/")
+				.tos("https://polyfrost.org/legal/terms/")
 		.contact(Contact {
 			url: Some("https://polyfrost.org/contact/".to_string()),
 			email: Some("contact@atmofrost.org".to_string()),

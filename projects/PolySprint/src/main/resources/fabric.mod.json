@@ -4,9 +4,6 @@
     "version": "${mod_version}",
     "name": "${mod_name}",
     "icon": "icon.png",
-    "authors": [
-        "Polyfrost"
-    ],
     "contact": {
         "issues": "https://github.com/Polyfrost/${mod_name}/issues",
         "sources": "https://github.com/Polyfrost/${mod_name}"

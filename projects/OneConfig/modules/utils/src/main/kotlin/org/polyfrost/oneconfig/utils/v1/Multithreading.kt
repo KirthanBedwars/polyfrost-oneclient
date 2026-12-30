@@ -1,10 +1,8 @@
 /*
  * This file is part of OneConfig.
  * OneConfig - Next Generation Config Library for Minecraft: Java Edition
- * Copyright (C) 2021~2026 Polyfrost.
  *   <https://polyfrost.org> <https://github.com/Polyfrost/>
  *
- * DO NOT ALTER OR REMOVE COPYRIGHT NOTICES OR THIS FILE HEADER.
  *
  *   OneConfig is licensed under the terms of version 3 of the GNU Lesser
  * General Public License as published by the Free Software Foundation, AND
@@ -38,7 +36,7 @@ import java.util.concurrent.atomic.AtomicInteger
 /**
  * Allows for easy multithreading
  *
- * Modified from Seraph by Scherso under LGPL-2.1
+ * Multithreading helpers.
  * <a href="https://github.com/Scherso/Seraph/blob/master/LICENSE">https://github.com/Scherso/Seraph/blob/master/LICENSE</a>
  *
  */

@@ -1,8 +1,4 @@
-/*
- *This file is from
- *https://github.com/DimensionalDevelopment/VanillaFix/blob/master/src/main/java/org/dimdev/vanillafix/crashes/mixins/MixinCrashReport.java
- *The source file uses the MIT License.
- */
+
 
 package org.polyfrost.crashpatch.mixin;
 

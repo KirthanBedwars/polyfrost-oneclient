@@ -178,7 +178,7 @@
             "suffix": ") (?<time>\\d{1,3}) (?<unit>(seconds?!))(?: .\\d+.|)"
         },
         "GAME_END": {
-            "_note": "Regexes from AutoGG by Sk1er LLC",
+            "_note": "Game end regexes",
             "patterns": [
                 " +1st Killer - ?\\[?\\w*\\+*]? \\w+ - \\d+(?: Kills?)?",
                 " *1st (?:Place ?)?[-:]? ?\\[?\\w*\\+*]? \\w+(?: : \\d+| - \\d+(?: Points?)?| - \\d+(?: x .)?| \\(\\w+ .{1,6}\\) - \\d+ Kills?|: \\d+:\\d+| - \\d+ (?:Zombie )?(?:Kills?|Blocks? Destroyed)| - \\[LINK])?",
@@ -252,8 +252,8 @@
                 "Good Round! :D",
                 "Have a good day!",
                 "<3",
-                "AutoGG By Sk1er!",
-                "AutoGG By Hytils Reborn!",
+                "AutoGG",
+                "AutoGG",
                 "Good Round",
                 ":D",
                 "Well Played!",
@@ -262,7 +262,7 @@
             "prefix": "(?:.* )?(?:\\[.+] )?\\w{1,16}(?: .+)?: (?:",
             "suffix": ")"
         },
-        "GL_MESSAGES": "(?i)(?!.+: )(gl|glhf|good luck|have a good game|autogl by sk1er)",
+        "GL_MESSAGES": "(?i)(?!.+: )(gl|glhf|good luck|have a good game)",
         "POPUP_FRIEND_REQUEST": "(?m)^\\s*Friend request from (?:\\[.+?] )?(?<player>\\S{1,16})",
         "POPUP_PARTY_INVITE": "(?m)^\\s*(?:\\[.*?] )?(?<player>\\S{1,16}) has invited you to join (?:their|(?:\\[.*?] ?)?\\w{1,16}'s)? party!",
         "POPUP_GUILD_INVITE": "(?m)^\\s*Click here to accept or type (?<command>/guild accept (?<player>\\w+))!",

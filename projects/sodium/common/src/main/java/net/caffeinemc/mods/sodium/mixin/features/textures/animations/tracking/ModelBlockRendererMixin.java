@@ -17,7 +17,6 @@ public class ModelBlockRendererMixin {
     /**
      * @reason Ensure sprites rendered through renderSmooth/renderFlat in immediate-mode are marked as active.
      * This doesn't affect vanilla to my knowledge, but mods can trigger it.
-     * @author embeddedt
      */
     @Inject(method = "putQuadWithTint", at = @At("HEAD"))
     private void preRenderQuad(BlockQuadOutput output,

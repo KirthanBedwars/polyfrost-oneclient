@@ -1,19 +1,4 @@
-/****************************************************************************
- *
- * internal/compiler-macros.h
- *
- *   Compiler-specific macro definitions used internally by FreeType.
- *
- * Copyright (C) 2020-2026 by
- * David Turner, Robert Wilhelm, and Werner Lemberg.
- *
- * This file is part of the FreeType project, and may only be used,
- * modified, and distributed under the terms of the FreeType project
- * license, LICENSE.TXT.  By continuing to use, modify, or distribute
- * this file you indicate that you have read the license and
- * understand and accept it fully.
- *
- */
+
 
 #ifndef INTERNAL_COMPILER_MACROS_H_
 #define INTERNAL_COMPILER_MACROS_H_

@@ -1,19 +1,4 @@
-/****************************************************************************
- *
- * ftoption.h
- *
- *   User-selectable configuration macros (specification only).
- *
- * Copyright (C) 1996-2026 by
- * David Turner, Robert Wilhelm, and Werner Lemberg.
- *
- * This file is part of the FreeType project, and may only be used,
- * modified, and distributed under the terms of the FreeType project
- * license, LICENSE.TXT.  By continuing to use, modify, or distribute
- * this file you indicate that you have read the license and
- * understand and accept it fully.
- *
- */
+
 
 
 #ifndef FTOPTION_H_
@@ -626,7 +611,6 @@ FT_BEGIN_HEADER
    * Define `TT_CONFIG_OPTION_SFNT_NAMES` if your applications need to access
    * the internal name table in a SFNT-based format like TrueType or
    * OpenType.  The name table contains various strings used to describe the
-   * font, like family name, copyright, version, etc.  It does not contain
    * any glyph name though.
    *
    * Accessing SFNT names is done through the functions declared in

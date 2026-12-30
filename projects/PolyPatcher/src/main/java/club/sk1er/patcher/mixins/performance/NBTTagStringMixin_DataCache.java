@@ -21,7 +21,6 @@ public class NBTTagStringMixin_DataCache {
     }
 
     /**
-     * @author asbyth
      * @reason Utilize data cache
      */
     @Overwrite(remap = false)

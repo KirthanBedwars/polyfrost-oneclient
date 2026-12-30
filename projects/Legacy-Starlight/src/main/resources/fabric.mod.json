@@ -4,11 +4,6 @@
   "version": "${mod_version}",
   "name": "${mod_name}",
   "description": "Rewrites the light engine to fix lighting performance and lighting errors. Port of Starlight / ScalableLux to ${minecraft_version}.",
-  "authors": [
-    "Spottedleaf",
-    "ishland",
-    "Polyfrost"
-  ],
   "contact": {
     "sources": "https://github.com/Polyfrost/Legacy-Starlight"
   },

@@ -21,7 +21,6 @@ public class ChunkMixin_Optimization {
     }
 
     /**
-     * @author LlamaLad7
      * @reason Optimization
      */
     @Overwrite

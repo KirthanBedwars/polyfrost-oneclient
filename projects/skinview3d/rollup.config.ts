@@ -10,7 +10,7 @@ export default defineConfig({
 		format: "umd",
 		name: "skinview3d",
 		banner:
-			"/* @preserve skinview3d / MIT License / https://github.com/bs-community/skinview3d */",
+			"",
 		sourcemap: true,
 		compact: true,
 	},

@@ -9,7 +9,7 @@ type = "advanced"
 [overrides]
 icon = "https://raw.githubusercontent.com/Polyfrost/spark/legacy-1.8.9/spark-ornithe/src/main/resources/assets/spark/icon.png"
 name = "spark"
-authors = ["lucko"]
+authors = []
 description = "spark is a performance profiler for Minecraft clients, servers and proxies."
 
 [download]

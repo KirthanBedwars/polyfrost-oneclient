@@ -4,7 +4,6 @@
   "version": "${mod_version}",
   "name": "Legacy GUI Blur",
   "description": "Configurable blur, gradients, and fade animations behind Minecraft GUIs",
-  "authors": ["Motschen", "amiralimollaei", "tterrag1098", "Pyrofab"],
   "contact": {
     "homepage": "https://github.com/Polyfrost/Blur",
     "sources": "https://github.com/Polyfrost/Blur",
@@ -14,12 +13,23 @@
   "icon": "assets/blur/icon.png",
   "environment": "client",
   "entrypoints": {
-    "client-init": [{ "adapter": "kotlin", "value": "eu.midnightdust.blur.Blur" }],
-    "modmenu": ["eu.midnightdust.blur.BlurModMenu"],
-    "oneconfig:toggle": ["eu.midnightdust.blur.BlurToggle"]
+    "client-init": [
+      {
+        "adapter": "kotlin",
+        "value": "eu.midnightdust.blur.Blur"
+      }
+    ],
+    "modmenu": [
+      "eu.midnightdust.blur.BlurModMenu"
+    ],
+    "oneconfig:toggle": [
+      "eu.midnightdust.blur.BlurToggle"
+    ]
   },
   "accessWidener": "blur.ct",
-  "mixins": ["blur.mixins.json"],
+  "mixins": [
+    "blur.mixins.json"
+  ],
   "depends": {
     "minecraft": "${minecraft_version_range}",
     "fabricloader": ">=${loader_version}",

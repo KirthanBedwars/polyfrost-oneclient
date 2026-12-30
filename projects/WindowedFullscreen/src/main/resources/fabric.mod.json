@@ -3,10 +3,6 @@
   "id": "${mod_id}",
   "version": "${mod_version}",
   "name": "${mod_name}",
-  "authors": [
-    "Polyfrost",
-    "Sk1er LLC"
-  ],
   "environment": "client",
   "entrypoints": {
     "main": [

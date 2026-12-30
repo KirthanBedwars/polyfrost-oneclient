@@ -18,9 +18,6 @@ import java.nio.file.Paths;
 /**
  * A helper class for establishing connections to remote resources.
  *
- * @author xtrm
- * @author ty
- * @author pauliesnug
  * @since 1.1.0
  */
 @RequiredArgsConstructor
@@ -147,7 +144,7 @@ public class RequestHelper {
 //            throw new RuntimeException("An error occurred while initializing the Polyfrost SSL context.", e);
 //        }
 
-		// Deftu - Stolen from some of my other projects because y'all's code was NOT working.
+		// Retry helper.
 
 		SslLoader sslLoader = new SslLoader();
 		sslLoader.loadPath(Paths.get(System.getProperty("java.home"), "lib", "security", "cacerts").toAbsolutePath());

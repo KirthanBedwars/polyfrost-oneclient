@@ -1,19 +1,4 @@
-/****************************************************************************
- *
- * psobjs.c
- *
- *   Auxiliary functions for PostScript fonts (body).
- *
- * Copyright (C) 1996-2026 by
- * David Turner, Robert Wilhelm, and Werner Lemberg.
- *
- * This file is part of the FreeType project, and may only be used,
- * modified, and distributed under the terms of the FreeType project
- * license, LICENSE.TXT.  By continuing to use, modify, or distribute
- * this file you indicate that you have read the license and
- * understand and accept it fully.
- *
- */
+
 
 
 #include <freetype/internal/psaux.h>
@@ -915,13 +900,13 @@
     FT_Error    error;
 
 
-    /* XXX: some stupid fonts have a `Notice' or `Copyright' string     */
+    /* */
     /*      that simply doesn't begin with an opening parenthesis, even */
     /*      though they have a closing one!  E.g. "amuncial.pfb"        */
     /*                                                                  */
     /*      We must deal with these ill-fated cases there.  Note that   */
     /*      these fonts didn't work with the old Type 1 driver as the   */
-    /*      notice/copyright was not recognized as a valid string token */
+    /* */
     /*      and made the old token parser commit errors.                */
 
     while ( cur < limit && ( *cur == ' ' || *cur == '\t' ) )

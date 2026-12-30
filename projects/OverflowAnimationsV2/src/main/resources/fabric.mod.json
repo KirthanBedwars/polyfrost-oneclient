@@ -4,15 +4,6 @@
 	"version": "${mod_version}",
 	"name": "${mod_name}",
 	"description": "${mod_description}",
-	"authors": [
-		"Mixces",
-		"lowercasebtw"
-	],
-	"contributors": [
-		"Tellinq",
-		"MicrocontrollersDev",
-		"Wyvest"
-	],
 	"contact": {
 		"sources": "https://github.com/Polyfrost/OverflowAnimationsV2",
 		"issues": "https://github.com/Polyfrost/OverflowAnimationsV2/issues"
@@ -24,7 +15,9 @@
 		"overflowanimations.mixins.json"
 	],
 	"environment": "client",
-	"provides": ["animatium"],
+	"provides": [
+		"animatium"
+	],
 	"depends": {
 		"fabricloader": ">=${loader_version}",
 		"minecraft": "${minecraft_version_range}",

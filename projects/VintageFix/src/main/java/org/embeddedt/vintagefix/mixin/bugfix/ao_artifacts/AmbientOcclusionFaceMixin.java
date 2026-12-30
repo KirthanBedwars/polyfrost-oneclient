@@ -12,7 +12,6 @@ import org.spongepowered.asm.mixin.injection.Slice;
 @ClientOnlyMixin
 public class AmbientOcclusionFaceMixin {
     /**
-     * @author embeddedt
      * @reason Fix MC-43968 by using the correct positions for determining whether neighboring blocks are opaque
      */
     @Redirect(

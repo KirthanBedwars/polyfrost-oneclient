@@ -36,7 +36,6 @@ public class MixinWorldClient {
     private Minecraft mc;
 
     /**
-     * @author embeddedt
      * @reason Replace these sets with faster and less allocation-heavy alternatives. This is done once at world creation,
      * so it should be safe.
      */
@@ -49,7 +48,6 @@ public class MixinWorldClient {
     private int vfix$lastSectionX = Integer.MIN_VALUE, vfix$lastSectionZ = Integer.MIN_VALUE, vfix$lastRenderDistance = 0;
 
     /**
-     * @author embeddedt
      * @reason only repopulate this set when player moves into a new chunk section
      */
     @Inject(method = "refreshVisibleChunks", at = @At("HEAD"), cancellable = true)

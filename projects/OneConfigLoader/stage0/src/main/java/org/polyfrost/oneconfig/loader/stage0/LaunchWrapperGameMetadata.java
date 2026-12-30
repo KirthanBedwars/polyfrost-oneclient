@@ -11,7 +11,6 @@ import net.minecraft.launchwrapper.Launch;
 import org.polyfrost.oneconfig.loader.base.Capabilities;
 
 /**
- * @author xtrm
  * @since 1.1.0
  */
 @Getter

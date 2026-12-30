@@ -75,8 +75,6 @@ export default function Footer() {
                     </div>
                 </div>
                 <div className="flex min-[600px]:flex-row flex-col items-center justify-between gap-x-4">
-                    <p className="text-white/75 light:text-black/75 text-sm leading-4.5">© 2026 Polyfrost. All rights reserved.</p>
-                    <p className="text-white/75 light:text-black/75 text-sm leading-4.5">Not affiliated with Mojang or Microsoft</p>
                 </div>
             </div>
         </footer>

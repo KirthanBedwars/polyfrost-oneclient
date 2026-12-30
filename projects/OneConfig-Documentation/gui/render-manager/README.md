@@ -29,7 +29,7 @@ nanoVG {
 
 Make sure to check out the Dokka Javadocs for more information on available methods in NanoVGHelper and RenderManagerDSL.
 
-// todo add hyperlink for javadocs - MoonTidez
+// todo add hyperlink for javadocs
 
 ## When do I draw?
 

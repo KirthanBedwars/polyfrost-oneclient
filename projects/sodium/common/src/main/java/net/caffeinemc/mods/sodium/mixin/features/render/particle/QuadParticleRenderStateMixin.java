@@ -25,7 +25,6 @@ public abstract class QuadParticleRenderStateMixin {
 
     /**
      * @reason Build vertex data using the left and up vectors to avoid quaternion calculations
-     * @author MoePus
      */
     @Inject(method = "renderRotatedQuad", at = @At("HEAD"), cancellable = true)
     protected void render(VertexConsumer builder,

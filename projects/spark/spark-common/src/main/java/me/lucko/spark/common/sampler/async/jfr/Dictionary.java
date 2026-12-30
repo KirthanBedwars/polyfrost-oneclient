@@ -1,7 +1,4 @@
-/*
- * Copyright The async-profiler authors
- * SPDX-License-Identifier: Apache-2.0
- */
+
 
 package me.lucko.spark.common.sampler.async.jfr;
 

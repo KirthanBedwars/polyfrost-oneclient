@@ -1,14 +1,4 @@
-/*******************************************************************************
- * Copyright (c) 2011 LWJGL Project and others
- * All rights reserved. This program and the accompanying materials
- * are made available under the terms of the Eclipse Public License v1.0
- * which accompanies this distribution, and is available at
- * http://www.eclipse.org/legal/epl-v10.html, and under the terms of the 
- * BSD license, see http://lwjgl.org/license.php for details.
- *
- * Contributors:
- *    Jens von Pilgrim - initial implementation
- ******************************************************************************/
+
 package org.lwjgl.tools;
 
 import java.util.ArrayList;
@@ -36,7 +26,6 @@ import org.eclipse.jdt.launching.JavaRuntime;
  * {@link org.eclipse.jdt.internal.junit.buildpath.JUnitContainerInitializer},
  * which is licensed under the EPL as well.
  *
- * @author 	Jens von Pilgrim
  * @version	$Revision$
  * @since 	Dec 5, 2008
  */

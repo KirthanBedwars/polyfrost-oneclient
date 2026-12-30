@@ -4,7 +4,6 @@ version.workspace = true
 edition = "2024"
 description = "Clipboard integration for Freya."
 license = "MIT"
-authors = ["Marc Espín <mespinsanz@gmail.com>"]
 homepage = "https://github.com/freya-rs/freya"
 repository = "https://github.com/freya-rs/freya"
 keywords = ["freya"]

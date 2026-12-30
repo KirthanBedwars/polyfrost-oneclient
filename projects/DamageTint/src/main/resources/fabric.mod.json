@@ -5,9 +5,6 @@
     "icon": "icon.png",
     "version": "${mod_version}",
     "description": "A mod which changes the color of entities that are hurt.",
-    "authors": [
-        "PolyFrost"
-    ],
     "contact": {
         "homepage": "https://github.com/Polyfrost/DamageTint",
         "sources": "https://github.com/Polyfrost/DamageTint",

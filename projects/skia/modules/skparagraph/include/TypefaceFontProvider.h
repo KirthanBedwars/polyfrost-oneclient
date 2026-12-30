@@ -1,4 +1,3 @@
-// Copyright 2019 Google LLC
 #ifndef TypefaceFontProvider_DEFINED
 #define TypefaceFontProvider_DEFINED
 

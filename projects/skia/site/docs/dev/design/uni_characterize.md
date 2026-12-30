@@ -101,6 +101,3 @@ frameworks and apps. It is not intended to replace existing facilities (i.e. Seg
 to offer an alternative interface more suited to high-performance clients.
 
 We also propose a higher level interface specfically aimed at [Text Shaping](/docs/dev/design/text_overview).
-
-## Contributors:
- [mikerreed](https://github.com/mikerreed),

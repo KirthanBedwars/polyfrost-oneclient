@@ -14,7 +14,6 @@ import org.jetbrains.annotations.NotNull;
  * Handoff object that'll be used to delegate mod-loader/platform specific
  * capabilities and metadata.
  *
- * @author xtrm
  * @since 1.1.0
  */
 public interface Capabilities {
@@ -27,7 +26,6 @@ public interface Capabilities {
 	/**
 	 * Access to the game's environment, or specific mod-loader features to mutate it.
 	 *
-	 * @author xtrm
 	 * @since 1.1.0
 	 */
 	interface RuntimeAccess {
@@ -43,7 +41,6 @@ public interface Capabilities {
 	/**
 	 * Provides information about the game runtime.
 	 *
-	 * @author xtrm
 	 * @since 1.1.0
 	 */
 	interface GameMetadata {

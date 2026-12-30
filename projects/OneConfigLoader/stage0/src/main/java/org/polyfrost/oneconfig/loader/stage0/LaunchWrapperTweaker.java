@@ -11,7 +11,6 @@ import net.minecraft.launchwrapper.LaunchClassLoader;
  * A {@link net.minecraft.launchwrapper.Launch LaunchWrapper}
  * {@link ITweaker Tweaker} for OneConfig Loader.
  *
- * @author xtrm
  */
 @SuppressWarnings("unused")
 public class LaunchWrapperTweaker implements ITweaker {

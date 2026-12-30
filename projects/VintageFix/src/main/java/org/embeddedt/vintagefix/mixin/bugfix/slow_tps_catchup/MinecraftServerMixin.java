@@ -80,7 +80,6 @@ public abstract class MinecraftServerMixin
     public abstract void systemExitNow();
 
     /**
-     * @author Michael Kreitzer
      * @reason I would have liked to only replace what was inside the "try" block, but there was no reasonable way
      * to do that. This is a complete rewrite of this function outside of error handling.
      */

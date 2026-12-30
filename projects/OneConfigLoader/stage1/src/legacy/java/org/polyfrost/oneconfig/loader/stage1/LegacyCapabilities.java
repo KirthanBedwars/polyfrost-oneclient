@@ -15,7 +15,6 @@ import org.polyfrost.oneconfig.loader.base.Capabilities;
  * {@link Capabilities} implementation for initialization through legacy entrypoints, which all use
  * <a href="https://github.com/Mojang/LegacyLauncher">LaunchWrapper</a> through MinecraftForge 1.8.9 or 1.12.2.
  *
- * @author xtrm
  * @since 1.1.0
  */
 @Getter

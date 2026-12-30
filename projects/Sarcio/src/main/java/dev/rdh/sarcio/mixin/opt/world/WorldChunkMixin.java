@@ -17,7 +17,6 @@ abstract class WorldChunkMixin {
 	@Shadow @Final private WorldChunkSection[] sections;
 
 	/**
-	 * @author rdh
 	 * @reason drop the crash report builder so the getter is small enough to inline
 	 */
 	@Overwrite

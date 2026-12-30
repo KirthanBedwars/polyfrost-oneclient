@@ -1,22 +1,4 @@
-/****************************************************************************
- *
- * ftsnames.h
- *
- *   Simple interface to access SFNT 'name' tables (which are used
- *   to hold font names, copyright info, notices, etc.) (specification).
- *
- *   This is _not_ used to retrieve glyph names!
- *
- * Copyright (C) 1996-2026 by
- * David Turner, Robert Wilhelm, and Werner Lemberg.
- *
- * This file is part of the FreeType project, and may only be used,
- * modified, and distributed under the terms of the FreeType project
- * license, LICENSE.TXT.  By continuing to use, modify, or distribute
- * this file you indicate that you have read the license and
- * understand and accept it fully.
- *
- */
+
 
 
 #ifndef FTSNAMES_H_
@@ -51,7 +33,6 @@ FT_BEGIN_HEADER
    *   The TrueType and OpenType specifications allow the inclusion of a
    *   special names table ('name') in font files.  This table contains
    *   textual (and internationalized) information regarding the font, like
-   *   family name, copyright, version, etc.
    *
    *   The definitions below are used to access them if available.
    *

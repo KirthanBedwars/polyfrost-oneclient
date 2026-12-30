@@ -240,6 +240,3 @@ to access our lower level accessors (as they wish).
 ## Rendering in Canvas2D
 The [next explainer](/docs/dev/design/text_c2d) describes how to take these results and render them
 into an (extended) Canvas context.
-
-## Contributors:
- [mikerreed](https://github.com/mikerreed),

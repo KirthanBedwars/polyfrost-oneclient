@@ -4,9 +4,6 @@
   "version": "${mod_version}",
   "name": "${mod_name}",
   "description": "Colorize hitbox and nametag background based on entity's team.",
-  "authors": [
-    "ImToggle"
-  ],
   "contact": {
     "homepage": "https://modrinth.com/mod/teamcolors",
     "sources": "https://github.com/ImToggle/TeamColors",

@@ -22,7 +22,6 @@ public abstract class ModelPlayerMixin_FixedTransformations extends ModelBiped {
 
     //#if MC==10809
     /**
-     * @author asbyth
      * @reason Resolve item positions being incorrect on Alex models (MC-72397)
      */
     @Overwrite

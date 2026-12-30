@@ -4,12 +4,6 @@
   "version": "${mod_version}",
   "name": "${mod_name}",
   "description": "${mod_description}",
-  "authors": [
-    "${mod_author}"
-  ],
-  "contributors": [
-    "${credits}"
-  ],
   "contact": {
     "sources": "${sources}",
     "issues": "${issues}"

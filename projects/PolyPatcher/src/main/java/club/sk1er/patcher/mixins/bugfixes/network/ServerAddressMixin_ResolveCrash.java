@@ -14,7 +14,6 @@ public class ServerAddressMixin_ResolveCrash {
 
     //#if MC==10809
     /**
-     * @author LlamaLad7
      * @reason Fix crash - MC-89698
      */
     @Overwrite

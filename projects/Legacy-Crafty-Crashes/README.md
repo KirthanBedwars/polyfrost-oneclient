@@ -2,9 +2,7 @@
 
 A Forge mod which modifies stack traces in crash reports to include the relevant Mixin and source line number where appropriate, acting as a super [Mixin Trace](https://github.com/comp500/mixintrace) whilst still working alongside it. Includes an [SMAP](https://jcp.org/en/jsr/detail?id=45) reader in the off chance you need one too.
 
-This is a port of the original [Crafty Crashes](https://github.com/Chocohead/Crafty-Crashes) on Fabric by Chocohead.
-I (Wyvest) tried contacting them via Discord and received no response (once at January 23rd 2023, and another time at June 19th 2024), so I'm assuming they're inactive or don't want to respond.
-If you are Chocohead and want me to take this down or discuss something, please contact us at [our Discord server](https://polyfrost.org/discord).
+This is a port of an original crash-report mod.
 
 Although I haven't tested this mod in 1.7 or 1.12, this mod should work in those versions as well. It should be easy to port this to Legacy Fabric as well by changing the mappings to Legacy Yarn.
 
@@ -15,7 +13,7 @@ Either add this mod to your mods folder, or include it as a dependency in your b
 ```groovy
 // Using Essential / Polyfrost Loom.
 // If you're still using ForgeGradle for 1.8.9, why???
-// (It won't work on FG cause it has to remap the Mixin classes in Crafty Crashes)
+// (It won't work on FG because the Mixin classes need remapping)
 
 repositories {
     maven {

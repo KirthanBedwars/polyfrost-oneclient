@@ -40,7 +40,6 @@ public abstract class MixinRenderGlobal {
     private ViewFrustum viewFrustum;
 
     /**
-     * @author embeddedt
      * @reason disable vanilla rendering
      */
     @Redirect(method = "renderEntities", slice = @Slice(from = @At(value = "FIELD", target = "Lnet/minecraft/client/renderer/RenderGlobal;renderInfos:Ljava/util/List;")), at = @At(value = "INVOKE", target = "Ljava/util/List;iterator()Ljava/util/Iterator;", ordinal = 0))
@@ -49,7 +48,6 @@ public abstract class MixinRenderGlobal {
     }
 
     ///**
-    // * @author embeddedt
     // * @reason reimplement entity render loop because vanilla's relies on the renderInfos list
     // */
     //@Inject(method = "renderEntities", at = @At(value = "FIELD", target = "Lnet/minecraft/client/renderer/RenderGlobal;renderInfos:Ljava/util/List;", ordinal = 0))

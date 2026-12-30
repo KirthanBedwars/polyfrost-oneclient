@@ -67,7 +67,6 @@ public abstract class BiomeMixin {
     }
 
     /**
-     * @author JellySquid
      * @reason Avoid unnecessary pointer de-references and allocations
      */
     @Overwrite
@@ -94,7 +93,6 @@ public abstract class BiomeMixin {
     }
 
     /**
-     * @author JellySquid
      * @reason Avoid unnecessary pointer de-references and allocations
      */
     @Overwrite

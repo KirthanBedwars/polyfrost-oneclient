@@ -5,7 +5,6 @@ public interface TickScheduler {
         public val isCancelled: Boolean
 
         /**
-         * @author Deftu
          * @since 0.41.0
          */
         public fun cancel()
@@ -14,7 +13,6 @@ public interface TickScheduler {
     /**
      * Run on the next tick of this scheduler’s timeline.
      *
-     * @author Deftu
      * @since 0.41.0
      */
     public fun post(runnable: Runnable)
@@ -23,7 +21,6 @@ public interface TickScheduler {
      * Run after [delay] ticks.
      *
      * @return a handle you can cancel.
-     * @author Deftu
      * @since 0.41.0
      */
     public fun after(delay: Int, runnable: Runnable): Handle
@@ -35,7 +32,6 @@ public interface TickScheduler {
      * @param runnable the task to run.
      *
      * @return A handle you can use to cancel the scheduled task.
-     * @author Deftu
      * @since 0.41.0
      */
     public fun every(

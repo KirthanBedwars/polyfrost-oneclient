@@ -28,7 +28,6 @@ public class MixinTRSRTransformation {
     }
 
     /**
-     * @author embeddedt
      * @reason do not waste time comparing matrices
      */
     @Overwrite

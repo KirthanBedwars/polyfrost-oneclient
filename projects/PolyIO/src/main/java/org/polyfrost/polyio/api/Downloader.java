@@ -14,7 +14,6 @@ import java.util.function.Supplier;
 /**
  * Schedules and manages downloads.
  *
- * @author xtrm
  */
 public interface Downloader {
 

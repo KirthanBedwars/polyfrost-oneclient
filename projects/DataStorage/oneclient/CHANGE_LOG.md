@@ -104,7 +104,6 @@
 - Make back button always go to home page
 - Make MS login window bigger
 - Fix lack of window rounding on macOS
-- Fix copyright info on macOS
 - Fix cluster being stuck on downloading
 - Fix MS Auth failing sometimes
 - Fix copy/paste not working on macOS

@@ -237,13 +237,13 @@ The Java API, designed as an optional dependency, allows mods to extend function
 Packed Packs. This includes subscribing to various events and registering custom preferences
 to add configurable widgets at certain positions of the screen.
 
-You can find example implementations in the [**testmod**](https://github.com/fishstiz/packed_packs/tree/master/testmod/common/src/main/java/io/github/fishstiz/testmod), 
-and in the [**compat**](https://github.com/fishstiz/packed_packs/tree/mc/1.21.11/mod/common/src/main/java/io/github/fishstiz/packed_packs/compat) 
+You can find example implementations in the **testmod**, 
+and in the **compat** 
 package of the **main** source set. 
 
-You may also view the [**javadocs**](https://github.com/fishstiz/packed_packs/tree/mc/1.21.11/api/common/src/main/java/io/github/fishstiz/packed_packs/api) from the source code.
+You may also view the **javadocs** from the source code.
 
-Visit the [wiki page](https://fishstiz.github.io/packed_packs-wiki/java-api/getting-started) for more details.
+Visit the wiki page for more details.
 
 </details>
 
@@ -259,7 +259,7 @@ Explicit compatibility is added for:
 - Entity Texture Features
 - Polytone
 
-[Submit an issue](https://github.com/fishstiz/packed_packs/issues) if the above mods have become incompatible. Make sure
+Submit an issue if the above mods have become incompatible. Make sure
 to verify that the correct mod version is used for the target minecraft version, and if the issue only occurs with
 Packed Packs installed.
 

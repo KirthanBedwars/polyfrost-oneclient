@@ -4,16 +4,10 @@
   "version": "${mod_version}",
   "name": "${mod_name}",
   "icon": "icon.png",
-  "authors": [
-    "Polyfrost"
-  ],
   "contact": {
     "sources": "https://github.com/Polyfrost/ChatTweaks",
     "issues": "https://github.com/Polyfrost/ChatTweaks/issues"
   },
-  "contributors": [
-    "awruff"
-  ],
   "license": "CC-BY-NC-SA-4.0",
   "environment": "client",
   "entrypoints": {

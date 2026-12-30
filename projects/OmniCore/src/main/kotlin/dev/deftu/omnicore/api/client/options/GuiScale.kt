@@ -18,7 +18,6 @@ public sealed class GuiScale : TrackedState<GuiScale>, Comparable<GuiScale> {
          * The raw integer value of the current GUI scale as provided by the Minecraft client.
          *
          * @since 0.13.0
-         * @author Deftu
          */
         @JvmStatic
         public var rawCurrentScale: Int
@@ -50,7 +49,6 @@ public sealed class GuiScale : TrackedState<GuiScale>, Comparable<GuiScale> {
          * The current GUI scale.
          *
          * @since 0.13.0
-         * @author Deftu
          */
         @JvmStatic
         public var currentScale: GuiScale

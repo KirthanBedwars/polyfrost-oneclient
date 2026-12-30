@@ -1,4 +1,3 @@
-# Copyright 2023 Google LLC
 
 import("../../gn/skia.gni")
 import("bentleyottmann.gni")

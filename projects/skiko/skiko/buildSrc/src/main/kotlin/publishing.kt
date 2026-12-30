@@ -120,12 +120,6 @@ private fun SkikoPublishingContext.configurePublicationDefaults() {
 
             pom {
                 description.set(skikoArtifacts.pomDescription)
-                licenses {
-                    license {
-                        name.set("The Apache License, Version 2.0")
-                        url.set("http://www.apache.org/licenses/LICENSE-2.0.txt")
-                    }
-                }
                 val repoUrl = "https://www.github.com/JetBrains/skiko"
                 url.set(repoUrl)
                 scm {

@@ -20,7 +20,7 @@ A theme is a JSON file, `<id>.theme.json`. A theme with its own fonts is a folde
     "format": 1,
     "id": "midnight",
     "name": "Midnight",
-    "author": "Deftu",
+    "author": "",
     "style": "polyfrost",
     "mode": "dark",
     "seeds": {

@@ -1,5 +1,5 @@
 {
-    "_note": "game_end regexes from AutoGG by Sk1er LLC",
+    "_note": "game end regexes",
     "game_end": [
         "^ +1st Killer - ?\\[?\\w*\\+*\\]? \\w+ - \\d+(?: Kills?)?$",
         "^ *1st (?:Place ?)?(?:-|:)? ?\\[?\\w*\\+*\\]? \\w+(?: : \\d+| - \\d+(?: Points?)?| - \\d+(?: x .)?| \\(\\w+ .{1,6}\\) - \\d+ Kills?|: \\d+:\\d+| - \\d+ (?:Zombie )?(?:Kills?|Blocks? Destroyed)| - \\[LINK\\])?$",
@@ -88,8 +88,8 @@
         "cannotShoutAfterGame": "You can't use /shout after the game has finished.",
         "hypixelLevelUp": "You are now Hypixel Level (?<level>\\d+)!",
         "casualGameEnd": "^(?:MINOR EVENT! .+ in .+ ended|DRAGON EGG OVER! Earned [\\d,]+XP [\\d,]g clicking the egg \\d+ times|GIANT CAKE! Event ended! Cake's gone!|PIT EVENT ENDED: .+ \\[INFO\\])$",
-        "cancelGgMessages": "^(?:.* )?(?:\\[.+] )?\\w{1,16}(?: .+)?: (?:❤|gg|GG|gf|Good Game|Good Fight|Good Round! :D|Have a good day!|<3|AutoGG By Sk1er!|AutoGG By Hytils Reborn!|gf|Good Fight|Good Round|:D|Well Played!|wp)$",
-        "cancelGlMessages": "(?!.+: )( gl(?!\\w)|glhf|good luck|have a good game|autogl by sk1er)",
+        "cancelGgMessages": "^(?:.* )?(?:\\[.+] )?\\w{1,16}(?: .+)?: (?:❤|gg|GG|gf|Good Game|Good Fight|Good Round! :D|Have a good day!|<3|AutoGG|AutoGG|gf|Good Fight|Good Round|:D|Well Played!|wp)$",
+        "cancelGlMessages": "(?!.+: )( gl(?!\\w)|glhf|good luck|have a good game)",
         "autoChatReportConfirm": "Please type /report confirm to log your report for staff review.",
         "autoPartyWarpConfirm": "Some players are still in-game, run the command again to confirm warp!",
         "tabFooterAdvertisement": "\u00a7aRanks, Boosters & MORE! \u00a7r\u00a7c\u00a7lSTORE.HYPIXEL.NET",

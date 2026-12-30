@@ -1,4 +1,3 @@
-// Copyright 2019 Google LLC
 #ifndef TextStyle_DEFINED
 #define TextStyle_DEFINED
 

@@ -19,7 +19,7 @@ import org.taumc.celeritas.api.options.structure.OptionStorage
 import java.util.Locale
 import kotlin.reflect.KMutableProperty1
 
-// Ported from awruff's FPS mod with permission
+// Ported from a legacy FPS mod.
 object PolydiumOptions : ClientModInitializer, OptionStorage<PolydiumConfig> {
     private const val NEEDS_DECOUPLER = "Needs the Display Decoupler."
 

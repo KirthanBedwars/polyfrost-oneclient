@@ -104,7 +104,6 @@ product-name = "OneClient"
 identifier = "org.polyfrost.OneClient"
 category = "Game"
 publisher = "Polyfrost Inc."
-copyright = "© 2026 Polyfrost Inc."
 homepage = "https://polyfrost.org/projects/oneclient"
 long-description = "Next-generation open source Minecraft launcher"
 formats = ["nsis", "app", "dmg", "deb", "appimage"]

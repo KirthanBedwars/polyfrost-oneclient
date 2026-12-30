@@ -1,20 +1,4 @@
-/****************************************************************************
- *
- * tttypes.h
- *
- *   Basic SFNT/TrueType type definitions and interface (specification
- *   only).
- *
- * Copyright (C) 1996-2026 by
- * David Turner, Robert Wilhelm, and Werner Lemberg.
- *
- * This file is part of the FreeType project, and may only be used,
- * modified, and distributed under the terms of the FreeType project
- * license, LICENSE.TXT.  By continuing to use, modify, or distribute
- * this file you indicate that you have read the license and
- * understand and accept it fully.
- *
- */
+
 
 
 #ifndef TTTYPES_H_
@@ -193,7 +177,6 @@ FT_BEGIN_HEADER
    *
    * @description:
    *   A structure modeling TrueType name records.  Name records are used to
-   *   store important strings like family name, style name, copyright,
    *   etc. in _localized_ versions (i.e., language, encoding, etc).
    *
    * @fields:

@@ -1,6 +1,5 @@
 import BaseParsedDatabaseItem from './BaseParsedDatabaseItem.ts';
 import EmbedHelper from '../../discord/private/EmbedHelper.ts';
-import { CommonDevs } from '../../private/constants.ts';
 import type DatabaseManager from '../DatabaseManager.ts';
 import type { AutocompleteOption } from '../../types/discord.ts';
 import type { BaseMessageOptions, GuildMember, Message } from 'discord.js';
@@ -72,7 +71,7 @@ class TicketBlacklistUser extends BaseParsedDatabaseItem<DatabaseTicketBlacklist
       .setTitle('Blacklisted')
       .setDescription('You are blacklisted from opening tickets')
       .addFields({ name: 'Reason', value: this.reason, format: 'Block' })
-      .setFooter({ text: `If you have any questions please contact @${CommonDevs.Amber.discord.username}` });
+      .setFooter({ text: 'If you have any questions please contact a staff member' });
   }
 
   override async toAutocompleteOption(): Promise<AutocompleteOption> {

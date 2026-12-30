@@ -1,13 +1,4 @@
-/*******************************************************************************
- * Copyright (c) 2011 Jens von Pilgrim and others
- * All rights reserved. This program and the accompanying materials
- * are made available under the terms of the Eclipse Public License v1.0
- * which accompanies this distribution, and is available at
- * http://www.eclipse.org/legal/epl-v10.html
- *
- * Contributors:
- *    Jens von Pilgrim - initial implementation
- ******************************************************************************/
+
 
 package org.lwjgl.ant;
 
@@ -73,7 +64,6 @@ import org.xml.sax.SAXException;
  * if you have a different update site, you better test it by comparing its
  * output with the files created by the original p2 tools.</p>
  *
- * @author 	Jens von Pilgrim (developer@jevopi.de)
  * @since 	Dec 9, 2011
  * @see org.eclipse.equinox.p2.publisher.Publisher
  */
@@ -922,13 +912,7 @@ public class StandalonePublisher extends Task {
 		// <touchpoint id='null' version='0.0.0'/>
 		addElement(unit, "touchpoint", "id", "null", "version", "0.0.0");
 
-		/*
-		 <licenses size='1'>
-		    <license uri='http://lwjgl.org/license.php' url='http://lwjgl.org/license.php'>
-		      Copyright (c) 2002-2011 Lightweight Java Game Library Project&#xA;All rights reserved.&#xA;&#xA;Redistribution and use in source and binary forms, with or without&#xA;modification, are permitted provided that the following conditions are&#xA;met:&#xA;&#xA;* Redistributions of source code must retain the above copyright&#xA;  notice, this list of conditions and the following disclaimer.&#xA;&#xA;* Redistributions in binary form must reproduce the above copyright&#xA;  notice, this list of conditions and the following disclaimer in the&#xA;  documentation and/or other materials provided with the distribution.&#xA;&#xA;* Neither the name of &apos;Light Weight Java Game Library&apos; nor the names of&#xA;  its contributors may be used to endorse or promote products derived&#xA;  from this software without specific prior written permission.&#xA;&#xA;THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS&#xA;&quot;AS IS&quot; AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED&#xA;TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR&#xA;PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR&#xA;CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL,&#xA;EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO,&#xA;PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR&#xA;PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF&#xA;LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING&#xA;NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS&#xA;SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
-		    </license>
-		  </licenses>
-		 */
+		
 		List<Element> list = new ArrayList<Element>();
 		for (Node n : info.xpathNods("//feature//license")) {
 			Element l = createElement("license", "uri", xpath(n, "@url"),
@@ -938,18 +922,10 @@ public class StandalonePublisher extends Task {
 		}
 		addList(unit, "licenses", list);
 
-		/*
-		  <copyright uri='http://lwjgl.org/credits.php' url='http://lwjgl.org/credits.php'>
-		    Copyright (c) 2002-2011 Lightweight Java Game Library Project&#xA;All rights reserved.&#xA;&#xA;LWJGL is available under a BSD license, which means it&apos;s open&#xA;source and freely available at no charge.&#xA;&#xA;Eclipse feature and plugins, plugin specific code made available under a &#xA;BSD license and Eclipse Public License (EPL).
-		  </copyright>
-		</unit>
-		*/
+		
 		Element l = createElement("copyright", "uri",
 				info.xpath("copyright/@url"), "url",
 				info.xpath("copyright/@url"));
-		l.setTextContent(escapeToXMLAttrib(info.xpath("copyright/text()")));
-		unit.appendChild(l);
-
 		return unit;
 	}
 
@@ -1114,13 +1090,7 @@ public class StandalonePublisher extends Task {
 		valueZipped.setTextContent("true");
 		addList(unit, "touchpointData", createList("instructions", valueZipped));
 
-		/*
-		 <licenses size='1'>
-		    <license uri='http://lwjgl.org/license.php' url='http://lwjgl.org/license.php'>
-		      Copyright (c) 2002-2011 Lightweight Java Game Library Project&#xA;All rights reserved.&#xA;&#xA;Redistribution and use in source and binary forms, with or without&#xA;modification, are permitted provided that the following conditions are&#xA;met:&#xA;&#xA;* Redistributions of source code must retain the above copyright&#xA;  notice, this list of conditions and the following disclaimer.&#xA;&#xA;* Redistributions in binary form must reproduce the above copyright&#xA;  notice, this list of conditions and the following disclaimer in the&#xA;  documentation and/or other materials provided with the distribution.&#xA;&#xA;* Neither the name of &apos;Light Weight Java Game Library&apos; nor the names of&#xA;  its contributors may be used to endorse or promote products derived&#xA;  from this software without specific prior written permission.&#xA;&#xA;THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS&#xA;&quot;AS IS&quot; AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED&#xA;TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR&#xA;PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR&#xA;CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL,&#xA;EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO,&#xA;PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR&#xA;PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF&#xA;LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING&#xA;NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS&#xA;SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
-		    </license>
-		  </licenses>
-		 */
+		
 		List<Element> list = new ArrayList<Element>();
 		for (Node n : info.xpathNods("//feature//license")) {
 			Element l = createElement("license", "uri", xpath(n, "@url"),
@@ -1130,18 +1100,10 @@ public class StandalonePublisher extends Task {
 		}
 		addList(unit, "licenses", list);
 
-		/*
-		  <copyright uri='http://lwjgl.org/credits.php' url='http://lwjgl.org/credits.php'>
-		    Copyright (c) 2002-2011 Lightweight Java Game Library Project&#xA;All rights reserved.&#xA;&#xA;LWJGL is available under a BSD license, which means it&apos;s open&#xA;source and freely available at no charge.&#xA;&#xA;Eclipse feature and plugins, plugin specific code made available under a &#xA;BSD license and Eclipse Public License (EPL).
-		  </copyright>
-		</unit>
-		*/
+		
 		Element l = createElement("copyright", "uri",
 				info.xpath("copyright/@url"), "url",
 				info.xpath("copyright/@url"));
-		l.setTextContent(escapeToXMLAttrib(info.xpath("copyright/text()")));
-		unit.appendChild(l);
-
 		return unit;
 	}
 

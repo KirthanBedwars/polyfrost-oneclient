@@ -10,7 +10,6 @@ import java.util.Objects;
 import java.util.stream.Stream;
 
 /**
- * @author xtrm
  */
 public class PolyIO {
 
